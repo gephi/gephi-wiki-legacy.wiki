@@ -11,6 +11,9 @@ Gephi is a tool for people that have to explore and understand graphs. Like Phot
 [Wiki](http://wiki.gephi.org/) | 
 [Forum](https://forum.gephi.org/) | 
 [Dev mailing-list](https://gephi.org/mailman/listinfo/gephi-dev) | 
+[Changelog](http://wiki.gephi.org/index.php/Gephi_Releases) | 
+[Roadmap](http://wiki.gephi.org/index.php/Roadmap) | 
 [License](https://gephi.org/developers/license/)
 
+Former dev was made using [Launchpad](https://launchpad.net/gephi).
 <img src="https://gephi.org/wp-content/gallery/screenshots/copy_0_untitled-8.png" />
