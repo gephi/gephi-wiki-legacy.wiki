@@ -10,6 +10,7 @@ Gephi is a tool for people that have to explore and understand graphs. Like Phot
 [Blog](https://gephi.org/blog) | 
 [Wiki](http://wiki.gephi.org/) | 
 [Forum](https://forum.gephi.org/) | 
-[Dev mailing-list](https://gephi.org/mailman/listinfo/gephi-dev)
+[Dev mailing-list](https://gephi.org/mailman/listinfo/gephi-dev) | 
+[License](https://gephi.org/developers/license/)
 
 <img src="https://gephi.org/wp-content/gallery/screenshots/copy_0_untitled-8.png" />
