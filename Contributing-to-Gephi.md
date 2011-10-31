@@ -11,6 +11,7 @@ You need [NetBeans](http://netbeans.org/) to code in Gephi.
 
 ### Coding standards
 
+Follow these [guidelines](http://wiki.gephi.org/index.php/Code_Sharing_Strategy).
 
 ### Tips
 
