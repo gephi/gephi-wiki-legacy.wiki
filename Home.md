@@ -16,4 +16,5 @@ Gephi is a tool for people that have to **explore and understand graphs**. Like 
 [License](https://gephi.org/developers/license/)
 
 Former dev was made using [Launchpad](https://launchpad.net/gephi).
+
 <img src="https://gephi.org/wp-content/gallery/screenshots/copy_0_untitled-8.png" />
