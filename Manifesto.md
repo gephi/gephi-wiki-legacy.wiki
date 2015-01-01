@@ -48,6 +48,7 @@ The goals for the Manifesto are to:
 - Distribute the software in **Open Source** - Users joining the community have access to the whole process for free, and members provide a reactive support based on a shared knowledge. Developers benefit from the open contributions so they can work only on their concerns. More companies and laboratories have access to this technology: open source lowers costs, reduces development and bug fixing cycles, makes the software easier to integrate, and is able to evolve fast.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5592950/ea7701fc-91eb-11e4-8160-0a372244d9a9.png)
+
 Computational Information Design - The value chain
 
 ## Our community's values
