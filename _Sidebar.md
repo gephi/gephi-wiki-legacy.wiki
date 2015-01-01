@@ -8,6 +8,14 @@
 * [[Troubleshooting]]
 * [[Connectors]]
 
+## Community
+* [[Manifesto]]
+* [[Roadmap]]
+* [[Idea List]]
+* [[GSoC]]
+* [[Code-in]]
+* [[Student Program]]
+
 ## Plugins
 * [[Quick Start]]
 * [[Layout]]
