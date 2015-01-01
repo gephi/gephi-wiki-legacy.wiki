@@ -1,6 +1,11 @@
 <img src="http://gephi.github.io/images/logo.png">
 
-Welcome to the gephi wiki!
+Welcome to the gephi wiki! **We are currently migrating the content from [mediawiki](https://wiki.gephi.org/index.php/Main_Page). Please help us by picking a page listed on the right!**
+
+Tip: to insert images, use right-click > Copy image, then go [here](https://github.com/gephi/gephi/issues/991) to paste the image in a new comment: the image will be uploaded on the github cloud, then copy the markdown tag into the wiki page.
+
+***
+
 
 **Gephi** is an interactive visualization and exploration platform for all kinds of networks and complex systems, dynamic and hierarchical graphs.
 
