@@ -23,15 +23,19 @@ When multiple JRE or JDK are installed on the same machine, you can specifty to 
 Locate and delete gephi user directory to clean your installation.
 
 On Windows 2K/XP, user diretory is located in
+
 `C:\Documents and Settings\username\Application Data\.gephi`
 
 On Windows Vista/Seven, user directory is located in
+
 `C:\Users\username\AppData\Roaming\.gephi`
 
 On Mac OS X, user directory is located in
+
 `/Users/username/Library/Application/Support/gephi`
 
 On Linux, user diretory is located in
+
 `/home/username/.gephi`
 
 ## Linux issues
@@ -52,4 +56,5 @@ In both cases select the option that has a path with java-6-sun in it.
 ### Improve text rendering
 
 Add the following JVM parameter in the Gephi configuration file:
+
 ``-J-Dapple.awt.graphics.UseQuartz=true``
