@@ -31,3 +31,38 @@ Gephi can open zipped files directly.
 - [GEXF](http://gephi.org/datasets/diseasome.gexf.zip). **Diseasome**: A network of disorders and disease genes linked by known disorder–gene associations, indicating the common genetic origin of many diseases. Genes associated with similar disorders show both higher likelihood of physical interactions between their products and higher expression profiling similarity for their transcripts, supporting the existence of distinct disease-specific functional modules. The original dataset can be found here: The Human Disease Network, Goh K-I, Cusick ME, Valle D, Childs B, Vidal M, Barabási A-L (2007), Proc Natl Acad Sci USA 104:8685-8690
 - [GEXF](http://gephi.org/datasets/celegans.gexf.zip). **C. Elegans neural network**: A directed, weighted network representing the neural network of C. Elegans. Data compiled by D. Watts and S. Strogatz and made available on the web here. Please cite D. J. Watts and S. H. Strogatz, Nature 393, 440-442 (1998). Original experimental data taken from J. G. White, E. Southgate, J. N. Thompson, and S. Brenner, Phil. Trans. R. Soc. London 314, 1-340 (1986).
 - [GEXF](https://gephi.org/datasets/yeast.gexf.zip). **Yeast**: Protein-Protein interaction network in yeast. Original data can be found [here](http://vlado.fmf.uni-lj.si/pub/networks/data/bio/Yeast/Yeast.htm).
+
+## Infrastructure networks
+
+- [GML](https://gephi.org/datasets/power.gml.zip). **Power grid**: An undirected, unweighted network representing the topology of the Western States Power Grid of the United States. Data compiled by D. Watts and S. Strogatz and made available on the web here. Please cite D. J. Watts and S. H. Strogatz, Nature 393, 440-442 (1998).
+- [GRAPHML](https://gephi.org/datasets/airlines.graphml.zip). **Airlines**: unknown source.
+- [NET](https://gephi.org/datasets/us-air97.net.zip). **US Air97**: North American Transportation Atlas Data (NORTAD). Original data can be found [here](http://vlado.fmf.uni-lj.si/pub/networks/pajek/data/gphs.htm).
+
+## Other networks
+
+- [GEXF](https://gephi.org/datasets/codeminer.gexf.zip). **Java code**: Source code structure of a Java program, by S.Heymann & J.Palmier, 2008.
+- [GEXF](https://gephi.org/datasets/photoviz-dynamic.gexf.zip). **Dynamic Java code**: Dynamic source code structure of a Java program by evolution of commits on the SVN, by S.Heymann & J.Bilcke, 2008.
+- [GML](https://gephi.org/datasets/word_adjacencies.gml.zip). **Word adjacencies**: adjacency network of common adjectives and nouns in the novel David Copperfield by Charles Dickens. Please cite M. E. J. Newman, Phys. Rev. E 74, 036104 (2006).
+- [NET](https://gephi.org/datasets/wordnet3.net.zip). **Wordnet English dictionnary**: unknown source.
+- [DOT](https://gephi.org/datasets/hex.dot.zip). **Abstract mesh**: 331 nodes.
+
+## Sources
+
+Some of the above datasets are from:
+- [Mark Newman](http://www-personal.umich.edu/~mejn/netdata/)
+- [Alexandre Arenas](http://deim.urv.cat/~aarenas/data/welcome.htm)
+- [Albert-László Barabási](http://www.nd.edu/~networks/resources.htm)
+- [Vladimir Batagelj and Andrej Mrvar](http://vlado.fmf.uni-lj.si/pub/networks/pajek/data/gphs.htm)
+- [Tore Opsahl](http://toreopsahl.com/datasets/)
+
+## Other network data repositories
+
+- [Duncan Watts](http://cdg.columbia.edu/cdg/datasets)
+- [Kevin Chai](http://kevinchai.net/datasets/)
+- [Indiana University](http://iv.slis.indiana.edu/db/index.html)
+- [Trust networks dataset at trustlet.org](http://www.trustlet.org/wiki/Trust_network_datasets#Released_datasets)
+- [Data sets at CFinder.org](http://cfinder.org/data)
+- [SNAP data](http://snap.stanford.edu/data)
+- [UCIrvice Network Data Repository](http://networkdata.ics.uci.edu/)
+- [The Internet Topology Zoo](http://topology-zoo.org/)
+- [Yahoo! Graph Datasets](http://webscope.sandbox.yahoo.com/catalog.php?datatype=g)
