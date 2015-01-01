@@ -6,7 +6,6 @@
 * [[GUI]]
 * [[Datasets]]
 * [[Troubleshooting]]
-* [[Connectors]]
 
 ## Community
 * [[Manifesto]]
@@ -15,6 +14,7 @@
 * [[GSoC]]
 * [[Code-in]]
 * [[Student Program]]
+* [[Connectors]]
 
 ## Plugins
 * [[Quick Start]]
