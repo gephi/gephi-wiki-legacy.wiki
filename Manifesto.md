@@ -42,10 +42,13 @@ The goals for the Manifesto are to:
 - Provide a **"sustainable"** software - Core developers concentrate on the extensible architecture, essential features and usability. Features really needed are added by the community.
 - Maintain the **technical ecosystem** - Gephi Platform is an environment by itself, a base for specialized tools and external technologies mixing. Our role is to facilitate reuse and mashup.
 - Build a **business ecosystem** - Gather research institutions, companies, designers and developers around an evolving technology and drive the common roadmap. Act toward actual needs, facilitate business opportunities and promote best contributors.
-- Lead the Network Visualization field - Face cutting-edge technological challenges with a long-term vision and listen to visionary scientists.
+- Lead the Network Visualization field - Face cutting-edge technological challenges with a **long-term vision** and listen to visionary scientists.
 - Bind industries and research labs together - Cooperate and capitalize efforts of everyone around open discussions and fellow community members. Develop presence in university lectures and involve students in development and plug-ins.
-- Fulfill **value chain** - Combine in a unified platform the steps from raw data to results and representations. Follow the process described in Computational Information Design (2004).
+- Fulfill **value chain** - Combine in a unified platform the steps from raw data to results and representations. Follow the process described in [Computational Information Design (2004)](http://benfry.com/phd/).
 - Distribute the software in **Open Source** - Users joining the community have access to the whole process for free, and members provide a reactive support based on a shared knowledge. Developers benefit from the open contributions so they can work only on their concerns. More companies and laboratories have access to this technology: open source lowers costs, reduces development and bug fixing cycles, makes the software easier to integrate, and is able to evolve fast.
+
+![image](https://cloud.githubusercontent.com/assets/177962/5592950/ea7701fc-91eb-11e4-8160-0a372244d9a9.png)
+Computational Information Design - The value chain
 
 ## Our community's values
 
