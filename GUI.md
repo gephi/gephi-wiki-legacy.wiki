@@ -101,3 +101,19 @@ See and edit attributes of a selected node. This window appear by using the rela
 ## Data Laboratory
 
 Show nodes and edge attributes in table, and allow dynamic regexp filtering.
+
+![image](https://cloud.githubusercontent.com/assets/177962/5592930/3eac363a-91eb-11e4-8e89-5d1ad36764b7.png)
+
+## Preview
+
+### Settings
+
+Customizable visuals for vectorial export, which could be saved in presets.
+
+![image](https://cloud.githubusercontent.com/assets/177962/5592932/514e57e6-91eb-11e4-8e94-562145c49fcd.png)
+
+### Visualization
+
+Fine tuning on nodes, edges and labels rendering.
+
+![image](https://cloud.githubusercontent.com/assets/177962/5592936/5de54e24-91eb-11e4-8302-0bf891c4cfe8.png)
