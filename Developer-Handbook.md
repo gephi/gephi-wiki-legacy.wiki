@@ -1,4 +1,4 @@
-This page is about contributing to Gephi as a software developer. If you think you are here by error, or do not understand what this page talks about, then you probably want to go back to the Main_Page.
+This page is about contributing to Gephi as a software developer.
 
 ## How to download the development version of Gephi
 
