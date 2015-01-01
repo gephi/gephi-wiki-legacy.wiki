@@ -1,6 +1,6 @@
 ## Manuals
 * [[Releases]]
-* [[Install]]
+* [Install](https://gephi.org/users/install/)
 * [[User Manual]]
 * [[Dev Handbook]]
 * [[GUI]]
