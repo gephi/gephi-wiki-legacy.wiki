@@ -24,5 +24,10 @@ Gephi can open zipped files directly.
 - [GEPHI file](https://gephi.org/datasets/hero-social-network.gephi). The Marvel Social Network Networks of super heroes, constructed by Cesc Rosselló, Ricardo Alberich, and Joe Miro from the University of the Balearic Islands. Collected by [Infochimps](http://www.infochimps.com/datasets/marvel-universe-social-graph) and transformed & enhanced by Kai Chang.
 - [GDF file](https://gephi.org/datasets/comic-hero-network.gdf.zip). Comic and Hero Network Data Same as above, but with the comics the hero appear.
 - [DOT file](http://rankinfo.pkqs.net/twittercrawl.dot.gz). Twitter mentions and retweets of some part of the Twitter network. The file is updated from time to time.
-- [GEXF file](http://www.sociopatterns.org/datasets/primary-school-cumulative-networks/). Contact networks in a primary school, SocioPatterns team, 2011
+- [GEXF file](http://www.sociopatterns.org/datasets/primary-school-cumulative-networks/). Contact networks in a primary school, SocioPatterns team, 2011.
 
+## Biological networks
+
+- [GEXF](http://gephi.org/datasets/diseasome.gexf.zip). **Diseasome**: A network of disorders and disease genes linked by known disorder–gene associations, indicating the common genetic origin of many diseases. Genes associated with similar disorders show both higher likelihood of physical interactions between their products and higher expression profiling similarity for their transcripts, supporting the existence of distinct disease-specific functional modules. The original dataset can be found here: The Human Disease Network, Goh K-I, Cusick ME, Valle D, Childs B, Vidal M, Barabási A-L (2007), Proc Natl Acad Sci USA 104:8685-8690
+- [GEXF](http://gephi.org/datasets/celegans.gexf.zip). **C. Elegans neural network**: A directed, weighted network representing the neural network of C. Elegans. Data compiled by D. Watts and S. Strogatz and made available on the web here. Please cite D. J. Watts and S. H. Strogatz, Nature 393, 440-442 (1998). Original experimental data taken from J. G. White, E. Southgate, J. N. Thompson, and S. Brenner, Phil. Trans. R. Soc. London 314, 1-340 (1986).
+- [GEXF](https://gephi.org/datasets/yeast.gexf.zip). **Yeast**: Protein-Protein interaction network in yeast. Original data can be found [here](http://vlado.fmf.uni-lj.si/pub/networks/data/bio/Yeast/Yeast.htm).
