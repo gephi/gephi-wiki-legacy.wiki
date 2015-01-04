@@ -1,7 +1,5 @@
 This [Toolkit Example](How-to-code-with-the-Toolkit) is part of the toolkit-demos project, that can be downloaded from the [website](http://gephi.org/toolkit).
 
-## Headless simple
-
 This demo shows several actions done with the toolkit, aiming to do a complete chain, from data import to results:
 * Create a project and a workspace, it is mandatory.
 * Import the polblogs.gml graph file in an import container.
