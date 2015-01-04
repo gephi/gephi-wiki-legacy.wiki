@@ -1,1 +1,1 @@
-* [paper](http://www.aaai.org/ocs/index.php/ICWSM/09/paper/view/154). BASTIAN, M.; HEYMANN, S.; JACOMY, M. (2009): Gephi: An Open Source Software for Exploring and Manipulating Networks. International AAAI Conference on Weblogs and Social Media, North America, mar. 2009 (ICWSM09).
+* [download](http://www.aaai.org/ocs/index.php/ICWSM/09/paper/view/154). BASTIAN, M.; HEYMANN, S.; JACOMY, M. (2009): Gephi: An Open Source Software for Exploring and Manipulating Networks. International AAAI Conference on Weblogs and Social Media, North America, mar. 2009 (ICWSM09).
