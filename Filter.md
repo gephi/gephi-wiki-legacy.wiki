@@ -27,7 +27,7 @@ Add `FiltersAPI`, `GraphAPI`, and `Lookup` modules as dependencies for your plug
 ### Create FilterBuilder
 
 * `FilterBuilder` is a factory class for building the Filters. The builder is registered in the `FilterLibrary`. The library is the upper panel where users choose the filters they want to use. Another type of builders, named `CategoryBuilder` can create several builders at once and will be detailed later.
-* Create a new builder *MyFilterBuilder* class, which implements `FilterBuilder`.
+* Create a new builder *MyFilterBuilder* class, which implements [`FilterBuilder`](http://gephi.org/docs/api/org/gephi/filters/spi/FilterBuilder.html).
 * Add `@ServiceProvider` annotation to your builder class, in order it is detected by the filter library.
 Here is how it should look like:
 
