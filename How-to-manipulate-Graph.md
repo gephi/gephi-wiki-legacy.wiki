@@ -1,5 +1,7 @@
 This [Toolkit Example](How-to-code-with-the-Toolkit) is part of the toolkit-demos project, that can be downloaded from the [website](http://gephi.org/toolkit).
 
+***
+
 This demo shows basic features from [GraphAPI](http://gephi.org/docs/api/org/gephi/graph/api/package-summary.html), how to create and query a graph programmatically.
 
 ```java
