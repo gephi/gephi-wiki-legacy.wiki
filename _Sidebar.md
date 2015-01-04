@@ -24,11 +24,18 @@
 * [[Layout]]
 * [[Statistics]]
 * [[Import]]
+* [[Spigot importer with Wizard]]
 * [[Export]]
 * [[Generator]]
 * [[Filter]]
 * [[HowTo add a module panel]]
 * [[Generator]]
+* [[Add a module panel]]
+* [[Add a submenu]]
+* [[Extend Data Laboratory]]
+* [[Preview renderer]]
+* [[Update a plugin]]
+* [[Code Sharing Strategy]]
 
 ## Toolkit
 * [[Toolkit Releases]]
