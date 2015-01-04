@@ -1,14 +1,19 @@
-## Manuals
+## Software
 * [[Releases]]
 * [Install](https://gephi.org/users/install/)
 * [User Manual](https://gephi.github.io/users/)
+* [[Troubleshooting]]
+* [[GUI]]
+
+## Manuals
 * [[Developer Handbook]]
 * [[Build|How to Build Gephi]]
 * [[Release|How to Release]]
 * [[Localization]]
-* [[GUI]]
 * [[Datasets]]
-* [[Troubleshooting]]
+* [[Import CSV Data]]
+* [[Import Dynamic Data]]
+* [[Scripting Plugin]]
 
 ## Community
 * [[Manifesto]]
@@ -33,6 +38,7 @@
 * [[Add a module panel]]
 * [[Add a module panel]]
 * [[Add a submenu]]
+* [[Build a plugin without Gephi source code]]
 * [[Update a plugin]]
 * [[Code Sharing Strategy]]
 
