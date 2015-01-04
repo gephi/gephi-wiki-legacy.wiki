@@ -1,10 +1,6 @@
 This helps you to build the latest version of the Gephi Toolkit from the source code. If you just want to use a toolkit release, you can download it [here](http://gephi.org/toolkit/).
 The Gephi Toolkit is based on exactly the same source code as Gephi is, it is just a different way to select and packages modules.
 
-## Get Gephi source code
-
-You can get latest source revisions by following instructions on [[Checkout Code]].
-
 ## Build Toolkit
 
 ### Command-line
