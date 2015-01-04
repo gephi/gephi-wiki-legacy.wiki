@@ -13,7 +13,7 @@ That compiles and builds all modules and package the final JAR in the toolkit fo
 
 ### From Netbeans
 
-* As explained in [[Configuring NetBeans]], open Gephi project in Netbeans.
+* As explained in [[How to build Gephi]], open Gephi project in Netbeans.
 * Expand the project and then **Important Files**.
 * Right click on **Build script**, select **Run target** and finally **toolkit**.
 
