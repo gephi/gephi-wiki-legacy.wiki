@@ -1,0 +1,88 @@
+## Introduction
+
+Gephi has currently no build server and use ANT for building. Netbeans Platform can now be built using Maven, but we started with ANT, we have our customized targets.
+
+As updates can be deployed through the AutoUpdate system, there is no a critical need of a build server producing Nightly Builds. However some scripts could be written to speed-up the whole process of release.
+
+### What is AutoUpdate?
+Consult the official Netbans Platform [wiki](http://wiki.netbeans.org/NetBeansDeveloperFAQ#Deploying_Changes_through_AutoUpdate_and_using_Autoupdate_API).
+
+### When to release?
+The question is when to make a real release and when to use the AutoUpdate system. The AutoUpdate can do many things but not everything, in particular when modules are added/removed.
+A real release should be done when:
+* Netbeans Platform itself has been updated
+* Modules have been removed (depends, see below)
+* Modules have been added (depends, see below)
+
+So when modules are just updated, it's fine. If a new module is added and is a dependency of an exisitng module it's fine also.
+If a new module is added an no existing module depends on it, it will be ignored by the AutoUpdate system. A hack is to add this dependency to 'DesktopBranding' for example, to force the system to include the new module. Also, be careful with TopComponent persistence. That could cause exceptions when a new version if a module receives a outdated version of it's serialized parameters at startup.
+
+## Release checklist
+
+Great help can be found on the [Netbeans Platform wiki](http://wiki.netbeans.org/NetBeansDeveloperFAQ#Development_issues.2C_module_basics_and_classpath_issues.2C_and_information_about_RCP.2FPlatform_application_configuration).
+
+### Update App Version
+
+Checkout the following files and modify version name
+
+```
+branding/core/core.jar/org/netbeans/core/startup/Bundle.properties
+branding/modules/org-netbeans-core-windows.jar/org/netbeans/core/windows/view/ui/Bundle.properties
+```
+
+### Check localization
+
+The build target automatically download the Netbeans Platform localization JARs and unzip them into the released packaged. Check this is done correctly by testing if the application starts with in French if you change the parameter in the **conf** file.
+
+``-J-Duser.language=fr``
+
+### Javadoc packages
+
+If new APIs are created, it's nice to have **package.html** file that describes it. Look at examples in existing modules.
+
+### Remove unnecessary logging
+Remove forgotten logging in the console. Look for `System.out.println` in the codebase.
+
+### Update the Javadoc branding
+Go to the **build.xml** file and update the doctitle and header markups in the javadoc target.
+Also look at the **overview.html** file if it's up to date.
+
+### Update AutoUpdate URL
+
+AutoUpdate is based on consulting a XML file on the Gephi server. The URL is located in the following file:
+
+``DesktopBranding/src/org/gephi/branding/desktop/Bundle.properties``
+
+### Set visibility of modules
+
+By default, a module can be deactivated by users from the **Plugin Center** in Gephi.
+Add the following line to each module's **manifest.mf** file:
+
+``AutoUpdate-Essential-Module: true``
+
+### Add keystore to sign NBMs
+
+NBMs files are signed with certificate to guarantee they are official.
+For each module, please verify:
+
+* The following lines are present in the **nbproject/project.properties** file:
+```
+keystore=nbproject/private/keystore.ks
+nbm_alias=gephi
+```
+
+* The **keystore.ks** file is present in the *nbproject/private* folder
+* The **private.properties** file containing the password is present in the *nbproject/private* folder
+
+The two files in the **private** folder are not on the source code repository, and kept in the hand of the team.
+If a NBM file can't be signed, warnings will be issued during the **Create NBMs** task, or the system will ask for a login/password.
+See also [NBP wiki](http://wiki.netbeans.org/NetBeansDeveloperFAQ#Development_issues.2C_module_basics_and_classpath_issues.2C_and_information_about_RCP.2FPlatform_application_configuration).
+
+### Create and upload new NBMs
+* Right-click on the Gephi project and select **Create NBMs**
+
+That will create NBMs files for all modules in the *build/updates* folder.
+After the release is done,
+
+* Upload the NBMs files on the Gephi FTP
+* Go on Gephi Website Admin and refresh the catalog.xml
