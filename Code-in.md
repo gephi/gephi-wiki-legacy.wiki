@@ -9,11 +9,11 @@ Tasks related to writing or refactoring code.
 
 ### OBJ Importer
 * Difficulty: Medium
-* Description: Code an Export plug-in to read OBJ files. Edges should be found by triangulation.
+* Description: Code an Export plug-in to read [OBJ files](http://www.wikiwand.com/en/Obj). Edges should be found by triangulation.
 
 ### JVX Exporter
 * Difficulty: Easy
-* Description: ode an Export plug-in to write Javaview JVX files. See the question on Launchpad.
+* Description: ode an Export plug-in to write [Javaview JVX files](http://www.javaview.de/). See the [question here](https://answers.launchpad.net/gephi/+question/120176).
 
 ### OBJ Exporter
 * Difficulty: Easy
