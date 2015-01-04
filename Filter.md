@@ -116,7 +116,7 @@ For specific directed or undirected graphs, just cast the `Graph` in `DirectedGr
 
 #### ComplexFilter
 
-The complex filter interface is very simple, the `filter()` method directly gives the `Graph`.
+The complex filter interface is very simple, the `filter()` method directly gives the [`Graph`](http://gephi.org/docs/api/org/gephi/graph/api/Graph.html).
 
 ``public Graph filter(Graph graph);``
 
@@ -169,7 +169,7 @@ It's possible yes, but a use-case needing this is not obvious to find. The `Grap
 
 **Can filters work with Hierarchical graph?**
 Yes, the view copy is copying the complete hierarchy tree.
-Just cast the received graph in `HierarchicalGraph`.
+Just cast the received graph in [`HierarchicalGraph`](http://gephi.org/docs/api/org/gephi/graph/api/HierarchicalGraph.html).
 
 ### Finish the builder
 
