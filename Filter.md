@@ -76,9 +76,9 @@ public Category getCategory() {
 
 Before creating the filter class, you should decide which filter interface to implement:
 
-* **`NodeFilter`**: Basic filters for nodes, that works as predicates. For a given node the filter's role is to return true if the node is kept or false if it is removed.
-* **`EdgeFilter`**: Basic filters for edges, that works as predicates. For a given edge the filter's role is to return true if the edge is kept or false if it is removed.
-* **`ComplexFilter`**: Filter working with full graphs and returning a subgraph.
+* [`NodeFilter`](http://gephi.org/docs/api/org/gephi/filters/spi/NodeFilter.html): Basic filters for nodes, that works as predicates. For a given node the filter's role is to return true if the node is kept or false if it is removed.
+* [`EdgeFilter`](http://gephi.org/docs/api/org/gephi/filters/spi/EdgeFilter.html): Basic filters for edges, that works as predicates. For a given edge the filter's role is to return true if the edge is kept or false if it is removed.
+* [`ComplexFilter`](http://gephi.org/docs/api/org/gephi/filters/spi/ComplexFilter.html): Filter working with full graphs and returning a subgraph.
 
 The `ComplexFilter` interface is useful when both nodes and edges have to be filtered.
 For instance, in the case of an edge weight filter (a filter that keeps edges only in a particular weight threshold) we only need `EdgeFilter`. But if I want to design a filter that prunes the graph until it's average degree is 5.5 I need to have control on both nodes and edges. The complex filter is a black box, where nodes and edges can be filtered (e.g. removed) with tricky or complex processes.
