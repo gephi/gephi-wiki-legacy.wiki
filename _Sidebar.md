@@ -3,6 +3,7 @@
 * [Install](https://gephi.org/users/install/)
 * [User Manual](https://gephi.github.io/users/)
 * [[Developer Handbook]]
+* [[How to Release]]
 * [[GUI]]
 * [[Datasets]]
 * [[Troubleshooting]]
