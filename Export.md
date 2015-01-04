@@ -15,9 +15,9 @@ Add `ExportAPI`, `ProjectAPI`, and `Lookup` modules as dependencies for your plu
 `ExporterBuilder` is a factory class for building the important instance, all Exporters should have their own builder.
 Create a new builder *MyExporterBuilder* class, which implements one of the following interface:
 
-* `GraphFileExporterBuilder` - For graph export (like GEXF, GraphML, CSV...)
-* `VectorFileExporterBuilder` - Vector graphics (like SVG, PDF, ...)
-* `ExportBuilder` - Anything else
+* [`GraphFileExporterBuilder`](http://gephi.org/docs/api/org/gephi/io/exporter/spi/GraphFileExporterBuilder.html) - For graph export (like GEXF, GraphML, CSV...)
+* [`VectorFileExporterBuilder`](http://gephi.org/docs/api/org/gephi/io/exporter/spi/VectorFileExporterBuilder.html) - Vector graphics (like SVG, PDF, ...)
+* [`ExportBuilder`](http://gephi.org/docs/api/org/gephi/io/exporter/spi/ExporterBuilder.html) - Anything else
 
 Let's say we create a exporter for a custom graph format with *.foo* extension, so we choose `GraphFileExporterBuilder`.
 
