@@ -1,4 +1,4 @@
-This Toolkit Example is part of the toolkit-demos project, that can be downloaded from the [website](http://gephi.org/toolkit).
+This [Toolkit Example](How-to-code-with-the-Toolkit) is part of the toolkit-demos project, that can be downloaded from the [website](http://gephi.org/toolkit).
 
 ## Headless simple
 
