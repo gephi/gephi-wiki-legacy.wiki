@@ -7,16 +7,16 @@ Fork the project on GitHUb and clone the repository (replace username with your 
 
 ``git clone git@github.com:username/gephi-plugins.git``
 
-Now you can open the project in [Netbeans](http://netbeans.org/). Gephi development happens in Netbeans because Gephi is based on the awesome [Netbeans Platform](http://platform.netbeans.org/). The gephi-plugins folder is automatically recognized when opening a project in Netbeans. Right click on the project and select Run to start Gephi.
+Now you can open the project in [Netbeans](http://netbeans.org/). Gephi development happens in Netbeans because Gephi is based on the awesome [Netbeans Platform](http://platform.netbeans.org/). The gephi-plugins folder is automatically recognized when opening a project in Netbeans. Right click on the project and select **Run** to start Gephi.
 
-You can also run Gephi from the command-line using the 'ant run' command.
+You can also run Gephi from the command-line using the `ant run` command.
 
 ## Create a plugin
 
-1. In Netbeans, expand the Gephi Plugins project and right-click on Modules. Select Add New...
-- Enter the plugin name: MyFirstPlugin and click Next.
-- In the next panel, enter a unique codebase name, for instance org.myname.myfirstplugin and click Finish.
-- In the Netbeans Project tree, you should see now your module MyFirstPlugin. Expand it to find its Source Package. Here you will place your code.
+1. In Netbeans, expand the **Gephi Plugins** project and right-click on Modules. Select **Add New...**
+- Enter the plugin name: *MyFirstPlugin* and click **Next**.
+- In the next panel, enter a unique codebase name, for instance *org.myname.myfirstplugin* and click **Finish**.
+- In the Netbeans Project tree, you should see now your module *MyFirstPlugin*. Expand it to find its Source Package. Here you will place your code.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5605694/d400f588-940a-11e4-83c8-ee7c9e847293.png)
 New module Step 1
@@ -31,9 +31,9 @@ You created a plugin, which doesn't do anything for the moment. When you build G
 
 ## Brand your plugin
 
-1. Right-click on your plugin project MyFirstPlugin and select Properties.
-- Select Display on the left panel and fill Display Category, Short Description and Long Description.
-- Select Packaging on the left panel and fill License, Homepage (if exists) and Author information.
+1. Right-click on your plugin project *MyFirstPlugin* and select **Properties**.
+- Select **Display** on the left panel and fill **Display Category**, **Short Description** and **Long Description**.
+- Select **Packaging** on the left panel and fill **License**, **Homepage** (if exists) and **Author** information.
 - Click on OK to validate changes.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5605707/4ab0abba-940b-11e4-9e6d-d0615db0044b.png)
@@ -46,7 +46,7 @@ Branding Step 2
 
 When you successfully tested your plugin, it's time to create a release.
 
-1. Right-click on the project and select Package As and then NMBs.
-- Go to the build folder and find the created plugin-release.zip file. Individual NBM files (one per each module) are packaged in this zip.
+1. Right-click on the project and select **Package As** and then **NMBs**.
+- Go to the **build** folder and find the created *plugin-release.zip* file. Individual NBM files (one per each module) are packaged in this zip.
 
 Now you can publish you plugin on the [Gephi Marketplace](https://marketplace.gephi.org).
