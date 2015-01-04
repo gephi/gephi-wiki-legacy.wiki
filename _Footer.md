@@ -1,1 +1,1 @@
-[[Manuals]] | [[Community]] | [[Plugins]] | [[Research]]
+[[Manuals]] | [[Community]] | [[Plugins]] | [[Toolkit]] | [[Research]]
