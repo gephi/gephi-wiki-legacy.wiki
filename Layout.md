@@ -6,7 +6,7 @@ Please look at Plugin [[Quick Start]] to know how to create a new Netbeans Modul
 
 ### Set Dependencies
 
-Add `LayoutAPI`, `GraphAPI` (`UtilitiesAPI` for `@ServiceProvider` see below and LookupAPI since it's almost always useful) modules as dependencies for your plugin module *MyLayout*. See [[How To Set Module Dependencies]].
+Add `LayoutAPI`, `GraphAPI` (`UtilitiesAPI` for `@ServiceProvider` see below and `LookupAPI` since it's almost always useful) modules as dependencies for your plugin module *MyLayout*. See [[How To Set Module Dependencies]].
 
 ### Create LayoutBuilder
 
@@ -25,7 +25,7 @@ public class MyLayoutBuilder implements LayoutBuilder {
 
 ### Create Layout
 
-Create a new class that implements `Layout`. This is the place the algorithm belongs.
+Create a new class that implements [`Layout`](http://gephi.org/docs/api/org/gephi/layout/spi/Layout.html). This is the place the algorithm belongs.
 
 Methods `canAlgo()`, `initAlgo()`, `goAlgo()` and `endAlgo()` are the logic of the algorithm. But the algorithm is manipulating a graph, so where is this graph? The graph can be get from the `GraphModel`, which is injected through the `setGraphModel()` method (fill `setGraphModel()` with `this.graphModel = graphModel;`). The system always sets this graph model before `initAlgo()` is called.
 
@@ -61,7 +61,7 @@ Note that you need to create proper getter and setter for each property you want
 
 A special mechanism is available if you need to store temporary objects in nodes. In the following example, we will create a new type of layout data which stores a dx and dy value.
 
-Create a new *MyLayoutData* class that implements LayoutData and add two floats dx and dy.
+Create a new *MyLayoutData* class that implements [`LayoutData`](http://gephi.org/docs/api/org/gephi/graph/spi/LayoutData.html) and add two floats dx and dy.
 How to init? Place the following code at the beginning of `goAlgo()`:
 
 ```java
