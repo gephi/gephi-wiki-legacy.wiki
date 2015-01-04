@@ -54,15 +54,15 @@ Most books are available in our [Amazon Store](http://astore.amazon.com/gephi-20
 
 ## Free/Libre Open Source Softwares (FLOSS)
 
-* The Open Source Way: <http://www.theopensourceway.org/>
-* Eric S. Raymond. The cathedral and the bazaar. Essay, 1997
-* D. Katz: Getting Your Open Source Project to 1.0
+* The Open Source Way. [link](http://www.theopensourceway.org/).
+* Eric S. Raymond. The cathedral and the bazaar. Essay, 1997. [link](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/).
+* D. Katz: Getting Your Open Source Project to 1.0. [link](http://damienkatz.net/2010/07/getting_your_open_source_proje_1.html).
 
 ### Programming
 
 * Practical API Design: Confessions of a Java Framework Architect, Jaroslav Tulach. [buy](http://astore.amazon.com/gephi-20/detail/1430209739).
 * Effective Java (2nd Edition), Joshua Bloch. [buy](http://astore.amazon.com/gephi-20/detail/0321356683).
-* How to Design a Good API and Why it Matters, Joshua Bloch
+* How to Design a Good API and Why it Matters, Joshua Bloch. [link](http://lcsd05.cs.tamu.edu/slides/keynote.pdf).
 * Java Concurrency in Practice, Brian Goetz, Tim Peierls, Joshua Bloch, Joseph Bowbeer, David Holmes, Doug Lea. [buy](http://astore.amazon.com/gephi-20/detail/0321349601).
 * The Definitive Guide to NetBeans™ Platform, Heiko Boeck. [buy](http://astore.amazon.com/gephi-20/detail/1430224177).
 * W. Stevens, G. Myers, L. Constantine, "Structured Design", IBM Systems Journal, 13 (2), 115-139, 1974
