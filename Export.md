@@ -33,7 +33,7 @@ public FileType[] getFileTypes() {
 }
 ```
 
-Add `@ServiceProvider` annotation to your builder class to declare you are implementing an `Exporter` service. Add the following line before *MyExporterBuilder* class definition,a s shown below:
+Add `@ServiceProvider` annotation to your builder class to declare you are implementing an `Exporter` service. Add the following line before *MyExporterBuilder* class definition, as shown below:
 
 ```java
 @ServiceProvider(service = GraphFileExporterBuilder.class)
