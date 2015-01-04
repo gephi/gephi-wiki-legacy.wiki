@@ -20,7 +20,7 @@ Not recommended, but it's possible to unpack manually using unpack200 installed 
 - Go to the netbeans/modules/ folder, you should have a 'pack.gz' file
 - Run the 'unpack200' command with the name of the file and the name of the JAR file to create, it should work if you have installed the Java JDK
 
-unpack200 FILE.pack.gz FILE.jar
+``unpack200 FILE.pack.gz FILE.jar``
 
 Repeat the operations above for all the NBMs files of the plug-in and include these JARs in your CLASSPATH.
 
