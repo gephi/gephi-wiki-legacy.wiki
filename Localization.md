@@ -31,30 +31,30 @@ The Transifex client is available [here](http://docs.transifex.com/developer/cli
 #### Setup
 
 Initialize Transifex for Gephi (done only once and for all):
-* Execute properties2pot.sh to refresh the local template files (POT).
-* Execute python set_transifex.py to scan recursively the Gephi repository and add POT files and existing PO files to the local Transifex config file (in .tx/config).
-* Execute $tx push -t to push local translations (PO files) to the Transifex platform.
+* Execute `properties2pot.sh` to refresh the local template files (POT).
+* Execute `python set_transifex.py` to scan recursively the Gephi repository and add POT files and existing PO files to the local Transifex config file (in *.tx/config*).
+* Execute `tx push -t` to push local translations (PO files) to the Transifex platform.
 
 #### Update template files
 
-* After modifying a Bundle.properties file or creating a new Gephi module, execute properties2pot.sh to refresh the POT files.
-* Execute tx push -s to push sources (POT files) to Transifex platform.
+* After modifying a Bundle.properties file or creating a new Gephi module, execute `properties2pot.sh` to refresh the POT files.
+* Execute `tx push -s` to push sources (POT files) to Transifex platform.
 
 #### Synchronize the repository
 
-* Execute tx pull -f to pull the translations (PO files) once translations are done. The local repository does now contain the up-to-date translations.
-* Execute po2properties.sh to update the .properties files. The translations are now available in the Gephi UI.
+* Execute `tx pull -f` to pull the translations (PO files) once translations are done. The local repository does now contain the up-to-date translations.
+* Execute `po2properties.sh` to update the .properties files. The translations are now available in the Gephi UI.
 
 #### After adding a new Gephi module
 
-If we add a module called "org-gephi-data-attributes-api":
-* Execute properties2pot.sh to refresh the local POT files.
-* Execute tx set --auto-local -r gephi.org-gephi-data-attributes-api --source-language=en --source-file org-gephi-data-attributes-api.pot "<lang>.po". This means "automatically find translations for this resource in this folder with this expression". This action updates the local Transifex config file (in .tx/config).
-* Execute tx push -s to push sources (POT files) to Transifex platform.
+If we add a module called *org-gephi-data-attributes-api*:
+* Execute `properties2pot.sh` to refresh the local POT files.
+* Execute `tx set --auto-local -r gephi.org-gephi-data-attributes-api --source-language=en --source-file org-gephi-data-attributes-api.pot "<lang>.po"`. This means "automatically find translations for this resource in this folder with this expression". This action updates the local Transifex config file (in .tx/config).
+* Execute `tx push -s` to push sources (POT files) to Transifex platform.
 
 #### After removing a Gephi module
 
-* Delete the related lines in .tx/config
+* Delete the related lines in *.tx/config*
 * Manually remove its resources on the Transifex platform.
 
 ### Tools
