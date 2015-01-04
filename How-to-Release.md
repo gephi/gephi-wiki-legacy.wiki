@@ -86,3 +86,86 @@ After the release is done,
 
 * Upload the NBMs files on the Gephi FTP
 * Go on Gephi Website Admin and refresh the catalog.xml
+
+## Release for Windows/Linux
+
+* Right-click on the project and select 'Build ZIP Distribution' or call the fowwloing ant target (with ANT >= 1.8)
+
+``ant build-zip``
+
+Look into 'dist' folder for the result. The Zip contains Windows executable and Linux script.
+
+### Make windows installer
+
+The windows installer is done with the free tool [InnoSetup](http://www.jrsoftware.org/isinfo.php).
+It works with a simple script file (extension .iss) which have to be modified before each release.
+The script is located on a bazaar branch.
+
+* Download and install InnoSetup
+* Get the branch content
+
+``bzr branch lp:~gephi.team/gephi/windows-installer``
+
+* Unzip the ZIP distribution in the same directory.
+* Open the gephi-0.7.iss file with InnoSetup
+* Edit the script (see below)
+* Compile the file in InnoSetup. That will create the setup executable. Try it.
+
+Script updates:
+* In the script, change `gephi07beta.exe` with the new name of the executable located in the bin directory. That is actually the `app.name` defined in Netbeans.
+* If it's a major version, going from 0.7 to 0.8 for example, update the **AppVerName**, **DefaultDirName** and **DefaultGroupName**
+* Update **OutputBaseFilename** by respecting the same naming convention
+* Update with the new 'app.name' where it's necessary
+* The '[InstallDelete]' at the end says what should be cleaned before installing. If it's not a major release, put here the install folders with the app.name.
+
+## Release for Mac OS X
+
+* Right-click on the project and select 'Build Mac OS X Application' or call the fowwloing ant target (with ANT >= 1.8)
+
+``ant build-mac``
+
+Note that the Mac OS App must be built either on Mac or Linux.
+* Right-click on the **app** and **Show package contents**. Look for the configuration file `etc/gephi.conf` and edit it.
+* Replace the default `-J-Xms64m -J-Xmx512m` by `-J-Xms64m -J-Xmx256m`. We lower the maximum memory on Mac because they traditionnaly have less memory than PCs.
+* Transform the APP into a DMG file by calling
+
+``hdiutil create -srcfolder gephi.app gephi.dmg``
+
+## Deploy changes on AutoUpdate
+
+This is very simple:
+* Increment the **Specification Version** of all modules that you need to update
+* Create NBMs for the particular module(s) or for all project (safer). Right-click on the Gephi project and select "Create NBMs".
+* Upload the NBMs files on the Gephi FTP
+* Go on Gephi Website Admin and refresh the catalog.xml
+
+## Release the Toolkit
+
+see [[How to build the Gephi Toolkit]].
+The toolkit release versions come from the trunk revision number (REVNO).
+Below is the content of the **gephi-toolkit-0.7.REVNO-all** package. Some Netbeans project files have been ignored.
+
+```
+-gephi-toolkit-0.7.REVNO-all
+--gephi-toolkit.jar
+--toolkit-javadoc.zip
+--README.txt
+--gephi-toolkit-demos
+---nbproject
+---src
+---README.txt
+---lib
+----gephi-toolkit.jar
+----toolkit-javadoc.zip
+----version.txt
+```
+
+The package should include the demos files, which can be pulled from
+<https://code.launchpad.net/~gephi.team/gephi/ToolkitDemos>
+Be sure to clean the demo project and keep only source files and netbeans project files.
+
+## Improve the system
+
+* Add a major release notification system, to inform users they have to download a new version. Look how Netbeans is doing that.
+* Deploy the Gephi Toolkit on a Maven repository
+* Create scripts when possible
