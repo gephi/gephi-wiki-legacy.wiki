@@ -4,6 +4,7 @@
 * [[Developer Handbook]]
 * [[Build|How to Build Gephi]]
 * [[Release|How to Release]]
+* [[Localization]]
 * [[GUI]]
 * [[Datasets]]
 * [[Troubleshooting]]
