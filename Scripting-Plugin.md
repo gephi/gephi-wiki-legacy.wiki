@@ -242,7 +242,7 @@ Or if you would like to match nodes that are into the "HR" or the "IT" departmen
 
 ```python
 >>> (dept == "HR") | (dept == "IT")
-```python
+```
 
 You can put together as many filters as you want. Don't forget the parenthesis around the filters, as they're necessary because of Python's operator precedence.
 
@@ -283,3 +283,88 @@ Finally, to add a filter to the Filters User Interface on Gephi, you just have t
 ```
 
 Now you should see a new filter called "42 year-old people from the HR department" on the UI. Note that the "name" parameter to the addFilter function is optional. 
+
+### Running Layouts
+
+There are two global functions that are used to running and stopping layouts execution from the console: runLayout and stopLayout.
+
+The function runLayout takes a single argument: a reference to the layout builder of the layout that is going to be executed. If you would like to run the ForceAtlas 2 algorithm, you would have to import it's builder and then run it, for instance:
+
+```python
+>>> import org.gephi.layout.plugin.forceAtlas2.ForceAtlas2Builder
+>>> runLayout(org.gephi.layout.plugin.forceAtlas2.ForceAtlas2Builder)
+```
+
+Of course, this is not good looking and not even easy to remember. To make this process more intuitive, the scripting plugin comes with aliases to the layout builders of all the layout algorithms that come with Gephi:
+
+- YifanHu
+- YifanHuProportional
+- ForceAtlas
+- ForceAtlas2
+- FruchtermanReingold
+- LabelAdjust
+- YifanHuMultiLevel
+- RandomLayout
+- ClockwiseRotate
+- CounterClockwiseRotate
+- Contract
+- Expand
+
+So, to run the ForceAtlas 2 algorithm, we can just execute the following command:
+
+```python
+>>> runLayout(ForceAtlas2)
+```
+
+If you want to run an algorithm for a given number of iterations, the runLayout function also has an optional argument called iters. Let's use this argument to run 500 iterations of the Yifan-Hu algorithm:
+
+```python
+>>> runLayout(YifanHu, iters = 500)
+```
+
+To force stop the execution of a layout algorithm that is being currently executed, you have to call the stopLayout function, which takes no arguments:
+
+```python
+>>> stopLayout()
+```
+
+### Exporting
+
+Since there aren't any customization options yet, exporting through the console is really straightforward. Everything is done just by calling the export function with the output file name as argument, for example:
+
+```python
+>>> export("/home/user/output.pdf")
+```
+
+Or if you want to export to a png image file:
+
+```python
+>>> export("/home/user/output.png")
+```
+
+### Using Third-Party Libraries
+
+There's a lot of Python/Jython code available on the web. Using third-party libraries with the Scripting Plugin is very simple, you just have to put the library in the "scripts" directory under the [Gephi user directory](https://github.com/gephi/gephi/wiki/Troubleshooting#where-are-user-files). On Linux, this path should be something like:
+
+```/home/luiz/.gephi/0.8.1/dev/scripts```
+
+Or like this, on Windows 7:
+
+```C:\Users\Luiz\AppData\Roaming\.gephi\0.8.1\dev\scripts```
+
+After putting the library on that path, you should be able to import its modules as described on the respective library's documentation. Remember that the Scripting Plugin is based on Jython, therefore some more complex Python libraries are not guaranteed to work properly without some code modifications.
+Additional Examples
+
+This section provides some interesting and more complex examples of the scripting plugin. Feel free to share your snippets here!
+
+To run these code snippets, you should save the code in a .py file and call the execfile() function with the full path to it. For instance:
+
+```python
+>>> execfile("/home/user/prim.py")
+```
+
+Relative paths work too, but they have to be relative to the run path (which is the path in which Gephi is installed, most of the times). This works for Windows too, but remember to escape the backslash characters from the file path like this:
+
+```python
+>>> execfile("C:\\Users\\user\\Documents\\prim.py")
+```
