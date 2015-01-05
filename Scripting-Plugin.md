@@ -346,11 +346,15 @@ Or if you want to export to a png image file:
 
 There's a lot of Python/Jython code available on the web. Using third-party libraries with the Scripting Plugin is very simple, you just have to put the library in the "scripts" directory under the [Gephi user directory](https://github.com/gephi/gephi/wiki/Troubleshooting#where-are-user-files). On Linux, this path should be something like:
 
-```/home/luiz/.gephi/0.8.1/dev/scripts```
+```
+/home/luiz/.gephi/0.8.1/dev/scripts
+```
 
 Or like this, on Windows 7:
 
-```C:\Users\Luiz\AppData\Roaming\.gephi\0.8.1\dev\scripts```
+```
+C:\Users\Luiz\AppData\Roaming\.gephi\0.8.1\dev\scripts
+```
 
 After putting the library on that path, you should be able to import its modules as described on the respective library's documentation. Remember that the Scripting Plugin is based on Jython, therefore some more complex Python libraries are not guaranteed to work properly without some code modifications.
 Additional Examples
