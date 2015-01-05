@@ -189,10 +189,10 @@ Or, we could simply do the following:
 
 Modifying the graph through the console is a straighforward process. The main graph object "g" has the following methods for modifying the graph structure:
 
-- addNode(): creates a new node on the graph.
-- addDirectedEdge(source, target): creates a directed edge between the source and target nodes.
-- addUndirectedEdge(source, target): creates an undirected edge between the source and target nodes.
-- addEdge(source, target): equivalent to addUndirectedEdge(source, target).
+- `addNode()`: creates a new node on the graph.
+- `addDirectedEdge(source, target)`: creates a directed edge between the source and target nodes.
+- `addUndirectedEdge(source, target)`: creates an undirected edge between the source and target nodes.
+- `addEdge(source, target)`: equivalent to `addUndirectedEdge(source, target)`.
 
 Using these methods, you could create two new nodes and connect them with an undirected edge by running the following commands:
 
