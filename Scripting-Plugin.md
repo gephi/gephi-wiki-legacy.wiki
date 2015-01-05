@@ -357,7 +357,8 @@ C:\Users\Luiz\AppData\Roaming\.gephi\0.8.1\dev\scripts
 ```
 
 After putting the library on that path, you should be able to import its modules as described on the respective library's documentation. Remember that the Scripting Plugin is based on Jython, therefore some more complex Python libraries are not guaranteed to work properly without some code modifications.
-Additional Examples
+
+## Additional Examples
 
 This section provides some interesting and more complex examples of the scripting plugin. Feel free to share your snippets here!
 
@@ -372,3 +373,136 @@ Relative paths work too, but they have to be relative to the run path (which is 
 ```python
 >>> execfile("C:\\Users\\user\\Documents\\prim.py")
 ```
+
+### Generating Random Graphs
+
+The following code snippet builds a random graph with 50 nodes and 50% of chance of an edge existing between two given nodes. After building the graph, it runs the Force Atlas layout algorithm for 500 iterations.
+
+```python
+import random
+ 
+# create nodes
+for i in range(50):
+	g.addNode()
+ 
+# create edges randomly
+for u in g.nodes:
+	for v in g.nodes:
+		if random.random() < 0.5:
+			g.addEdge(u, v)
+ 
+# run force atlas layout
+run_layout(ForceAtlas, iters=500)
+```
+
+### Depth-First Search
+
+The following code snippet shows how to traverse the graph by doing a [Depth-First Search](http://en.wikipedia.org/wiki/Depth-first_search) that starts from the node v1. Once the DFS algorithm visits a node, it will change its color to red.
+
+```python
+visited = set([])
+ 
+def dfs(u):
+	visited.insert(u)
+ 
+	u.color = red
+ 
+	for v in u.neighbors:
+		if v not in visited:
+			dfs(v)
+ 
+dfs(v1)
+```
+
+### Finding a Minimum Spanning Tree
+
+This code snippet shows an implementation of the [Prim's Algorithm](https://en.wikipedia.org/wiki/Prim%27s_algorithm) for finding the total weight of a minimum spanning tree on a given undirected graph.
+
+```python
+# the set of nodes that are not yet in the MST
+U = g.nodes
+ 
+# D[v] = the cost of adding node v to the MST
+D = {}
+for v in U:
+	D[v] = float('inf')
+ 
+# initially, the cost of adding some node to the MST is zero
+D[iter(U).next()] = 0
+ 
+# the total cost of the MST
+total = 0.0
+ 
+# while there are nodes to add to the tree
+while len(U) > 0:
+	# find the cheapest node that can be added
+	node = iter(U).next()
+	for v in U:
+		if D[v] < D[node]:
+			node = v
+ 
+	# add it to the MST
+	total += D[node]
+	U.remove(node)
+ 
+	# update the costs for the neighbor nodes
+	for e in node <-> U:
+		D[e.target] = min(D[e.target], e.weight)
+ 
+# print the total weight of the MST
+print "The total weight of the MST is %f" % total
+```
+
+### Finding a Shortest Path
+
+The following code finds a shortest path between two given nodes on the graph by using the [Bellman-Ford algorithm](http://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm). It also highlights a shortest path between the nodes on the graph, by coloring it red and graying out nodes and edges that are not in the path.
+
+```python
+def shortest_path(start, end):
+	# initialize distances and predecessor edges
+ 	dist, prev = {}, {}
+ 	for v in g.nodes:
+ 		dist[v], prev[v] = float('inf'), None
+ 	dist[start] = 0
+ 
+	# Bellman-Ford algorithm
+ 	for i in range(len(g.nodes)):
+ 		for e in g.edges:
+			if dist[e.target] > dist[e.source] + e.weight:
+				dist[e.target] = dist[e.source] + e.weight
+				prev[e.target] = e
+ 
+	# color all the nodes and edges as RGB 200, 200, 200
+	for v in g.nodes:
+		v.color = color(200, 200, 200)
+	for e in g.edges:
+		e.color = color(200, 200, 200)
+ 
+	# highlight a shortest path with the red color (if one exists)
+	if dist[end] < float('inf'):
+		e = prev[end]
+		end.color = red
+		while e != None:
+			e.color = red
+			e.source.color = red
+			e = prev[e.source]
+ 
+	# return the total weight of the path (distance)
+	return dist[end]
+```
+
+Note that this code only defines a function called shortest_path. Therefore, after loading this code with execfile, you'll have to call the function from the console like this:
+
+```python
+>>> shortest_path(v1, v3)
+```
+
+## Feedback
+
+###Reporting Bugs
+
+If you find a bug, please report it to our [Issues Tracker](https://github.com/gephi/gephi-plugins/issues?labels=python-scripting-plugin) at GitHub. Just make sure to assign the python-scripting-plugin label to the issue you're reporting.
+
+### Source Code
+
+The source code is available on the [python-scripting-plugin branch](https://github.com/gephi/gephi-plugins/tree/python-scripting-plugin) of the gephi-plugins repository on GitHub. 
