@@ -6,9 +6,9 @@ Some basic rules how we code in Gephi and how we use Netbeans:
 
 If you use libraries, wrap them into one or several modules. Further information here: http://wiki.netbeans.org/DevFaqWrapperModules
 
-The module codebase should be '''org.gephi.lib.NAME'''.
+The module codebase should be **org.gephi.lib.NAME**.
 
-Please send email to DEV mailing-list about that change and include it in the ChangeLog, not to forgot to update the [http://gephi.org/developers/license/ license page] on the website.
+Please send email to DEV mailing-list about that change and include it in the ChangeLog, not to forgot to update the [license page](http://gephi.org/developers/license/) on the website.
 
 ### Code formatting
 
@@ -67,7 +67,7 @@ You can directly include license texts in Netbeans using Tools>Templates.
 All open APIs (public interfaces) should have a complete Javadoc. This is important but commit to it only when you estimate a module is finished.
 In the mean time, be sure your real name appears completely in all classes you own. This is the minimum thing you should add. As for license, it can be done with Netbeans.
 
-It is recommended to read the Javadoc [http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html Good practices]. It gives guidance and rules to make good Javadoc.
+It is recommended to read the Javadoc [Good practices](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html). It gives guidance and rules to make good Javadoc.
 
 ### Module name convention
 
@@ -78,26 +78,16 @@ Please respect new modules naming convention:
 ### Codebase convention
 
 New modules should follow the following codebase rules:
-{| class="wikitable"
-|-
-| API
-| org.gephi.NAME.api
-|-
-| API Implementation
-| org.gephi.NAME
-|-
-| SPI
-| org.gephi.NAME.spi
-|-
-| SPI Implementation
-| org.gephi.NAME.plugin
-|-
-| SPI Implementation UI
-| org.gephi.ui.NAME.plugin
-|-
-| Desktop UI
-| org.gephi.desktop.NAME
-|}
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| API  | org.gephi.NAME.api  |
+| API Implementation  | org.gephi.NAME  |
+| SPI  | org.gephi.NAME.spi  |
+| SPI Implementation  | org.gephi.NAME.plugin  |
+| SPI Implementation UI  | org.gephi.ui.NAME.plugin  |
+| Desktop UI  | org.gephi.desktop.NAME  |
+
 
 ### Module branding
 
