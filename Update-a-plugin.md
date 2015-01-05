@@ -14,7 +14,7 @@ Right click on your plugin and select Properties. On the "API Versionning" tab i
 
 ## Step3: Upload on Gephi's website
 
-[[Image:User_plugins_center.png|380px|thumb|right ]]
+![user_plugins_center](https://cloud.githubusercontent.com/assets/10409342/5621854/8af24802-9508-11e4-8a78-79dba635414e.png)
 
 1. Go to http://gephi.org/plugins/
 2. Log in with your login/password on the right. 
