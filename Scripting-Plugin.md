@@ -157,7 +157,7 @@ These attributes work just like the nodes' attributes. So, if you want to see wh
 v2
 ```
 
-The Additional Operators
+### The Additional Operators
 
 If compared to Python, the Gython grammar has four additional operators for selecting edges. These operators work as follows:
 
@@ -177,10 +177,109 @@ Now let's say you want to update an attribute of these edges. For example, to se
 ```python
 >>> our_edges = set([v3, v4, v5]) -> g.nodes
 >>> our_edges.weight = 2.5
-```python
+```
 
 Or, we could simply do the following:
 
 ```python
 >>> (set([v3, v4, v5]) -> g.nodes).weight = 2.5
 ```
+
+### Modifying the Graph
+
+Modifying the graph through the console is a straighforward process. The main graph object "g" has the following methods for modifying the graph structure:
+
+- addNode(): creates a new node on the graph.
+- addDirectedEdge(source, target): creates a directed edge between the source and target nodes.
+- addUndirectedEdge(source, target): creates an undirected edge between the source and target nodes.
+- addEdge(source, target): equivalent to addUndirectedEdge(source, target).
+
+Using these methods, you could create two new nodes and connect them with an undirected edge by running the following commands:
+
+```python
+>>> g.addNode()
+v1
+>>> g.addNode()
+v2
+>>> g.addUndirectedEdge(v1, v2)
+e1
+```
+
+Note that the addNode method tells us the id of the newly created node, while the same thing happens to the addUndirectedEdge method.
+
+The addNode method also has a very handy feature, for setting attributes while you're creating nodes. Let's create a new node with the green color and some given coordinates:
+
+```python
+>>> g.addNode(color = green, x = -32, y = 16)
+v3
+```
+
+To delete nodes and edges from the graph you can use the del statement like this:
+
+```python
+>>> del v2
+>>> del e3
+```
+
+### Applying Filters
+
+The scripting plugin makes building complex filters a really simple operation. All the nodes and edges' attributes are available through global variables on the console (even the nodes' topology attributes like degree, indegree and outdegree). To build filters, you only have to use these attributes with one of the comparison operators: `==, !=, >, <, >=` and `<=`.
+
+For instance, if you would like to create a filter that matches only nodes with degree greater than 5, you could type:
+
+```python
+>>> degree > 5
+<org.gephi.scripting.wrappers.GyFilter object at 0x2>
+```
+
+You can build more complex filters with the & and | operators, which correspond to the AND and OR logical operators. For instance, if you have a node attribute "age" and you would like to match nodes older than 21 that have at least one neighbor (degree >= 1):
+
+```python
+>>> (age > 21) & (degree >= 1)
+```
+
+Or if you would like to match nodes that are into the "HR" or the "IT" departments:
+
+```python
+>>> (dept == "HR") | (dept == "IT")
+```python
+
+You can put together as many filters as you want. Don't forget the parenthesis around the filters, as they're necessary because of Python's operator precedence.
+
+Even though the above examples teach you how to build filters, that code is pretty much useless until now. Let's create a new filter again (based on the first example) and, this time, apply it to the main graph. To do that, you have to use the filter method from the main graph object ("g" or "graph"). The filter method is really simple, it applies the filter that is passed as parameter and returns a subgraph that is the result of the filtering operation:
+
+```python
+>>> mySubGraph = g.filter(degree > 5)
+```
+
+Note that the resulting subgraph object has the same methods and attributes as the main graph object "g". This means that you can get the nodes and edges through the nodes and edges attributes or even apply more filters to your subgraph through the filter method:
+
+```python
+>>> mySubGraph.nodes
+set([v1, v5])
+>>> myOtherSubGraph = mySubGraph.filter(age > 42)
+```
+
+The only difference between a subgraph object and the main graph object "g" is that the addNode and addEdge methods are not available on the subgraph. Since the nodes attribute from the subgraph object is just a regular Python set, you can check if a given node is in a subgraph by typing:
+
+```python
+>>> v1 in mySubGraph.nodes
+True
+>>> v2 in mySubGraph.nodes
+False
+```
+
+To see a subgraph in the Graph View component of Gephi, you can just assign it to the "visible" global variable or call the setVisible function:
+
+```python
+>>> visible = mySubGraph
+>>> setVisible(myOtherSubGraph)
+```
+
+Finally, to add a filter to the Filters User Interface on Gephi, you just have to use the addFilter function:
+
+```python
+>>> addFilter((dept == "HR") & (age == 42), name = "42 year-old people from the HR department")
+```
+
+Now you should see a new filter called "42 year-old people from the HR department" on the UI. Note that the "name" parameter to the addFilter function is optional. 
