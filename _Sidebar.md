@@ -36,7 +36,6 @@
 * [[Extend Data Laboratory]]
 * [[Preview renderer]]
 * [[Add a module panel]]
-* [[Add a module panel]]
 * [[Add a submenu]]
 * [[Build a plugin without Gephi source code]]
 * [[Update a plugin]]
