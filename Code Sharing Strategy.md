@@ -95,14 +95,14 @@ Branding options for Netbeans modules. Set it from module Properties > Display.
 
 * Display name can have whitespace
 * Display Category:
-** '''Gephi Core''' for all '''API''' and '''Impl''' modules
-** '''Plugin''' for all '''Plugin''' and '''PluginUI''' modules
-** '''Libraries''' for all libs
-** '''Gephi UI''' for all '''Desktop''' modules
+  * **Gephi Core** for all **API** and **Impl** modules
+  * **Plugin** for all **Plugin** and **PluginUI** modules
+  * **Libraries** for all libs
+  * **Gephi UI** for all **Desktop** modules
 
 And don't forget to set the license and author in the Build > Packaging settings.
 
-License should be '''../gpl-3.0.txt''' and Author '''Gephi.org'''
+License should be **../gpl-3.0.txt** and Author **Gephi.org**
 
 ## Distributed development
 
@@ -110,7 +110,7 @@ License should be '''../gpl-3.0.txt''' and Author '''Gephi.org'''
 
 Follow these links to get started with the development environment:
 * [[Gephi Developer Handbook]]
-* [https://github.com/gephi/gephi/issues Issues on Github]
+* [Issues on Github](https://github.com/gephi/gephi/issues)
 
 ### Git at Gephi
 
@@ -137,7 +137,7 @@ If you 'staged' something you didn't ant to stage run <code>git reset FILES</cod
 * Don't commit changes in modules you are not working on. It happens that Netbeans will override some random xml or properties file. Don't commit those and revert them use 'git checkout'.
 * If you encounter a conflict and you're not sure how to fix it, don't try random things. Ask we can help :-)
 
-Command line is fine for Git but you can also use [https://code.google.com/p/tortoisegit/ TortoiseGit] on Windows or [http://gitx.frim.nl/ GitX] if you're on Mac. A Netbeans Git module exists but is still in beta, so you should avoid using it.
+Command line is fine for Git but you can also use [TortoiseGit](https://code.google.com/p/tortoisegit/) on Windows or [http://gitx.frim.nl/ GitX] if you're on Mac. A Netbeans Git module exists but is still in beta, so you should avoid using it.
 
 ### Merging branches
 
@@ -167,6 +167,6 @@ All bugs for hot fixes should be developed in release branches. For instance, if
 
 ### Auto-Update
 
-Thanks to Netbeans Platform, Gephi has an auto-update feature. Update is done according to the "Specification version" for each module. Therefore, if you made a change that will be deployed through auto-update, increment the '''Specification Version''' of all modules you touched.
+Thanks to Netbeans Platform, Gephi has an auto-update feature. Update is done according to the "Specification version" for each module. Therefore, if you made a change that will be deployed through auto-update, increment the **Specification Version** of all modules you touched.
 
 [[Category:HowTo]]
