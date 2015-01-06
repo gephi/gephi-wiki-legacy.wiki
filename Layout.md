@@ -1,6 +1,6 @@
 This How To shows how to create a new layout algorithm in Gephi.
 
-Please look at Plugin [[Quick Start]] to know how to create a new Netbeans Module. When you have your plugin module, that we will call *MyLayout*, you can start this tutorial.
+Please look at [[Plugin Quick Start]] to know how to create a new Netbeans Module. When you have your plugin module, that we will call *MyLayout*, you can start this tutorial.
 
 ## Create a new Layout
 
