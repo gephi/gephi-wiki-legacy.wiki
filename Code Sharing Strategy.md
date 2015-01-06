@@ -168,5 +168,3 @@ All bugs for hot fixes should be developed in release branches. For instance, if
 ### Auto-Update
 
 Thanks to Netbeans Platform, Gephi has an auto-update feature. Update is done according to the "Specification version" for each module. Therefore, if you made a change that will be deployed through auto-update, increment the **Specification Version** of all modules you touched.
-
-[[Category:HowTo]]
