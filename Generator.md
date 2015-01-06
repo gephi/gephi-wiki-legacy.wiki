@@ -1,6 +1,6 @@
 This HowTo shows how to create a new graph generator in Gephi.
 
-Please look at Plugin [[Quick Start]] to know how to create a new Netbeans Module. When you have your plugin module, that we will call *MyGenerator*, you can start this tutorial.
+Please look at [[Plugin Quick Start]] to know how to create a new Netbeans Module. When you have your plugin module, that we will call *MyGenerator*, you can start this tutorial.
 
 ## Create a new Generator
 
