@@ -16,8 +16,18 @@ Right click on your plugin and select Properties. On the "API Versionning" tab i
 
 ![gephi_marketplace](https://marketplace.gephi.org/wp-content/uploads/2012/11/gmk2-300x82.png?71aaf5)
 
+### Uploda a new plugin
+
 1. Go to https://marketplace.gephi.org/
-2. Click on the **List your own > New plugin** menu item
-3. Log in
-4. Follow the instructions to upload the file.
-5. Wait for and admin approval. You will receive a notification by email when it is published.
+- Click on the **List your own > New plugin** menu item
+- Log in
+- Follow the instructions to upload the file.
+- Wait for and admin approval. You will receive a notification by email when it is published.
+
+### Update an existing plugin
+
+
+1. Go to https://marketplace.gephi.org/
+- Log in
+- Go to your user profile
+- Select the plugin to update and follow instructions to upload a new version
