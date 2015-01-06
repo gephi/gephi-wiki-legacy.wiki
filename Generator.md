@@ -6,7 +6,7 @@ Please look at [[Plugin Quick Start]] to know how to create a new Netbeans Modul
 
 ### Set Dependencies
 
-Add `Lookup`, `GraphAPI` and `LongTaskAPI` modules as dependencies for your plugin module *MyGenerator*. [[See How To Set Module Dependencies]].
+Add `Lookup`, `GraphAPI` and `LongTaskAPI` modules as dependencies for your plugin module *MyGenerator*. See [[How To Set Module Dependencies]].
 
 ### Create Generator
 
