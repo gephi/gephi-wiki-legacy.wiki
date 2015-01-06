@@ -1,4 +1,4 @@
-* [[Quick Start]]
+* [[Quick Start|Plugin Quick Start]]
 * [[Layout]]
 * [[Statistics]]
 * [[Import]]
