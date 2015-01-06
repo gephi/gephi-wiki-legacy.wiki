@@ -142,3 +142,132 @@ public void renderSVG(Item item, SVGTarget target, PreviewProperties properties)
 ```
 
 Look at renderers examples in the [PreviewPlugin](https://github.com/gephi/gephi/tree/master/modules/PreviewPlugin) module.
+
+## Overwrite an existing renderer
+
+The default renderers can be overridden or extended.
+Extend or replace an existing renderer
+
+To extend or completely replace a default Renderer by your own implementation, create a new Renderer and set the annotation like below. In addition add [[Preview Plugin]] module as a dependency.
+
+`@ServiceProvider(service=Renderer.class, position=XXX) public class MyRenderer extends NodeRenderer`
+
+Being XXX the new position of the renderer Then you can reuse parts of the base class or just override them.
+
+Default renderers are:
+
+- `org.gephi.preview.plugin.renderers.NodeRenderer`
+- `org.gephi.preview.plugin.renderers.EdgeRenderer`
+- `org.gephi.preview.plugin.renderers.NodeLabelRenderer`
+- `org.gephi.preview.plugin.renderers.EdgeLabelRenderer`
+- `org.gephi.preview.plugin.renderers.ArrowRenderer`
+
+## Appendix
+
+### Custom properties
+
+Properties are usually default Java primitives like `Float` or `Color`. Custom property types can be used if a valid property editor is defined. Property editors define how a property value should be serialized and provide a custom UI to let the user modify the value. For instance to define a new property type `NumberRange` one could create a UI with two text fields to enter number ranges.
+
+Create the new type class and then create a new property editor:
+
+```java
+public class NumberRangePropertyEditor extends java.beans.PropertyEditorSupport {
+        @Override
+        public Component getCustomEditor() {
+                //TODO returns custom JPanel
+        }
+ 
+        @Override
+        public String getAsText() {
+                //TODO returns the value as string
+        }
+ 
+        @Override
+        public void setAsText(String text) {
+                //TODO set value from the text
+        }
+ 
+        @Override
+        public boolean supportsCustomEditor() {
+                return true;
+        }
+}
+```
+
+One can find property editors examples in the [DesktopPreview](https://github.com/gephi/gephi/tree/master/modules/DesktopPreview) module.
+
+### Complex pre-process
+
+In each renderer the `preProcess()` method allows to access all preview data and execute complex algorithms.
+
+### How to read all items of a particular type
+
+Simply by querying the preview model:
+
+```java
+Item[] edgeItems = previewModel.getItems(Item.EDGE);
+```
+
+### How to use constants and data generated in pre-process
+
+Renderers should remain **stateless**. That means one shouldn't define any variable or fields in the renderer class itself. Instead all data can be put in the property system.
+
+Here is an example how to calculate the min and max edge weight in the `preProcess()` and use it in `render()`:
+
+```java
+public void preProcess(PreviewModel previewModel) {
+    PreviewProperties properties = previewModel.getProperties();
+    Item[] edgeItems = previewModel.getItems(Item.EDGE);
+ 
+    for (Item edge : edgeItems) {
+        minWeight = Math.min(minWeight, (Float) edge.getData(EdgeItem.WEIGHT));
+        maxWeight = Math.max(maxWeight, (Float) edge.getData(EdgeItem.WEIGHT));
+    }
+    properties.putValue("weight.min", minWeight);
+    properties.putValue("weight.max", maxWeight);
+}
+ 
+public void render(Item item, RenderTarget target, PreviewProperties properties) {
+    float minWeight = properties.getFloatValue("weight.min");
+    float maxWeight = properties.getFloatValue("weight.max");
+    ...
+}
+```
+
+For additional data generated per item, simply call `item.setData()`.
+
+### Default item data
+
+**Node**
+- x (float)
+- y (float)
+- size (float)
+- color (color)
+
+**Edge**
+- weight (float)
+- directed (boolean)
+- mutual (boolean)
+- self_loop (boolean)
+- meta_edge (boolean)
+- color (color)
+
+**Node Label**
+- label (string)
+- color (color)
+- size (float)
+- width (float)
+- height (float)
+- visible (boolean)
+
+**Edge Labels**
+- label (string)
+- color (color)
+- size (float)
+- width (float)
+- height (float)
+- visible (boolean)
+
+**Edges have additional data set by the default edge renderer:**
+- source (nodeitem)
+- target (nodeitem)
