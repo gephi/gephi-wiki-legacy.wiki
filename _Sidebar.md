@@ -25,7 +25,7 @@
 * [[Connectors]]
 
 ## Plugins
-* [[Quick Start]]
+* [[Plugin Quick Start]]
 * [[Layout]]
 * [[Statistics]]
 * [[Import]]
