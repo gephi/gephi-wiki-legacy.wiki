@@ -12,12 +12,12 @@ So, before uploading a new version of your plug-in, always increment the Specifi
 
 Right click on your plugin and select Properties. On the "API Versionning" tab increase the number of the specification version.
 
-## Step3: Upload on Gephi's website
+## Step3: Upload on the Gephi Marketplace
 
-![user_plugins_center](https://cloud.githubusercontent.com/assets/10409342/5621854/8af24802-9508-11e4-8a78-79dba635414e.png)
+![gephi_marketplace](https://marketplace.gephi.org/wp-content/uploads/2012/11/gmk2-300x82.png?71aaf5)
 
-1. Go to http://gephi.org/plugins/
-2. Log in with your login/password on the right. 
-3. Click on "My plugins", then select the plugin you want to update, and select "Update NBMs".
+1. Go to https://marketplace.gephi.org/
+2. Click on the **List your own > New plugin** menu item
+3. Log in
 4. Follow the instructions to upload the file.
 5. Wait for and admin approval. You will receive a notification by email when it is published.
