@@ -109,7 +109,7 @@ License should be **../gpl-3.0.txt** and Author **Gephi.org**
 ### Get started
 
 Follow these links to get started with the development environment:
-* [[Gephi Developer Handbook]]
+* [[Developer Handbook]]
 * [Issues on Github](https://github.com/gephi/gephi/issues)
 
 ### Git at Gephi
