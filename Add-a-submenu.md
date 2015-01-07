@@ -7,14 +7,14 @@ From a plugin it is easy to add a menu in the menubar, for instance in **Plugins
 ![addsubmenu-new-action](https://cloud.githubusercontent.com/assets/197285/5655118/77effff6-96ca-11e4-8a14-923e41cabee0.png)
 
 - **Step 2**: Then click on **Next**, be sure **Always Enabled** is checked and **Next** again.
+- **Step 3**: In the **Menu** option, select where you want your submenu to be put. Select **Plugins** to be put in this menu.
 
 ![addsubmenu-new-action-gui](https://cloud.githubusercontent.com/assets/197285/5655120/78224dbc-96ca-11e4-8deb-04f3f52d3de0.png)
 
-- **Step 3**: In the **Menu** option, select where you want your submenu to be put. Select **Plugins** to be put in this menu.
+- **Step 4**: Click on **Next** and fill the class name, as well as the display name.
 
 ![addsubmenu-new-action-name](https://cloud.githubusercontent.com/assets/197285/5655121/7827d8c2-96ca-11e4-8d80-506e5ee48d4f.png)
 
-- **Step 4**: Click on **Next** and fill the class name, as well as the display name.
 - **Step 5**: Finally, click on **Next** to create the file.
 
 ![addsubmenu-new-action-result](https://cloud.githubusercontent.com/assets/197285/5655119/781fd820-96ca-11e4-883c-4ea57cf1eaaf.png)
