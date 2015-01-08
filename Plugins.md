@@ -9,7 +9,6 @@
 * [[Extend Data Laboratory]]
 * [[Preview renderer]]
 * [[Add a module panel]]
-* [[Add a module panel]]
 * [[Add a submenu]]
 * [[Update a plugin]]
 * [[Code Sharing Strategy]]
