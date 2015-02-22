@@ -10,3 +10,8 @@ In this algorithm, the sum of the force vectors determines which direction a nod
 
 `org.gephi.layout.plugin.fruchterman.FruchtermanReingold.java`
 Author: Mathieu Jacomy.
+
+### Additional Reading
+
+- http://en.wikipedia.org/wiki/Force-based_algorithms
+- https://nwb.slis.indiana.edu/community/?n=VisualizeData.Fruchterman-Rheingold
