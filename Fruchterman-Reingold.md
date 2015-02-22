@@ -14,4 +14,3 @@ Author: Mathieu Jacomy.
 ### Additional Reading
 
 - http://en.wikipedia.org/wiki/Force-based_algorithms
-- https://nwb.slis.indiana.edu/community/?n=VisualizeData.Fruchterman-Rheingold
