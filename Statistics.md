@@ -1,8 +1,15 @@
+## Available statistics
+
+- [[Average Clustering Coefficient]]
+- [[Average Path Length]]
+- [[Betweenness Centrality]]
+- [[Closeness Centrality]]
+
+## Create a new Metric
+
 This HowTo shows how to create a new statistic/metric algorithm in Gephi.
 
 Please look at [[Plugin Quick Start]] to know how to create a new Netbeans Module. When you have your plugin module, that we will call *MyMetric*, you can start this tutorial.
-
-## Create a new Metric
 
 ### Set Dependencies
 
