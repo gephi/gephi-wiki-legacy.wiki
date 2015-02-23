@@ -4,6 +4,15 @@
 - [[Average Path Length]]
 - [[Betweenness Centrality]]
 - [[Closeness Centrality]]
+- [[Connected Components]]
+- [[Degree]]
+- [[Degree Power Law]]
+- [[Diameter]]
+- [[Eigenvector Centrality]]
+- [[Graph Density]]
+- [[HITS]]
+- [[Modularity]]
+- [[PageRank]]
 
 ## Create a new Metric
 
