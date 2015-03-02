@@ -1,5 +1,6 @@
 Measures how well a network decomposes into modular communities. 
-Objective
+
+### Objective
 
 A high modularity score indicates sophisticated internal structure.
 This structure, often called a community structure, describes how the the network is compartmentalized into sub-networks. These sub-networks (or communities) have been shown to have significant real-world meaning.
