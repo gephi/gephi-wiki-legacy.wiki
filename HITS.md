@@ -22,7 +22,7 @@ This code was implemented by Patrick McSweeney.
 
 ### Implemented Algorithm
 
-Kleinberg, Jon (1999). "Authoritative sources in a hyperlinked environment" (PDF). Journal of the ACM 46 (5): 604–632. doi:10.1145/324133.324140. [PDF](http://www.cs.cornell.edu/home/kleinber/auth.pdf)
+Kleinberg, Jon (1999). "Authoritative sources in a hyperlinked environment". Journal of the ACM 46 (5): 604–632. doi:10.1145/324133.324140. [PDF](http://www.cs.cornell.edu/home/kleinber/auth.pdf)
 
 ### Reference
 
