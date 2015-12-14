@@ -74,4 +74,4 @@ Search for a string by doing **Edit > Find in Projects** (Ctrl + Maj + F), with 
 ### Resources
 
 * [Transifex Guide](http://docs.transifex.com/)
-* [PO File Format](http://www.gnu.org/software/hello/manual/gettext/PO-Files.html)
+* [Java Properties File Format](http://docs.transifex.com/formats/java-properties/)
