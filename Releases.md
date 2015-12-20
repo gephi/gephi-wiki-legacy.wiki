@@ -1,8 +1,100 @@
 ## Gephi 0.9.0 (Dec 20 2015)
 
+### New features highlight
+
+- Compatibility with Java 7 and 8 on all platforms
+- Performance and memory-usage improvements thanks to a redesigned core
+- New _Appearance_ module that merges the _Ranking_ and _Partition_ modules
+- New palette chooser and generator for partitions. The generator algorithm is designed to find the most suitable color palette
+- Multi-graph support, it's now possible to import multiple edges with different relationship types between nodes
+- Dynamic graphs can now be represented by a collection of timestamps, in addition of intervals
+- Multiple graphs can be imported at the same time, typically a collection of graphs at different timestamps
+
+### Other new or improved features
+
+- Auto-apply on dynamic partition ([#606](https://github.com/gephi/gephi/issues/#606))
+- Workspace selection as tabs ([#1105](https://github.com/gephi/gephi/issues/#1105))
+- Add Applications shortcut in DMG file ([#1117](https://github.com/gephi/gephi/issues/#1117))
+- Implement directional zoom ([#1126](https://github.com/gephi/gephi/issues/#1126))
+- Add progress when taking screenshots ([#1133](https://github.com/gephi/gephi/issues/#1133))
+- Add support for color names and hex/oct codes in importers ([#1146](https://github.com/gephi/gephi/issues/#1146))
+- Add edge color parsing in GML importer ([#1147](https://github.com/gephi/gephi/issues/#1147))
+- Add multiple files import support ([#1150](https://github.com/gephi/gephi/issues/#1150))
+- GEXF 1.3 support for import/export ([#1152](https://github.com/gephi/gephi/issues/#1152))
+- Add Import Spreadsheet option to File menu ([#1155](https://github.com/gephi/gephi/issues/#1155))
+- Update ForceAtlas2 adaptive speed to better formula ([#1158](https://github.com/gephi/gephi/issues/#1158))
+- Add Noverlap layout ([#1161](https://github.com/gephi/gephi/issues/#1161))
+- Add OpenOrd layout ([#1162](https://github.com/gephi/gephi/issues/#1162))
+- Add clear UI hook for mouse selection configuration panel ([#1165](https://github.com/gephi/gephi/issues/#1165))
+- Bundle JRE in Mac OS App ([#1170](https://github.com/gephi/gephi/issues/#1170))
+- Print application log to output window ([#1171](https://github.com/gephi/gephi/issues/#1171))
+- Add copy to clipboard context menu on Import's report panel ([#1182](https://github.com/gephi/gephi/issues/#1182))
+- Add new edge filter based on edge type ([#1189](https://github.com/gephi/gephi/issues/#1189))
+- Add filter that keeps only nodes that have self-loop ([#1203](https://github.com/gephi/gephi/issues/#1203))
+- Add import support for TGF graph format ([#1240](https://github.com/gephi/gephi/issues/#1240))
+
 ### Bugfixes
 
-- graphml `edgedefault` not handled to spec (issue #147)
+- graphml `edgedefault` not handled to spec ([#147](https://github.com/gephi/gephi/issues/#147))
+- Misleading average edge weights in dynamic networks ([#156](https://github.com/gephi/gephi/issues/#156))
+- Color the edge with the opposite node color when selected in Overview ([#292](https://github.com/gephi/gephi/issues/#292))
+- ImportController.getFileImporter() should match importer name and extension ([#319](https://github.com/gephi/gephi/issues/#319))
+- DOT parser is broken ([#320](https://github.com/gephi/gephi/issues/#320))
+- Control Command on Mac ([#327](https://github.com/gephi/gephi/issues/#327))
+- Can't import two files on the same time ([#338](https://github.com/gephi/gephi/issues/#338))
+- Excessive Redrawing of windows Mac OS X ([#401](https://github.com/gephi/gephi/issues/#401))
+- Database edge list UI not remembering settings, and a validation error ([#451](https://github.com/gephi/gephi/issues/#451))
+- Partition colors generated at each workspace switch ([#453](https://github.com/gephi/gephi/issues/#453))
+- Colors in partition filter inconsistent with real partition colors Filters ([#455](https://github.com/gephi/gephi/issues/#455))
+- Freeze color mappings across graphs ([#461](https://github.com/gephi/gephi/issues/#461))
+- Partition not applicable after filtering ([#471](https://github.com/gephi/gephi/issues/#471))
+- Change filter button aspect to "Stop" when filtering is active Filters ([#476](https://github.com/gephi/gephi/issues/#476))
+- No way to reset workspace layout ([#480](https://github.com/gephi/gephi/issues/#480))
+- Picking a second partition colour does not bring up the colour picker, but changes the colour ([#533](https://github.com/gephi/gephi/issues/#533))
+- Edge filter reduces displayed thickness of UNfiltered edges ([#538](https://github.com/gephi/gephi/issues/#538))
+- Preview outputs margin automatic fitting ([#572](https://github.com/gephi/gephi/issues/#572))
+- Node label outlines offset in Preview ([#654](https://github.com/gephi/gephi/issues/#654))
+- Appending to exiting graph resets layout ([#657](https://github.com/gephi/gephi/issues/#657))
+- Export filter as a true/false column does nothing ([#680](https://github.com/gephi/gephi/issues/#680))
+- Reset size option/dialog should default to the current default node size (10.0?) and not 1.0 ([#699](https://github.com/gephi/gephi/issues/#699))
+- Catch blank nodes during CSV import ([#723](https://github.com/gephi/gephi/issues/#723))
+- NumberFormatException when loading dot file containing "[H,S,V]" colors ([#739](https://github.com/gephi/gephi/issues/#739))
+- Gephi isn't compatible with Java 7 and 8 on all platforms (Windows, Mac OS X, Linux) ([#748](https://github.com/gephi/gephi/issues/#748))
+- No way to filter out nodes that do not have a particular value? ([#750](https://github.com/gephi/gephi/issues/#750))
+- WTF: Gephi deletes my GML file ([#757](https://github.com/gephi/gephi/issues/#757))
+- Make partition colors persistent with the attribute column ([#760](https://github.com/gephi/gephi/issues/#760))
+- Incorrect average degree on directed graphs ([#767](https://github.com/gephi/gephi/issues/#767))
+- Add edge issue: node id not displayed in the GUI Data Laboratory ([#782](https://github.com/gephi/gephi/issues/#782))
+- UNION filter does not work ([#809](https://github.com/gephi/gephi/issues/#809))
+- Gephi hangs when applying degree filter ([#813](https://github.com/gephi/gephi/issues/#813))
+- Networkx gexf parser conflict with gephi ([#818](https://github.com/gephi/gephi/issues/#818))
+- Error and file deletion when importing non-gzipped .gexf files ([#835](https://github.com/gephi/gephi/issues/#835))
+- Error while exporting a graph as a GML file ([#905](https://github.com/gephi/gephi/issues/#905))
+- GDF import defaults to "directed" edge type, should be "undirected" ([#906](https://github.com/gephi/gephi/issues/#906))
+- Center on graph is not working on flat graph ([#916](https://github.com/gephi/gephi/issues/#916))
+- Cannot open graph files in /tmp ([#918](https://github.com/gephi/gephi/issues/#918))
+- Gephi generates invalid GML files ([#919](https://github.com/gephi/gephi/issues/#919))
+- File can't have repeated column names ([#921](https://github.com/gephi/gephi/issues/#921))
+- Gephi should be DPI-aware or offer a DPI setting ([#961](https://github.com/gephi/gephi/issues/#961))
+- Duplicate dynamic attribute value in GEFX causes Gephi to fail silently ([#964](https://github.com/gephi/gephi/issues/#964))
+- gephi shouldn't delete files when it can't open them ([#1041](https://github.com/gephi/gephi/issues/#1041))
+- fail to parse valid DOT file if no node attribute present ([#1053](https://github.com/gephi/gephi/issues/#1053))
+- Edge colors are unnecessarily dark ([#1060](https://github.com/gephi/gephi/issues/#1060))
+- GraphML Importer doesn't recognize node attributes ([#1084](https://github.com/gephi/gephi/issues/#1084))
+- Add icon to rename workspace action ([#1104](https://github.com/gephi/gephi/issues/#1104))
+- Upgrade DBDrivers JDBC dependencies versions ([#1115](https://github.com/gephi/gephi/issues/#1115))
+- Error when saving a project file if the file has been deleted ([#1119](https://github.com/gephi/gephi/issues/#1119))
+- Gephi.app won't start from case-sensitive filesystem ([#1144](https://github.com/gephi/gephi/issues/#1144))
+- ImportGML forces all columns to be string even though Double is parsed ([#1151](https://github.com/gephi/gephi/issues/#1151))
+- Window title is truncated in some cases ([#1156](https://github.com/gephi/gephi/issues/#1156))
+- Memory leak when closing projects ([#1157](https://github.com/gephi/gephi/issues/#1157))
+- Control zoom so it can't move further than viewfield ([#1159](https://github.com/gephi/gephi/issues/#1159))
+- Rectangle selection with ctrl key doesn't work on OS X ([#1166](https://github.com/gephi/gephi/issues/#1166))
+- Filter duplicate doesn't properly clone properties ([#1190](https://github.com/gephi/gephi/issues/#1190))
+- Support quoted attributes in DOT import ([#1195](https://github.com/gephi/gephi/issues/#1195))
+- Color undirected edge with mixture of adjacent node colors in Overview ([#1211](https://github.com/gephi/gephi/issues/#1211))
+- Preview display with retina display support ([#1222](https://github.com/gephi/gephi/issues/#1222))
+- Make data laboratory refresh when the graph is filtered ([#1238](https://github.com/gephi/gephi/issues/#1238))
 
 ## Gephi 0.8.2beta (Jan 03 2013)
 
@@ -283,4 +375,3 @@
 ## Gephi 0.7alpha2 (Feb 17 2010)
 
 ## Gephi 0.7alpha (Feb 08 2010)
-
