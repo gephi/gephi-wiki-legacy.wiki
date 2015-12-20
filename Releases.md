@@ -1,3 +1,9 @@
+## Gephi 0.9.0 (Dec 20 2015)
+
+### Bugfixes
+
+- graphml `edgedefault` not handled to spec (issue #147)
+
 ## Gephi 0.8.2beta (Jan 03 2013)
 
 ### New features
