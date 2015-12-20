@@ -33,6 +33,14 @@
 - Add filter that keeps only nodes that have self-loop ([#1203](https://github.com/gephi/gephi/issues/#1203))
 - Add import support for TGF graph format ([#1240](https://github.com/gephi/gephi/issues/#1240))
 
+### Removed features
+- Remove hierarchical graphs support
+- Remove support for 3D graph navigation
+- Remove proprietary DB drivers (SQLServer, Teradata)
+- Remove pie charts in context and partition modules
+- Removed HITS statistics
+- Removed Clustering module
+
 ### Bugfixes
 
 - graphml `edgedefault` not handled to spec ([#147](https://github.com/gephi/gephi/issues/#147))
@@ -96,6 +104,33 @@
 - Preview display with retina display support ([#1222](https://github.com/gephi/gephi/issues/#1222))
 - Make data laboratory refresh when the graph is filtered ([#1238](https://github.com/gephi/gephi/issues/#1238))
 
+### API Changes
+
+- The functionalities of `DynamicAPI` have either been replaced by native `GraphAPI` support or added to the `TimelineAPI`, effectively removing `DynamicAPI` from the codebase. The `TimeFormat` can be set via `setTimeFormat()` on `GraphModel`. Estimators are now configurable per column and can directly be set from the `Column`. Obtaining the minimum time bounds can now be obtained from the `TimeIndex` directly from `GraphModel`.
+- The `createQuery()` method in `FilterController` now takes a `FilterBuilder` instead of a `Filter`. It allows to track down builders down to the query level.
+- The `ImportAPI` now supports importing multiple graphs at the time and supports graph slices through an additional parameter on `ContainerLoader`. The `setTimestamp()` and `setInterval()` allows to define a point or period of existence for the entire graph. The `ImportController` also allow multiple containers to be processed through a new `process()` method. In parallel, `ImporterUI` now takes multiple importers and so does the `Processor` interface that now takes multiple containers.
+- The `NodeFilter` and `EdgeFilter` interfaces now inherit from a new `ElementFilter` so it's easier to create filters that work at the element level.
+- The `filter()` method in `Operator` now takes an array of `Subgraph` instead of `Graph`. This gives access to operations such as `union` or `not`.
+- Remove `ClusteringAPI` from codebase. It needs a complete rewrite.
+- Add ability to configure timezone with `setTimeZone()` on `ContainerLoader` in `ImportAPI`.
+- Remove standalone `ContainerFactory` class in `ImportAPI` and replace it with `Container.Factory`. Also add the ability to configure the `TimeRepresentation` in `ContainerLoader`. Finally, add color parsing utility in `ImportUtils`. It can be used to parse color names or codes.
+- The `AttributeModel` parameter in the `execute()` method of `Statistics` interface in `StatisticsAPI` has been removed as all features are now in `GraphModel`.
+- The `ChangeListener` in `WorkspaceInformation` has been replaced with a `PropertyChangeListener`.
+- Both `RankingAPI` and `PartitionAPI` have been replaced by a new `AppearanceAPI`, which supports both concepts. The SPI allows to create `Transformer` services, which can support either ranking or partition transformations. `Ranking` and `Partition` instances are defined in the API and gives access to underlying data. The core concept in appearance are functions, which wrap the transformation entirely and can be accessed in `AppearanceModel`.
+- The _Processing_ dependency in `PreviewAPI` has been removed and replaced by regular Java2D. Therefore, the `ProcessingTarget` is now the `G2DTarget`. Also add a `resize()` method to facilitate integration.
+- Addition of a `EdgeWeightMergeStrategy` enum to control the way parallel edge weights are merged in `ImportAPI`.
+- Add ability to create `WorkspacePersistenceProvider` with a new SPI interface: `WorkspaceBytesPersistenceProvider`. The XML-based interface has being renamed into `WorkspaceXMLPersistenceProvider`.
+- Importers can now use the `setValueString()` method on `ElementDraft`. This will automatically parse the value based on the declared type reducing parsing code on the importer side. If the type is already in the right type, use the `setValue()` instead.
+- Refactoring of the import API. Introduction of a `ColumnDraft` interface which represents a to-be-created column and the method to manipulate them in `ContainerLoader`. The `NodeDraft` and `EdgeDraft` classes now inherits from a new `ElementDraft`, centralizing a lot of the code. The `EdgeDraftGetter` and `NodeDraftGetter` have been removed and their methods moved directly to the node/edge draft. New elements are now created using the `ElementDraft.Factory`, which can be obtained with the `factory()` method on `ContainerLoader`. Previously the `ContainerUnloader` returned an `AttributeModel`. This has been replaced with iterables over column drafts. The `EdgeDefault` enum becomes `EdgeDiretionDefault` and represents a graph-level configuration. The `EdgeDefault` is now edge-level configuration and can be set by `setEdgeDirection()` on `EdgeDraft`. Finally, convenient `setColor()` methods have been added to `ElementDraft`.
+- Complete rewrite of the `GraphAPI` and add [GraphStore](http://github.com/gephi/graphstore) as dependency. The new API is entirely defined in the GraphStore project and Gephi makes it available through the `GraphAPI`. The `AttributesAPI` functionalities have been consolidated into the new graph API and therefore has been removed. There is too many API changes to be listed all but notable ones are the following.
+    - All attribute features (e.g. add column) are now directly accessible from the `GraphModel`, and there's no more `AttributeModel`.
+    - The `AttributeColumn` is renamed into `Column`, the `AttributeTable` is renamed into `Table`, `AttributeOrigin` is renamed into `Origin` and the `AttributeType` has been replaced by the direct usage of `Class` objects. Moreover, the `AttributeUtils` is now entirely static (i.e. no more needed to obtain an instance) and has multiple important additions such as full parse support.
+    - The support for hierarchical graphs has been removed, but multi-graph support added. Each edge now can have a relationship type, and is zero by default. These types can be associated with an arbitrary label object, which can be configured in `GraphModel.addEdgeType()`.
+    - All node/edge data are now directly accessible from the interface. For instance, attribute values can be retrieved with the `getAttribute()` methods. All properties such as color or position are also accessible directly on the Node/Edge interfaces.
+    - Dynamic graphs can now be represented with timestamps as well. Intervals are still supported but the API user must configure the preferred representation through the `Configuration` (must be done at initialization). The way elements' existence overtime has been greatly simplified with the addition of timestamp/interval management methods on `Element`, which both `Node` and `Edge` extends. See for instance `addTimestamp()`, `addInterval()`, `getTimestamps()` or `getIntervals()`. Similarly, each attribute getter or setter in `Element` is available with timestamps and intervals parameters so attribute values over time can be configured. Behind the scenes, the dynamic types used are defined in `org.gephi.graph.api.types`.
+    - There's a new `Subgraph` interface that extends `Graph` and is available from `GraphModel.getGraph(GraphView)`. This subgraph interface has additional features such as `union()` or `intersection()`.
+    - The graph listening system with `GraphListener` has been entirely replaced with a pull-based system of observers. The system no longer sends events at each update but listeners can create observers, which periodically check if something has changed. There's multiple types of observers: `GraphObserver` for topology changes, `TableObserver` for new/removed columns and `ColumnObserver` for attribute value changes. These observers can obtain diff objects such as `GraphDiff` or `TableDiff` to exactly obtain what has changed.
+
 ## Gephi 0.8.2beta (Jan 03 2013)
 
 ### New features
@@ -142,7 +177,7 @@
 - Data laboratory max columns unintuitive (issue 590)
 - Modularity with Edge Weight Causes Array Out-of-Bounds (issue 577)
 
-### API
+### API Changes
 
 - Add support for mouse listeners in Preview plugins. Create a PreviewMouseListener and implement MouseResponsiveRenderer interface in the renderers that use the listener.
 
@@ -211,7 +246,7 @@
 - Degree Filter Not Filtering as Subfilter in Tookit (issue 69)
 - UnsatisfiedLinkError on startup on Mac OS X (issue 44)
 
-### API
+### API Changes
 
 - Add a needsItemBuilder method to Renderer in Preview API. This helps to avoid building unnecessary items while refreshing preview.
 - Preview API changes: Added a getDisplayName to Renderer and support for extending default preview renderers. Added a renderer manager to preview controlled with new methods in PreviewModel and PreviewController.
@@ -314,7 +349,7 @@
 - Import fails for NET (Pajek) file with position/color data (bug 860825)
 - GEXF export referes to v1.1 schema, should be v1.2 schema (bug 864484)
 
-### API
+### API Changes
 
 - Complete rewrite of the Preview API with a new SPI which allows to extend the Preview with new renderers, item builders or render targets. The API also now offers better customization through a central property system and is optimized for external applications as well. The API is also now considered as stable.
 - New DynamicStatistics SPI in the StatisticsAPI module. The interface extends Statistics and implement the calculation of metrics over time.
@@ -358,7 +393,7 @@
 
 (not copied)
 
-### API
+### API Changes
 
 - Add setCurrentQuery() method on FilterController
 - Important change how modules save/load data into project files. The WorkspacePersistenceProvider interface from - ProjectAPI now uses StAX instead of DOM. The writeXML() method now uses XMLStreamWriter and readXML() XMLStreamReader. Backward compatibility can't be assured, modules have to use switch to StAX.
