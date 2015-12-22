@@ -43,6 +43,10 @@
 - Removed HITS statistics
 - Removed Clustering module
 
+### Project file compatibility
+
+The .gephi files created with Gephi 0.9.0 won't work on earlier versions as the format code has been redesigned. However, files from 0.8.2 and anterior can be opened by Gephi 0.9.0. Therefore, we advise not to overwrite your project files if you still plan to use earlier versions of Gephi.
+
 ### Bugfixes
 
 - graphml `edgedefault` not handled to spec ([#147](https://github.com/gephi/gephi/issues/#147))
