@@ -1,6 +1,87 @@
-## Gephi 0.9.0 (Dec 20 2015)
+## Gephi 0.9.1 (Feb 14 2016)
 
-[Download Gephi 0.9.0](https://github.com/gephi/gephi/releases/tag/v0.9.0)
+[Download Gephi 0.9.1](https://github.com/gephi/gephi/releases/tag/v0.9.1)
+
+### New features highlight
+
+- New German localization
+
+### Other new or improved features
+
+- Implement new mutual edge filter ([#1312](https://github.com/gephi/gephi/issues/#1312))
+- Re-add import wizard support ([#1322](https://github.com/gephi/gephi/issues/#1322))
+- Merge dynamic attributes and timeset when merging parallel edges ([#1345](https://github.com/gephi/gephi/issues/#1345))
+- Hide Edit Window description area ([#1354](https://github.com/gephi/gephi/issues/#1354))
+- Add label properties in Edit ([#1355](https://github.com/gephi/gephi/issues/#1355))
+
+### Bugfixes
+
+- Filter Saved queries not saved in project files ([#123](https://github.com/gephi/gephi/issues/#123))
+- Filter not applied when opening Gephi file ([#734](https://github.com/gephi/gephi/issues/#734))
+- SVG, PDF export generate 'null pointer' exception ([#1239](https://github.com/gephi/gephi/issues/#1239))
+- App Hangs - OS X El Capitan ([#1241](https://github.com/gephi/gephi/issues/#1241))
+- Attributes not appearing in Size setting ([#1242](https://github.com/gephi/gephi/issues/#1242))
+- Edge weights are not read ([#1243](https://github.com/gephi/gephi/issues/#1243))
+- Data laboratory shows double precision error decimals for columns with type Float/Double ([#1245](https://github.com/gephi/gephi/issues/#1245))
+- CSV import only show one node ([#1247](https://github.com/gephi/gephi/issues/#1247))
+- Improvements in spreadsheet import and fix default weight when not indicated ([#1249](https://github.com/gephi/gephi/issues/#1249))
+- Multiple edges won't be merged ([#1251](https://github.com/gephi/gephi/issues/#1251))
+- Workspace persistence XML duplicate markup in .gephi ([#1262](https://github.com/gephi/gephi/issues/#1262))
+- Partitions filters not available at start ([#1263](https://github.com/gephi/gephi/issues/#1263))
+- Gexf liststring attribute type not working ([#1266](https://github.com/gephi/gephi/issues/#1266))
+- Screenshot in overview: Dialog shows "Saved in {0}" ([#1271](https://github.com/gephi/gephi/issues/#1271))
+- NullPointerException on SQLite import ([#1272](https://github.com/gephi/gephi/issues/#1272))
+- GEXF export doesn't properly export list types ([#1279](https://github.com/gephi/gephi/issues/#1279))
+- Array attributes aren't properly printed in Overview and Preview ([#1280](https://github.com/gephi/gephi/issues/#1280))
+- Data laboratory - NullPointerException when switching workspaces ([#1281](https://github.com/gephi/gephi/issues/#1281))
+- Data laboratory - Convert column to dynamic does not accept timestamps, only dates ([#1283](https://github.com/gephi/gephi/issues/#1283))
+- Edge weights not available as a label choice ([#1287](https://github.com/gephi/gephi/issues/#1287))
+- Silent fail on merge columns > create time interval ([#1288](https://github.com/gephi/gephi/issues/#1288))
+- Red Roses palette generator freezes Gephi ([#1296](https://github.com/gephi/gephi/issues/#1296))
+- Modularity class percentages multiplied by an additional factor of 100 ([#1297](https://github.com/gephi/gephi/issues/#1297))
+- Inter and Intra edges filter raises null pointer exception (java.lang.NullPointerException)([#1298](https://github.com/gephi/gephi/issues/#1298))
+- Rotation layouts both counter clockwise ([#1304](https://github.com/gephi/gephi/issues/#1304))
+- Select on Overview not working 0.9 ([#1306](https://github.com/gephi/gephi/issues/#1306))
+- Cannot delete a column ([#1310](https://github.com/gephi/gephi/issues/#1310))
+- PNG export looses alpha value ([#1314](https://github.com/gephi/gephi/issues/#1314))
+- "Set Label color to be of same color of the Object" in Overview does not work ([#1315](https://github.com/gephi/gephi/issues/#1315))
+- Exception on opening project with multiple workspaces ([#1318](https://github.com/gephi/gephi/issues/#1318))
+- Attributes not appearing in Appearance dropdown list ([#1319](https://github.com/gephi/gephi/issues/#1319))
+- Gephi 0.9 doesn't display node attributes from a .gephi file saved by Gephi 0.8.2b ([#1320](https://github.com/gephi/gephi/issues/#1320))
+- StringIndexOutOfBoundsException after Import Spreadsheet ([#1321](https://github.com/gephi/gephi/issues/#1321))
+- Appearance Window hangs after setting size ([#1324](https://github.com/gephi/gephi/issues/#1324))
+- Equal filter does not work with array columns ([#1331](https://github.com/gephi/gephi/issues/#1331))
+- Use Interval time representation by default on new workspaces ([#1332](https://github.com/gephi/gephi/issues/#1332))
+- "Convert column to dynamic" does not obey chosen time representation ([#1334](https://github.com/gephi/gephi/issues/#1334))
+- Time interval graphics don't work correctly often ([#1335](https://github.com/gephi/gephi/issues/#1335))
+- Error when parsing spells in gexf files ([#1337](https://github.com/gephi/gephi/issues/#1337))
+- Exception when editing array types ([#1338](https://github.com/gephi/gephi/issues/#1338))
+- Closeness in GraphDistance incorrect ([#1341](https://github.com/gephi/gephi/issues/#1341))
+- Current time format is not respected when representing TimestampSet in data laboratory ([#1343](https://github.com/gephi/gephi/issues/#1343))
+- NPE when opening dynamic graph from Data Laboratory on Mac OS X ([#1344](https://github.com/gephi/gephi/issues/#1344))
+- Exception when appending parallel edges ([#1347](https://github.com/gephi/gephi/issues/#1347))
+- Appending edges with auto-created nodes resets existing node's label ([#1348](https://github.com/gephi/gephi/issues/#1348))
+- Merge multiple workspaces doesn't work with timestamp representation ([#1349](https://github.com/gephi/gephi/issues/#1349))
+- Edge colour - overview - always remain grey, no node colour, no change of colour ([#1353](https://github.com/gephi/gephi/issues/#1353))
+- Edit window doesn't respect current time format ([#1358](https://github.com/gephi/gephi/issues/#1358))
+- Exception when right click on double array in Data Laboratory ([#1359](https://github.com/gephi/gephi/issues/#1359))
+- Table alternative rows sometimes have the wrong highlight color (unreadable) ([#1360](https://github.com/gephi/gephi/issues/#1360))
+- Selecting nodes with object coloring mode doesn't highlight neighbours ([#1361](https://github.com/gephi/gephi/issues/#1361))
+- Edge label position should be in the middle of the edge when undirected ([#1362](https://github.com/gephi/gephi/issues/#1362))
+- Edge labels don't respect the "Hide non-selected" option ([#1363](https://github.com/gephi/gephi/issues/#1363))
+- Label color and size modes are not localized ([#1364](https://github.com/gephi/gephi/issues/#1364))
+- IllegalArgumentException when importing sliced gexf with attvalues ([#1366](https://github.com/gephi/gephi/issues/#1366))
+- Dynamic metrics don't work with interval time representation ([#1367](https://github.com/gephi/gephi/issues/#1367))
+- VNA file error in Gephi 0.9.0 ([#1369](https://github.com/gephi/gephi/issues/#1369))
+- Workspace panel sometimes doesn't select the proper tab when adding workspaces  ([#1378](https://github.com/gephi/gephi/issues/#1378))
+
+### API Changes
+
+- A new `setColors` method has been added to `Partition` in `AppearanceAPI`.
+- The `SpigotImporter` and `SpigotImporterBuilder` interfaces in `ImportAPI` have been renamed to `WizardImporter` and `WizardImporterBuilder`. Methods have been accordingly renamed in `ImportController` as well.
+- The `FilterBuilder.getFilter()` and `CategoryBuilder.getBuilders()` methods in `FiltersAPI` now take a `Workspace` as a parameter.
+
+## Gephi 0.9.0 (Dec 20 2015)
 
 ### New features highlight
 
