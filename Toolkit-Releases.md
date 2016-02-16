@@ -1,6 +1,22 @@
-## Gephi Toolkit 0.8.5 (March 29 2012)
-
 [Download](http://gephi.org/toolkit/)
+
+## Gephi Toolkit-0.9.1 (February 16 2016)
+
+Gephi Toolkit based on Gephi version 0.9.1
+
+See release notes details at https://github.com/gephi/gephi/releases/tag/v0.9.1
+
+## Gephi Toolkit-0.9.0 (February 04 2016)
+
+Gephi Toolkit based on Gephi version 0.9.0
+
+See release notes details at https://github.com/gephi/gephi/releases/tag/v0.9.0
+
+## Gephi Toolkit-0.8.7 (January 13 2013)
+
+## Gephi Toolkit-0.8.6 (June 06 2012)
+
+## Gephi Toolkit 0.8.5 (March 29 2012)
 
 See the [0.8.1 releases notes](https://github.com/gephi/gephi/wiki/Releases) to see improvements:
 * Ranking now supports local and global scale.
