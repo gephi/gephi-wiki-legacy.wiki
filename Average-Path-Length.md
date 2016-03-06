@@ -3,7 +3,7 @@ The average graph-distance between all pairs of nodes.
 ### Description
 
 Connected nodes have graph distance 1. The diameter is the longest graph distance between any two nodes in the network. (i.e. How far apart are the two most distant nodes).
-Two measures derive from the distance: [Betweenness Centrality](https://wiki.gephi.org/index.php/Betweenness_Centrality) and [Closeness Centrality](https://wiki.gephi.org/index.php/Closeness_Centrality).
+Two measures derive from the distance: [Betweenness Centrality](https://github.com/gephi/gephi/wiki/Betweenness-Centrality) and [Closeness Centrality](https://github.com/gephi/gephi/wiki/Closeness-Centrality).
 
 ### Source code
 
