@@ -8,7 +8,7 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 * Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)  
 * Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**  
 
-Format des graphes
+<STRONG>Format des graphes</STRONG>  
 - GEXF  
 - GraphML  
 - Pajek NET  
@@ -24,9 +24,9 @@ Format des graphes
 <ul>
 <li>Nombre de noeuds</li>  
 <li>Nombre de liens</li>  
-<li>Type de graphe</li>
+<li>Type de graphe</li>  
 </ul>  
-<li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>
+<li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
 </ul>  
 
 ## Affichage du graphe
@@ -50,5 +50,12 @@ donc différer légèrement.
 
 ## Spatialisation du graphe  
 La fonction principale des algorithmes de spatialisation est de définir la forme du graphe.  
+* Repérez le module **Spatialisation** dans le volet à gauche de l’écran.  
+* Sélectionnez **Force Atlas**.  
+Vous pouvez voir les propriétés de la spatialisation sous son nom. Conservez les valeurs.  
+* Pour lancer l’algorithme, cliquez sur **Exécuter**.  
+
+<STRONG>Algorithmes de spatialisation</STRONG>  
+La spatialisation des graphes est généralement réalisée à partir d’algorithmes basés sur les forces. Ils suivent un principe simple : les noeuds reliés s’attirent et les noeuds non reliés se repoussent.  
 
 Dernière mise à jour le 5 mars 2010  
