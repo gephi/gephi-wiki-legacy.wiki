@@ -26,6 +26,7 @@
 
 ## Plugins
 * [[Quick Start|Plugin Quick Start]]
+* [[Démarrage rapide (FR)]]
 * [[Layout]]
 * [[Statistics]]
 * [[Import]]
