@@ -58,4 +58,10 @@ Vous pouvez voir les propriétés de la spatialisation sous son nom. Conservez l
 <STRONG>Algorithmes de spatialisation</STRONG>  
 La spatialisation des graphes est généralement réalisée à partir d’algorithmes basés sur les forces. Ils suivent un principe simple : les noeuds reliés s’attirent et les noeuds non reliés se repoussent.  
 
+## Contrôle de la spatialisation  
+Les propriétés de spatialisation vous permettent de contrôler l’algorithme afin de générer une représentation esthétique.  
+* Pour agrandir le graphe, réglez la **Force de répulsion** sur 10 000.  
+* Pour valider la valeur modifiée, appuyez sur la touche **Entrée** de votre clavier.  
+* Vous pouvez maintenant **Arrêter** l’algorithme.  
+
 Dernière mise à jour le 5 mars 2010  
