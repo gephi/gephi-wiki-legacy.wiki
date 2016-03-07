@@ -7,7 +7,7 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 ## Ouverture d’un fichier graphe  
 
 * Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)  
-* Dans la barre de menu, allez dans le menu **Fichier **et **Ouvrir...**  
+* Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**  
 
 Format des graphes
 
