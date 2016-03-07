@@ -5,10 +5,8 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 [Télécharger Gephi](https://gephi.org/users/download/)  
 
 ## Ouverture d’un fichier graphe  
-<ul>
-<li>Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)</li>  
-<li>Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**</li>  
-</ul>
+* Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)  
+* Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**  
 
 Format des graphes
 - GEXF  
@@ -39,6 +37,18 @@ donc différer légèrement.
 
 <cite><sup>1</sup>D. E. Knuth, The Stanford GraphBase: A Platform for Combinatorial Computing, Addison-Wesley, Reading, MA (1993)</cite>  
 
+## Visualisation du graphe  
+<ul>
+<li>Utilisez votre souris pour vous déplacer dans la visualisation et modifier son échelle.</li>  
+<ul>
+<li>Zoom : Molette de la souris</li>  
+<li>Panoramique : Glisser à droite</li>  
+</ul>
+<li>L’échelle du poids des liens se trouve en bas de la fenêtre.</li>  
+<li>Si vous ne voyez plus votre graphe, réinitialisez l’échelle.</li>  
+</ul>  
 
+## Spatialisation du graphe  
+La fonction principale des algorithmes de spatialisation est de définir la forme du graphe.  
 
 Dernière mise à jour le 5 mars 2010  
