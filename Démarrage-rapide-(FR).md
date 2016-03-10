@@ -145,6 +145,99 @@ Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus cour
 ~~ Image : tutorial_quickstart22_FR ~~  
 Cette métrique fait ressortir les noeuds les plus importants dont la fréquence est la plus élevée.  
 
+À présent, paramétrez la taille des noeuds. L’indicateur de **Degree** (Degré) est toujours représenté par des couleurs.  
+* Pour définir la taille, sélectionnez l’icône en forme de diamant dans la barre d’outils.  
+* Définissez la taille minimale sur 10 et la taille maximale sur 50.  
+~~ Image : tutorial_quickstart23_FR ~~  
+* Pour voir le résultat, cliquez sur **Appliquer**.  
+
+## Graphe avec différenciation de couleurs et de tailles  
+~~ Image :  ~~  
+Couleur : Degree (Degré)  
+Taille : Métrique **Betweeness Centrality**  
+
+# Nouvelle spatialisation  
+## Nouvelle spatialisation  
+La spatialisation n’est pas totalement satisfaisante. En effet, des noeuds de grande taille chevauchent parfois des noeuds plus petits.  
+L’algorithme **Force Atlas** dispose d’une option qui permet de prendre la taille des noeuds en considération lors de la spatialisation.  
+* Retournez sur le volet **Spatialisation**.  
+* Cochez l’option **Ajustement par taille**, puis exécutez à nouveau l’algorithme pendant quelques instants.  
+* Les noeuds ne se chevauchent plus désormais.
+~~ Image : tutorial_quickstart26_FR ~~
+
+# Affichage des labels  
+## Affichage des labels  
+Explorons le réseau plus en détails maintenant que les couleurs et la taille mettent en valeur les noeuds importants.  
+~~ Image : tutorial_quickstart27_FR ~~  
+* Affichez les labels des noeuds.  
+~~ Image : tutorial_quickstart ~~
+* Paramétrez l’affichage des labels afin que leur taille soit proportionnelle à celle des noeuds.  
+~~ Image : gephi_configure_labels__bisbisFR ~~  
+* Pour régler la taille des labels, faites glisser le curseur de l’échelle.  
+~~ Image : gephi_configure_labels__bisbisbisFR ~~  
+
+# Détection de communauté  
+## Détection de communauté  
+La capacité à détecter et à étudier les communautés est essentielle à l’analyse du réseau. Dans notre exemple, nous souhaitons colorer les groupes de noeuds.  
+Gephi utilise la méthode Louvain<sup>1</sup>, disponible dans le volet **Statistiques**.  
+Cliquez sur **Exécuter** en regard de la ligne **Modularité**.  
+~~ Image : tutorial_quickstart28_FR ~~  
+
+* Sélectionnez **Aléatoire** dans le volet.  
+* Pour lancer la détection, cliquez sur **OK**.
+~~ Image : tutorial_quickstart29_FR ~~  
+
+<cite><sup>1</sup>Blondel V, Guillaume J, Lambiotte R, Mech E (2008) Fast unfolding of communities in large networks. J Stat Mech : Theory Exp 2008:P10008. (http://findcommunities.googlepages.com)</cite>  
+
+# Partition  
+## Partition  
+L’algorithme de détection de communauté a créé une valeur de **Modularity Class** (classe de modularité) pour chaque noeud.  
+Le module **Partition** peut utiliser ces nouvelles données pour colorer les communautés.  
+* Dans le volet gauche, cliquez sur le module **Partition**.  
+* Pour remplir la liste de partitions, cliquez sur le bouton **Rafraîchir**.  
+~~ Image : tutorial_quickstart30_FR ~~  
+
+<STRONG>Comment visualiser les colonnes affichant les noeuds et les liens ?</STRONG>  
+Pour afficher les colonnes et les valeurs des noeuds et des liens, consultez le **Tableau de données**.  
+Pour actualiser le tableau, cliquez sur l’onglet **Laboratoire des données**, puis cliquez sur **Noeuds**.  
+
+* Dans la liste de partitions, sélectionnez **Modularity Class** (classe de modularité).  
+Dans l’exemple ci-dessous, neuf communautés ont été trouvées. Le nombre de communautés est variable. Une couleur a été définie au hasard pour chaque identifiant de communauté.  
+~~ Image : tutorial_quickstart31_FR ~~  
+* Pour afficher les noeuds en couleur, cliquez sur **Appliquer**.  
+Pour accéder à la fonction **Générer les couleurs aléatoirement**, cliquez sur le volet à l’aide du bouton droit de la souris.  
+~~ Image : tutorial_quickstart33_FR ~~  
+
+## Nouvelle apparence du réseau  
+~~ Image : ? ~~  
+
+# Filtrage  
+## Filtrage  
+Le filtrage constitue la dernière manipulation. Il est possible de créer des filtres permettant de masquer certains noeuds et liens du réseau. Dans cet exemple, nous allons créer un filtre afin de supprimer les feuilles, c’est-à-dire les noeuds à lien unique.  
+~~ Image : tutorial_quickstart34_FR ~~  
+* Dans le volet droit, cliquez sur le module **Filtres**.  
+* Dans la catégorie **Topologie**, sélectionnez **Plage de degrés**.  
+~~ Image : tutorial_quickstart35_FR ~~  
+* Sous **Requêtes**, faites glisser l’option sur **Glissez** le filtre ici.  
+~~ Image : tutorial_quickstart36_FR ~~  
+* Pour activer le filtre, cliquez sur **Plage de degrés**. Le volet des paramètres s’affiche.  
+~~ Image : tutorial_quickstart37_FR ~~  
+Ce volet comprend un curseur de réglage de la plage de degrés ainsi qu’un graphique représentant les données, ici la répartition par degrés.  
+~~ Image : tutorial_quickstart39_FR ~~  
+* Déplacez le curseur de gauche afin de régler le degré minimum sur 2.  
+* Pour appliquer le filtre, cliquez sur le bouton **Filtrer**.  
+Les noeuds dont le degré est inférieur à 2 sont désormais masqués.  
+
+<STRONG>Astuce</STRONG>  
+Pour modifier les limites des degrés, double-cliquez sur les valeurs correspondantes.  
+~~ Image : ? ~~  
+
+## Réseau filtré  
+~~ Image : ? ~~  
+La manipulation est terminée. Nous allons à présent prévisualiser la modélisation et préparer l’export.  
+
+# Prévisualisation  
+## Prévisualisation  
 
 
 Dernière mise à jour le 5 mars 2010  
