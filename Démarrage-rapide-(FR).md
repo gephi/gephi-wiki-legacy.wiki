@@ -4,9 +4,11 @@ Bienvenue sur ce tutoriel. Vous apprendrez ici les étapes fondamentales pour vi
 Ce tutoriel se base sur la version 0.7alpha2 de Gephi.  
 [Télécharger Gephi](https://gephi.org/users/download/)  
 
+# Import de fichiers  
 ## Ouverture d’un fichier graphe  
 * Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)  
 * Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**  
+~~Image : tutorial_quickstart1_FR~~  
 
 <STRONG>Format des graphes</STRONG>  
 - GEXF  
@@ -28,15 +30,19 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 </ul>  
 <li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
 </ul>  
+~~Image : tutorial_quickstart2_FR ~~  
 
 ## Affichage du graphe
 Nous avons importé le fichier de données LesMiserables.gexf<sup>1</sup>. Il s’agit du réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
+
+~~Image : ~~
 
 Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut
 donc différer légèrement.  
 
 <cite><sup>1</sup>D. E. Knuth, The Stanford GraphBase: A Platform for Combinatorial Computing, Addison-Wesley, Reading, MA (1993)</cite>  
 
+# Visualisation  
 ## Visualisation du graphe  
 <ul>
 <li>Utilisez votre souris pour vous déplacer dans la visualisation et modifier son échelle.</li>  
@@ -48,6 +54,7 @@ donc différer légèrement.
 <li>Si vous ne voyez plus votre graphe, réinitialisez l’échelle.</li>  
 </ul>  
 
+# Spatialisation  
 ## Spatialisation du graphe  
 La fonction principale des algorithmes de spatialisation est de définir la forme du graphe.  
 * Repérez le module **Spatialisation** dans le volet à gauche de l’écran.  
@@ -63,5 +70,18 @@ Les propriétés de spatialisation vous permettent de contrôler l’algorithme 
 * Pour agrandir le graphe, réglez la **Force de répulsion** sur 10 000.  
 * Pour valider la valeur modifiée, appuyez sur la touche **Entrée** de votre clavier.  
 * Vous pouvez maintenant **Arrêter** l’algorithme.  
+
+## Affichage du graphe spatialisé  
+
+# Classement (par couleur)  
+## Classement (par couleur)  
+Le module **Classement** vous permet de configurer la couleur et la taille d’un noeud.  
+* Cliquez sur le module **Classement** en haut à gauche de l’écran.  
+* Sélectionnez **Degré** comme paramètre de classement.  
+~~Image : ~~  
+
+Le panneau de configuration suivant s’affiche :  
+~~Image : ~~  
+* Cliquez sur **Appliquer** pour afficher le résultat.
 
 Dernière mise à jour le 5 mars 2010  
