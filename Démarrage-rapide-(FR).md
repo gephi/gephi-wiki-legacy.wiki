@@ -29,8 +29,8 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 <li>Nombre de liens</li>  
 <li>Type de graphe</li>  
 </ul>  
-<li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
-</ul>
+</ul>  
+* Cliquez sur **OK** pour valider et visualiser le graphe.  
 ~~ Image : tutorial_quickstart2_FR ~~  
 
 ## Affichage du graphe  
