@@ -20,7 +20,7 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 - CSV  
 - ZIP compressé  
 
-## Rapport d’import
+## Rapport d’import  
 <ul>
 <li>Lorsque votre fichier s’ouvre, le rapport récapitule les données trouvées et les problèmes rencontrés.</li>  
 <ul>
@@ -30,14 +30,13 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 </ul>  
 <li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
 </ul>
-~~ Image : tutorial_quickstart2_FR ~~
+~~ Image : tutorial_quickstart2_FR ~~  
 
-## Affichage du graphe
+## Affichage du graphe  
 Nous avons importé le fichier de données LesMiserables.gexf<sup>1</sup>. Il s’agit du réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
 ~~ Image : ? ~~  
 
-Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut
-donc différer légèrement.  
+Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut donc différer légèrement.  
 
 <cite><sup>1</sup>D. E. Knuth, The Stanford GraphBase: A Platform for Combinatorial Computing, Addison-Wesley, Reading, MA (1993)</cite>  
 
@@ -114,15 +113,15 @@ Nous allons calculer la longueur de chemin moyenne pour le réseau. Cela permet 
 ~~ Image : tutorial_quickstart19_FR ~~
 
 <STRONG>Métriques disponibles</STRONG>  
-- Diamètre
-- Plus courts chemins
-- Coefficient de Clustering
-- PageRank
-- HITS
-- Betweeness Centrality
-- Closeness Centrality
-- Excentricité
-- Détection de communauté (Modularité)
+- Diamètre  
+- Plus courts chemins  
+- Coefficient de Clustering  
+- PageRank  
+- HITS  
+- Betweeness Centrality  
+- Closeness Centrality  
+- Excentricité  
+- Détection de communauté (Modularité)  
 
 ## Configuration des métriques  
 Le panneau de configuration s’affiche.  
@@ -137,13 +136,15 @@ Pour calculer la métrique, sélectionnez **Dirigé**, puis cliquez sur **OK**.
 ## Classement (par taille)  
 Les métriques génèrent des rapports généraux ainsi que les résultats pour chaque noeud.  
 Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus courts chemins**.  
-- **Betweeness Centrality**
-- **Closeness Centrality**
-- **Excentricité**
+- **Betweeness Centrality**  
+- **Closeness Centrality**  
+- **Excentricité**  
 
 * Retournez sur l’onglet **Classement**.  
 * Sélectionnez **Betweeness Centrality** dans la liste déroulante.  
 ~~ Image : tutorial_quickstart22_FR ~~  
 Cette métrique fait ressortir les noeuds les plus importants dont la fréquence est la plus élevée.  
+
+
 
 Dernière mise à jour le 5 mars 2010  
