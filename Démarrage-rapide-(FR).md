@@ -209,7 +209,8 @@ Le module **Partition** peut utiliser ces nouvelles données pour colorer les co
 
 <STRONG>Comment visualiser les colonnes affichant les noeuds et les liens ?</STRONG>  
 Pour afficher les colonnes et les valeurs des noeuds et des liens, consultez le **Tableau de données**.  
-Pour actualiser le tableau, cliquez sur l’onglet **Laboratoire des données**, puis cliquez sur **Noeuds**.  
+Pour actualiser le tableau, cliquez sur l’onglet **Laboratoire des données**, puis cliquez sur **Noeuds**.    
+
 
 * Dans la liste de partitions, sélectionnez **Modularity Class** (classe de modularité).  
 Dans l’exemple ci-dessous, neuf communautés ont été trouvées. Le nombre de communautés est variable. Une couleur a été définie au hasard pour chaque identifiant de communauté.  
@@ -299,6 +300,7 @@ Pour en savoir plus :
 * [Site Web Gephi](http://gephi.org/)  
 * [Wiki Gephi](http://wiki.gephi.org/)  
 * [Forum Gephi](http://wiki.gephi.org/)  
+
 Ces pages sont disponibles uniquement en anglais.  
 
 Dernière mise à jour le 5 mars 2010  
