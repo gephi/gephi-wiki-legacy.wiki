@@ -143,9 +143,11 @@ Pour calculer la métrique, sélectionnez **Dirigé**, puis cliquez sur **OK**.
 ## Classement (par taille)  
 Les métriques génèrent des rapports généraux ainsi que les résultats pour chaque noeud.  
 Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus courts chemins**.  
-* **Betweeness Centrality**  
-* **Closeness Centrality**
-* **Excentricité**    
+<ul>
+<li>**Betweeness Centrality**</li>  
+<li>**Closeness Centrality**</li>  
+<li>**Excentricité**</li>  
+</ul>  
 
 * Retournez sur l’onglet **Classement**.  
 * Sélectionnez **Betweeness Centrality** dans la liste déroulante.  
