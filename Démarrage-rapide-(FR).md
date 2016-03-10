@@ -147,7 +147,7 @@ Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus cour
 <li>**Betweeness Centrality**</li>  
 <li>**Closeness Centrality**</li>  
 <li>**Excentricité**</li>  
-</ul>  
+</ul>    
 
 * Retournez sur l’onglet **Classement**.  
 * Sélectionnez **Betweeness Centrality** dans la liste déroulante.  
@@ -161,7 +161,7 @@ Cette métrique fait ressortir les noeuds les plus importants dont la fréquence
 * Pour voir le résultat, cliquez sur **Appliquer**.  
 
 ## Graphe avec différenciation de couleurs et de tailles  
-~~ Image :  ~~  
+~~ Image : ?  ~~  
 Couleur : Degree (Degré)  
 Taille : Métrique **Betweeness Centrality**  
 
@@ -171,7 +171,8 @@ La spatialisation n’est pas totalement satisfaisante. En effet, des noeuds de 
 L’algorithme **Force Atlas** dispose d’une option qui permet de prendre la taille des noeuds en considération lors de la spatialisation.  
 * Retournez sur le volet **Spatialisation**.  
 * Cochez l’option **Ajustement par taille**, puis exécutez à nouveau l’algorithme pendant quelques instants.  
-* Les noeuds ne se chevauchent plus désormais.
+* Les noeuds ne se chevauchent plus désormais.  
+
 ~~ Image : tutorial_quickstart26_FR ~~
 
 # Affichage des labels  
