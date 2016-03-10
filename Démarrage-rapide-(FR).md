@@ -8,7 +8,7 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 ## Ouverture d’un fichier graphe  
 * Téléchargez le fichier [LesMiserables.gexf](https://gephi.org/datasets/LesMiserables.gexf)  
 * Dans la barre de menu, allez dans le menu **Fichier** et **Ouvrir...**  
-~~Image : tutorial_quickstart1_FR~~  
+~~ Image : tutorial_quickstart1_FR ~~  
 
 <STRONG>Format des graphes</STRONG>  
 - GEXF  
@@ -30,12 +30,12 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 </ul>  
 <li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
 </ul>  
-~~Image : tutorial_quickstart2_FR ~~  
+~~ Image : tutorial_quickstart2_FR ~~  
 
 ## Affichage du graphe
 Nous avons importé le fichier de données LesMiserables.gexf<sup>1</sup>. Il s’agit du réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
 
-~~Image : ~~
+~~ Image : ~~
 
 Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut
 donc différer légèrement.  
@@ -50,8 +50,10 @@ donc différer légèrement.
 <li>Zoom : Molette de la souris</li>  
 <li>Panoramique : Glisser à droite</li>  
 </ul>
-<li>L’échelle du poids des liens se trouve en bas de la fenêtre.</li>  
+<li>L’**échelle du poids des liens** se trouve en bas de la fenêtre.</li>  
+~~ Image : gephi_configure_labels__bisFR ~~
 <li>Si vous ne voyez plus votre graphe, réinitialisez l’échelle.</li>  
+~~ Image : ? ~~  
 </ul>  
 
 # Spatialisation  
@@ -78,10 +80,12 @@ Les propriétés de spatialisation vous permettent de contrôler l’algorithme 
 Le module **Classement** vous permet de configurer la couleur et la taille d’un noeud.  
 * Cliquez sur le module **Classement** en haut à gauche de l’écran.  
 * Sélectionnez **Degré** comme paramètre de classement.  
-~~Image : ~~  
+~~ Image : tutorial_quickstart12_FR ~~  
 
 Le panneau de configuration suivant s’affiche :  
-~~Image : ~~  
-* Cliquez sur **Appliquer** pour afficher le résultat.
+~~ Image : tutorial_quickstart13_FR ~~  
+* Cliquez sur **Appliquer** pour afficher le résultat.  
+
+
 
 Dernière mise à jour le 5 mars 2010  
