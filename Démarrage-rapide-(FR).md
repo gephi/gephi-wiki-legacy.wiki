@@ -29,13 +29,12 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 <li>Type de graphe</li>  
 </ul>  
 <li>Cliquez sur **OK** pour valider et visualiser le graphe.</li>  
-</ul>  
-~~ Image : tutorial_quickstart2_FR ~~  
+</ul>
+~~ Image : tutorial_quickstart2_FR ~~
 
 ## Affichage du graphe
 Nous avons importé le fichier de données LesMiserables.gexf<sup>1</sup>. Il s’agit du réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
-
-~~ Image : ~~
+~~ Image : ? ~~  
 
 Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut
 donc différer légèrement.  
@@ -48,7 +47,9 @@ donc différer légèrement.
 <li>Utilisez votre souris pour vous déplacer dans la visualisation et modifier son échelle.</li>  
 <ul>
 <li>Zoom : Molette de la souris</li>  
+~~ Image : ? ~~
 <li>Panoramique : Glisser à droite</li>  
+~~ Image : ? ~~
 </ul>
 <li>L’**échelle du poids des liens** se trouve en bas de la fenêtre.</li>  
 ~~ Image : gephi_configure_labels__bisFR ~~
@@ -69,11 +70,13 @@ La spatialisation des graphes est généralement réalisée à partir d’algori
 
 ## Contrôle de la spatialisation  
 Les propriétés de spatialisation vous permettent de contrôler l’algorithme afin de générer une représentation esthétique.  
+~~ Image : tutorial_quickstart9_FR ~~
 * Pour agrandir le graphe, réglez la **Force de répulsion** sur 10 000.  
 * Pour valider la valeur modifiée, appuyez sur la touche **Entrée** de votre clavier.  
 * Vous pouvez maintenant **Arrêter** l’algorithme.  
 
 ## Affichage du graphe spatialisé  
+~~ Image : ? ~~  
 
 # Classement (par couleur)  
 ## Classement (par couleur)  
@@ -86,6 +89,15 @@ Le panneau de configuration suivant s’affiche :
 ~~ Image : tutorial_quickstart13_FR ~~  
 * Cliquez sur **Appliquer** pour afficher le résultat.  
 
+## Configuration des couleurs  
+~~ Image : tutorial_quickstart13_FR ~~  
+* Déplacez la souris sur le curseur de dégradé.  
+~~ Image : ? ~~  
+* Pour configurer la couleur, double-cliquez sur les triangles.  
+~~ Image : ? ~~  
 
+<STRONG>Palette</STRONG>
+Pour utiliser la palette, double-cliquez sur le volet.  
+~~ Image : tutorial_quickstart17_FR + ? ~~  
 
 Dernière mise à jour le 5 mars 2010  
