@@ -95,7 +95,7 @@ Le panneau de configuration suivant s’affiche :
 * Pour configurer la couleur, double-cliquez sur les triangles.  
 ~~ Image : ? ~~  
 
-<STRONG>Palette</STRONG>
+<STRONG>Palette</STRONG>  
 Pour utiliser la palette, double-cliquez sur le volet.  
 ~~ Image : tutorial_quickstart17_FR + ? ~~  
 
@@ -238,6 +238,57 @@ La manipulation est terminée. Nous allons à présent prévisualiser la modéli
 
 # Prévisualisation  
 ## Prévisualisation  
+<ul>
+<li>Avant d’exporter le graphe au format SVG ou PDF, allez sur la **Prévisualisation** pour :</li>  
+<ul>
+<li>obtenir un aperçu exact du graphe ;</li>  
+<li>y apporter la touche finale.</li>  
+</ul>
+</ul>
+* Dans le ruban, sélectionnez l’onglet **Prévisualisation** :  
+~~ Image : tutorial_quickstart41_FR ~~  
+* Pour afficher la prévisualisation, cliquez sur **Rafraîchir**.  
+~~ Image : tutorial_quickstart_preview_FR ~~
 
+<STRONG>Astuce</STRONG>  
+Si le graphe est trop grand, vous pouvez afficher un graphe partiel en déplaçant le curseur du **Ratio** à 50 % ou à 25 %.  
+
+* Dans la catégorie **Labels de noeud**, activez la case à cocher **Afficher les labels**.  
+* Cliquez sur **Prévisualiser**.  
+~~ Image : tutorial_quickstart44_FR ~~  
+Dans les **Paramètres d’aperçu**, cliquez sur la liste de **Réglages** prédéfinis et essayez différentes configurations.  
+
+## Prévisualisation du graphe  
+~~ Image : ~~  
+
+# Export  
+## Export au format SVG  
+À partir de la **Prévisualisation**, cliquez sur **SVG** en face de **Export**.  
+~~ Image : tutorial_quickstart43_FR ~~  
+
+Tout comme les PDF, les fichiers SVG sont des graphiques vectoriels. Les images peuvent facilement être redimensionnées. Il est donc possible de les imprimer ou de les intégrer à des présentations en haute résolution.  
+
+Les fichiers SVG peuvent être modifiés à l’aide du logiciel Inkscape ou Adobe Illustrator.  
+~~ Image : ~~  
+
+<STRONG>Captures d’écran en haute résolution</STRONG>  
+Si vous préférez uniquement les captures d’écran au format PNG en haute résolution, cliquez sur l’icône ~~ Image : ? ~~ située sous l’aperçu, dans la barre des paramètres d’aperçu.  
+
+# Enregistrement  
+## Enregistrement du projet  
+L’enregistrement de votre projet regroupe l’ensemble des données et des résultats dans un fichier de session unique.  
+~~ Image : tutorial_quickstart48_FR ~~  
+~~ Image : ? ~~  
+Si vous n’avez pas suivi toutes les étapes, vous pouvez télécharger la session :  
+[https://gephi.org/datasets/lesmiserables.gml.zip](https://gephi.org/datasets/lesmiserables.gml.zip)
+
+# Conclusion  
+Ce tutoriel vous a présenté les manipulations de base permettant d’ouvrir, de visualiser, de manipuler et de générer un fichier de réseau avec Gephi.  
+~~ Images : ??? ~~  
+Pour en savoir plus :  
+* [Site Web Gephi](http://gephi.org/)  
+* [Wiki Gephi](http://wiki.gephi.org/)  
+* [Forum Gephi](http://wiki.gephi.org/)  
+Ces pages sont disponibles uniquement en anglais.  
 
 Dernière mise à jour le 5 mars 2010  
