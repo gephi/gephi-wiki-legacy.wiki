@@ -108,6 +108,7 @@ Pour utiliser la palette, double-cliquez sur le volet.
 Vous pouvez voir les valeurs du classement en affichant le tableau des résultats. Le noeud Valjean possède 36 liens et est le plus connecté du réseau.  
 * Activez l’affichage des résultats sous forme de tableau.  
 * Cliquez à nouveau sur le bouton **Appliquer**.  
+
 ~~ Image : tutorial_quickstart18_FR ~~  
 
 # Métriques  
@@ -115,6 +116,7 @@ Vous pouvez voir les valeurs du classement en affichant le tableau des résultat
 Nous allons calculer la longueur de chemin moyenne pour le réseau. Cela permet de calculer la longueur du chemin entre toutes les paires de noeuds et de fournir des informations sur la distance entre les noeuds.  
 * Dans le volet droit, cliquez sur le module **Statistiques**.  
 * Cliquez sur **Exécuter** en face de **Plus courts chemins**.  
+
 ~~ Image : tutorial_quickstart19_FR ~~
 
 <STRONG>Métriques disponibles</STRONG>  
@@ -141,9 +143,9 @@ Pour calculer la métrique, sélectionnez **Dirigé**, puis cliquez sur **OK**.
 ## Classement (par taille)  
 Les métriques génèrent des rapports généraux ainsi que les résultats pour chaque noeud.  
 Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus courts chemins**.  
-- **Betweeness Centrality**  
-- **Closeness Centrality**  
-- **Excentricité**  
+* **Betweeness Centrality**  
+* **Closeness Centrality**  
+* **Excentricité**    
 
 * Retournez sur l’onglet **Classement**.  
 * Sélectionnez **Betweeness Centrality** dans la liste déroulante.  
