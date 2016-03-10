@@ -31,6 +31,7 @@ Ce tutoriel se base sur la version 0.7alpha2 de Gephi.
 </ul>  
 </ul>  
 * Cliquez sur **OK** pour valider et visualiser le graphe.  
+
 ~~ Image : tutorial_quickstart2_FR ~~  
 
 ## Affichage du graphe  
