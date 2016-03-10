@@ -100,4 +100,50 @@ Le panneau de configuration suivant s’affiche :
 Pour utiliser la palette, double-cliquez sur le volet.  
 ~~ Image : tutorial_quickstart17_FR + ? ~~  
 
+## Tableau des résultats du classement  
+Vous pouvez voir les valeurs du classement en affichant le tableau des résultats. Le noeud Valjean possède 36 liens et est le plus connecté du réseau.  
+* Activez l’affichage des résultats sous forme de tableau.  
+* Cliquez à nouveau sur le bouton **Appliquer**.  
+~~ Image : tutorial_quickstart18_FR ~~  
+
+# Métriques  
+## Métriques  
+Nous allons calculer la longueur de chemin moyenne pour le réseau. Cela permet de calculer la longueur du chemin entre toutes les paires de noeuds et de fournir des informations sur la distance entre les noeuds.  
+* Dans le volet droit, cliquez sur le module **Statistiques**.  
+* Cliquez sur **Exécuter** en face de **Plus courts chemins**.  
+~~ Image : tutorial_quickstart19_FR ~~
+
+<STRONG>Métriques disponibles</STRONG>  
+- Diamètre
+- Plus courts chemins
+- Coefficient de Clustering
+- PageRank
+- HITS
+- Betweeness Centrality
+- Closeness Centrality
+- Excentricité
+- Détection de communauté (Modularité)
+
+## Configuration des métriques  
+Le panneau de configuration s’affiche.  
+~~ Image : tutorial_quickstart20_FR ~~  
+Pour calculer la métrique, sélectionnez **Dirigé**, puis cliquez sur **OK**.  
+
+## Résultat des métriques  
+À la fin du traitement, le résultat de la métrique est affiché dans un rapport.  
+~~ Image : tutorial_quickstart21 ~~  
+
+# Classement (par taille)  
+## Classement (par taille)  
+Les métriques génèrent des rapports généraux ainsi que les résultats pour chaque noeud.  
+Ainsi, trois nouvelles valeurs ont été créées par l’algorithme **Plus courts chemins**.  
+- **Betweeness Centrality**
+- **Closeness Centrality**
+- **Excentricité**
+
+* Retournez sur l’onglet **Classement**.  
+* Sélectionnez **Betweeness Centrality** dans la liste déroulante.  
+~~ Image : tutorial_quickstart22_FR ~~  
+Cette métrique fait ressortir les noeuds les plus importants dont la fréquence est la plus élevée.  
+
 Dernière mise à jour le 5 mars 2010  
