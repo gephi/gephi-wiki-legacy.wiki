@@ -211,7 +211,7 @@ Le module **Partition** peut utiliser ces nouvelles données pour colorer les co
 Pour afficher les colonnes et les valeurs des noeuds et des liens, consultez le **Tableau de données**.  
 Pour actualiser le tableau, cliquez sur l’onglet **Laboratoire des données**, puis cliquez sur **Noeuds**.    
 
-
+<br />
 * Dans la liste de partitions, sélectionnez **Modularity Class** (classe de modularité).  
 Dans l’exemple ci-dessous, neuf communautés ont été trouvées. Le nombre de communautés est variable. Une couleur a été définie au hasard pour chaque identifiant de communauté.  
 ~~ Image : tutorial_quickstart31_FR ~~  
