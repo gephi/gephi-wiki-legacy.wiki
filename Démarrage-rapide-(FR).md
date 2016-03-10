@@ -86,6 +86,7 @@ Les propriétés de spatialisation vous permettent de contrôler l’algorithme 
 Le module **Classement** vous permet de configurer la couleur et la taille d’un noeud.  
 * Cliquez sur le module **Classement** en haut à gauche de l’écran.  
 * Sélectionnez **Degré** comme paramètre de classement.  
+
 ~~ Image : tutorial_quickstart12_FR ~~  
 
 Le panneau de configuration suivant s’affiche :  
