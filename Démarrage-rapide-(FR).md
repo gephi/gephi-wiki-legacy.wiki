@@ -52,11 +52,13 @@ Les noeuds sont d’abord placés de manière aléatoire, la présentation que v
 <li>Panoramique : Glisser à droite</li>  
 ~~ Image : ? ~~
 </ul>
-<li>L’**échelle du poids des liens** se trouve en bas de la fenêtre.</li>  
-~~ Image : gephi_configure_labels__bisFR ~~
-<li>Si vous ne voyez plus votre graphe, réinitialisez l’échelle.</li>  
-~~ Image : ? ~~  
 </ul>  
+* L’**échelle du poids des liens** se trouve en bas de la fenêtre.  
+
+~~ Image : gephi_configure_labels__bisFR ~~
+* Si vous ne voyez plus votre graphe, réinitialisez l’échelle.  
+
+~~ Image : ? ~~  
 
 # Spatialisation  
 ## Spatialisation du graphe  
