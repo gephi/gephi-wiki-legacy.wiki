@@ -68,15 +68,15 @@ To develop with Gephi, you need to use the same Netbeans version as the current 
 
 **Note:** Always update Netbeans with Administrator privileges.
 
-![Check for Updates](http://i.imgur.com/VrAGNC9.png?1)
+![Check for Updates](https://cloud.githubusercontent.com/assets/9119746/13826908/3ab8c192-eb90-11e5-9ec2-d5491767c732.png)
 
 From here, click **File > Open Project** in the Netbeans menu and navigate to the Gephi file folder. Click it, then click **Open Project**. Ensure the checkbox "Open Required Projects" is not selected. Once this is done, you will be able to work with/edit Gephi files in Netbeans.  
  
-![Opening Gephi](http://i.imgur.com/YSzZ4i3.png?1)
+![Opening Gephi](https://cloud.githubusercontent.com/assets/9119746/13826907/3ab65812-eb90-11e5-911d-34d18b7ab7a4.png)
 
 To run Gephi with changes, select **Run > Clean and Build** from the Netbeans menu. Next, in the **Projects** tab of the file navigator, select **Gephi > Modules > gephi-app nbm-application** and select **Run > Project** from the Netbeans menu. 
 
-![Build/Run Gephi](http://i.imgur.com/S4l4sLD.png?1)
+![Build/Run Gephi](https://cloud.githubusercontent.com/assets/9119746/13826906/3ab50a3e-eb90-11e5-8c95-b49399ea15da.png)
 
 ## Troubleshooting
 
