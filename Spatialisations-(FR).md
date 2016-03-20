@@ -503,7 +503,113 @@ Cette page est disponible uniquement en anglais.</cite>
 
 ## Détection de communauté  
 
+Nous souhaitons maintenant étudier la structure communautaire de ce réseau : est-il naturellement séparé en groupes de noeuds avec des connexions denses au sein des groupes et des connexions espacées entre les groupes ?  
 
+~~ Image : ? ~~  
+
+Dans le volet **Statistiques**, cliquez **Exécuter** sur en regard de la ligne **Modularité**<sup>1</sup>.  
+
+L’algorithme de détection de communauté a créé une valeur **Modularity Class** pour chaque noeud.  
+
+Le module **Partition** peut utiliser ces nouvelles données pour mettre en couleur les communautés.  
+~~ Image : tutorial_quickstart30_FR.png ~~  
+* Repérez le module **Partition** dans le volet à gauche de l’écran.  
+* Cliquez sur le bouton **Rafraîchir** pour remplir la liste de partitions.  
+* Dans la liste de partitions, sélectionnez **Modularity Class**.  
+
+~~ Image : ? ~~  
+
+Dans l’exemple ci-contre, neuf communautés ont été trouvées. Ce nombre peut être différent pour vous. Une couleur a été définie au hasard pour chaque identifiant de communauté.  
+
+* Pour colorer les noeuds, cliquez sur **Exécuter**.  
+
+<cite><sup>1</sup>Blondel V, Guillaume J, Lambiotte R, Mech E (2008) Fast unfolding of communities in large networks. J Stat Mech : Theory Exp 2008:P10008. (http://findcommunities.googlepages.com)</cite>  
+
+## Exécution de Radial Axis Layout  
+
+**Exécuter** la spatialisation en appliquant les réglages suivants étape par étape :  
+
+* Group Nodes by = Degree  
+Homophilie par degré ?  
+* Group Nodes by = Modularity Class  
+* Order Nodes in Spar/Axis by = Degree  
+Distribution des noeuds par degré dans chaque communauté.  
+* Draw Spar/Axis as Spiral = coché  
+Meilleure visualisation des liens dans les communautés  
+* Draw Spar/Axis as Spiral = décoché  
+* Ascending Order of Spar/Axis = coché  
+Meilleure visualisation des liens entre les communautés  
+
+~~ Images : ???? ~~   
+
+# Cartographie  
+## Cartographie avec GeoLayout  
+
+GeoLayout utilise les coordonnées de latitude et de longitude pour définir la position des noeuds dans le réseau. Plusieurs projections sont disponibles, dont celle de Mercator qui est utilisée par Google Maps et d’autres services en ligne. Les deux colonnes d’attributs des noeuds doivent être au format numérique pour les coordonnées.  
+
+<table>
+<tr>
+<td>Auteur :</td><td>Alexis Jacomy<sup>1</sup></td>
+</tr>
+<tr>
+<td>Date :</td><td>2010</td>
+</tr>
+<tr>
+<td>Type :</td><td>Cartographie</td>
+</tr>
+<tr>
+<td>Complexité :</td><td>O(N)</td>
+</tr>
+<tr> 
+<td>Taille du graphe :</td><td>1 à 1 000 000 noeuds</td>
+</tr>
+</table>  
+
+~~ Image : ? ~~  
+
+<cite><sup>1</sup>http://gephi.org/2010/map-geocoded-data-with-gephi/  
+Cette page est disponible uniquement en anglais.</cite>  
+
+## Exécution de GeoLayout  
+
+* Téléchargez le fichier[airlines-sample.gexf](https://gephi.org/datasets/airlines-sample.gexf) et ouvrez-le.  
+
+~~ Image : tutorial_quickstart1_FR.png ~~  
+
+Le réseau est un graphe non-orienté qui comporte 235 noeuds et 1 297 liens. Chaque noeud se caractérise par sa latitude et
+sa longitude qui sont exprimées en degrés.  
+
+* Dans le module **Spatialisation**, sélectionnez **Geo Layout** dans la liste.  
+
+Cliquez sur **Exécuter**.  
+
+~~ Image : blog_geolayout3_FR.png ~~ ~~ Image : blog_geolayout4_FR.png ~~  
+
+# Chevauchement des noeuds  
+## Comment éviter le chevauchement des noeuds ?  
+
+Il arrive que la spatialisation ne soit pas totalement satisfaisante. En effet, des noeuds de grande taille chevauchent parfois des noeuds plus petits. Trois techniques différentes permettent d’éviter ce désagrément.  
+
+L’algorithme **Force Atlas** dispose d’une option qui permet de prendre en compte la taille des noeuds lors de l’application de la spatialisation.  
+
+~~ Image ? ~~  
+
+* Retournez au **Workspace 1**.  
+* Dans le volet **Spatialisation**, sélectionnez **Force Atlas**.  
+* Pour réinitialiser les paramètres de spatialisation, cliquez sur **Réinitialiser** en bas du volet.  
+* **Exécuter** l’algorithme.  
+* Vérifiez l’option **Ajustement par taille** (**Empêcher le Recouvrement** dans Force Atlas 2) et exécutez à nouveau l’algorithme pendant un court instant.  
+* Réglez la **Force de répulsion** sur 1 000.  
+* Réglez la **Force d’auto-stabilisation** sur 500.  
+* **Arrêter** l’algorithme.  
+
+~~ Image : tutorial_quickstart26_FR.png ~~  
+
+Les noeuds ne se chevauchent plus désormais.  
+
+<STRONG>Instabilité !</STRONG>  
+
+Cette option rend la position des noeuds très instable et perturbe le processus de spatialisation. Utilisez cette option à la fin pour améliorer votre spatialisation.  
 
 
 
