@@ -28,6 +28,7 @@
 * [[Quick Start|Plugin Quick Start]]
 * [[Démarrage rapide (FR)]]
 * [[Layout]]
+* [[Spatialisations (FR)]]
 * [[Statistics]]
 * [[Import]]
 * [[Spigot importer with Wizard]]
