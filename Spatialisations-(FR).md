@@ -611,6 +611,75 @@ Les noeuds ne se chevauchent plus désormais.
 
 Cette option rend la position des noeuds très instable et perturbe le processus de spatialisation. Utilisez cette option à la fin pour améliorer votre spatialisation.  
 
+## Spatialisation Noverlap  
 
+Utilisez cette option après n’importe quelle spatialisation afin d’éviter le chevauchement des noeuds tout en conservant la forme de votre graphe. Cette spatialisation est optimisée pour les graphes de grande taille.  
+
+~~ Image : blog_geolayout9_FR.png ~~  
+
+* Tout d’abord, exécutez la spatialisation **Yifan Hu**.  
+* Sélectionnez l’algorithme **Noverlap**, puis exécutez-le jusqu’à ce qu’il s’arrête.  
+* Pour améliorer la qualité, réduisez le paramètre **speed** à 0.1.  
+* Pour augmenter l’espacement entre les noeuds, augmentez le paramètre **ratio** à 2 et la paramètre **margin** à 10.  
+
+Les noeuds ne se chevauchent plus désormais.  
+
+~~ Images : ?? ~~  
+
+## Spatialisation Ajustement des labels  
+
+Cette spatialisation ajuste la taille du texte pour repousser les noeuds et ainsi rendre chaque label lisible. Elle fonctionne uniquement sur les noeuds visibles dans le volet **Visualisation**.  
+
+* Repérez les réglages du volet **Visualisation**.  
+* Pour activer l’affichage du texte, cliquez sur **T**.  
+* Augmentez la taille du texte au maximum.  
+
+~~ Image : tutorial_visualization11_FR.png ~~  
+~~ Image : tutorial-layouts13_FR.png ~~  
+
+* Allez sur la fenêtre **Spatialisation**.  
+* Sélectionnez l’algorithme **Ajustement des labels**, puis exécutez-le jusqu’à ce qu’il s’arrête.  
+
+~~ Images : ?? ~~  
+
+# Transformation géométrique  
+## Transformations géométriques  
+
+Aucun point cardinal n’est indiqué sur les spatialisations et les distances sont toujours relatives. Si une spatialisation est utilisée à plusieurs reprises dans un graphe, elle peut produire des formes avec des orientations et une échelle différentes. Les transformations sont parfois utiles pour comparer des graphes orientés.  
+
+Pour effectuer des transformations de base sur le graphe, utilisez les spatialisations suivantes :  
+
+* **Rotation sens horaire** avec un angle égal à -90°  
+* **Rotation sens anti-horaire** avec un angle égal à -45°  
+* **Expansion** avec un facteur d’échelle égal à 1.2  
+* **Contraction** avec un facteur d’échelle égal à 0.8  
+
+<STRONG>Spatialisation Transformation</STRONG>  
+
+Le plug-in **Geometric Transformation** permet d’associer à la fois des rotations, des homothéties et des transpositions.  
+
+# Enregistrement  
+## Enregistrement de votre projet  
+
+L’enregistrement de votre projet regroupe l’ensemble des données et des résultats dans un fichier de session unique.  
+
+~~ Image : ? ~~  
+~~ Image : tutorial_quickstart48_FR.png ~~  
+
+# Conclusion  
+## Conclusion  
+
+Avec ce tutoriel, vous avez appris à utiliser différentes spatialisations dans Gephi en fonction de la caractéristique que vous souhaitiez mettre en avant dans la topologie et la taille du réseau, à éviter le chevauchement des noeuds et à effectuer des transformations géométriques.  
+
+~~ Images : ??? ~~  
+
+D’autres plug-ins de spatialisation sont disponibles via le [Centre de plug-ins Gephi](https://gephi.org/gephi-plugins-front/#/browse/type/layout).  
+
+Pour en savoir plus :  
+* [Site Web Gephi](https://gephi.org/)
+* [Wiki Gephi] (http://wiki.gephi.org/)
+* [Forum Gephi] (http://forum.gephi.org/)
+
+Ces pages sont uniquement disponibles en anglais.  
 
 Dernière mise à jour le 13 juin 2011  
