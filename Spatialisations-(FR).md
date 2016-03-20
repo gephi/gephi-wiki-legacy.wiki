@@ -53,14 +53,31 @@ Il est nécessaire d’installer des plug-ins supplémentaires.
 
 ## Affichage du graphe  
 
-Nous avons importé l’ensemble de données du graphe LesMiserables.gexf. Il s’agit d’un réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
+Nous avons importé l’ensemble de données du graphe LesMiserables.gexf<sup>1</sup>. Il s’agit d’un réseau pondéré des apparitions simultanées des personnages du roman _Les Misérables_ de Victor Hugo.  
 
 ~~ Image : ? ~~  
 
 Les noeuds sont d’abord placés de manière aléatoire, la présentation que vous voyez peut donc différer légèrement.  
 
-<cite>D. E. Knuth, The Stanford GraphBase: A Platform for Combinatorial Computing, Addison-Wesley, Reading, MA (1993).</cite>  
+<cite><sup>1</sup>D. E. Knuth, The Stanford GraphBase: A Platform for Combinatorial Computing, Addison-Wesley, Reading, MA (1993).</cite>  
 
+# Exécution  
+## Exécution d’une spatialisation  
+
+La fonction principale des algorithmes de spatialisation est de définir la forme du graphe.  
+
+* Dans le volet à gauche de l’écran, affichez le module **Spatialisation**.  
+~~ Image : tutorial_quickstart6_FR.png ~~  
+* Sélectionnez **Force Atlas**.  
+Vous pouvez voir les propriétés de la spatialisation sous son nom. Laissez les valeurs par défaut.  
+* Pour lancer l’algorithme, cliquez sur **Exécuter**.  
+* Vous voyez à présent les positions des noeuds qui changent en temps réel.  
+
+<STRONG>Algorithmes de spatialisation</STRONG>  
+La spatialisation des graphes est généralement réalisée à partir d’algorithmes basés sur les forces.
+Ils suivent un principe simple : les noeuds reliés s’attirent et les noeuds non reliés se repoussent.  
+
+## Contrôle de la spatialisation  
 
 
 Dernière mise à jour le 13 juin 2011  
