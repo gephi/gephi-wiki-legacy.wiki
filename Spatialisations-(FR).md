@@ -430,6 +430,81 @@ tutoriel. Activez-le, définissez le paramètre **Tolérance** sur 0.04 et exéc
 # Circular layout  
 ## Circular layout  
 
+Il permet de tracer des noeuds en cercle selon leur identifiant, une mesure (degré, betweenness centrality...) ou un attribut. Utilisez cette spatialisation pour afficher une distribution des noeuds et leurs liens.  
+
+<table>
+<tr>
+<td>Auteur :</td><td>Matt Groeninger<sup>1</sup></td>
+</tr>
+<tr>
+<td>Date :</td><td>2010</td>
+</tr>
+<tr>
+<td>Type :</td><td>Circulaire</td>
+</tr>
+<tr>
+<td>Complexité :</td><td>O(N)</td>
+</tr>
+<tr> 
+<td>Taille du graphe :</td><td>1 à 1 000 000 noeuds</td>
+</tr>
+</table>  
+
+~~ Image : ? ~~  
+
+<cite><sup>1</sup>https://gephi.org/gephi-plugins-front/#/plugin/circular-layout  
+Cette page est disponible uniquement en anglais.</cite>  
+
+## Exécution de Circular Layout  
+
+* Sélectionnez **Circular Layout** dans le volet **Spatialisation**  
+* Définissez le paramètre **Order Nodes by** sur **Degree**.  
+* **Exécuter** la spatialisation.  
+
+~~ Image : tutorial-layouts22.png ~~  
+
+* Dans le volet **Classement**, sélectionnez **Degree** (Degré) comme paramètre de classement.  
+* Pour régler la taille, sélectionnez l’icône en forme de diamant dans la barre d’outils.  
+* Réglez la taille minimale à 10 et la taille maximale à 50.  
+* Pour visualiser la distribution du degré, cliquez sur **Exécuter**  
+
+~~ Image : tutorial-layouts21_FR.png  ~~  
+
+* **Exécuter** de nouveau la spatialisation pour éviter un chevauchement de noeuds.  
+
+# Radial Axis Layout  
+## Radial Axis Layout  
+
+Cette spatialisation est fournie avec le plug-in Circular Layout. Elle permet de regrouper les noeuds et de tracer les groupes selon des axes (ou des courbes) qui rayonnent vers l’extérieur depuis un cercle central. Les groupes sont générés à partir d’une mesure (degré, betweenness centrality...) ou d’un attribut. Utilisez la spatialisation pour étudier
+l’homophilie en affichant les distributions des noeuds dans des groupes avec leurs liens.  
+
+<table>
+<tr>
+<td>Auteur :</td><td>Matt Groeninger<sup>1</sup></td>
+</tr>
+<tr>
+<td>Date :</td><td>2011</td>
+</tr>
+<tr>
+<td>Type :</td><td>Circulaire</td>
+</tr>
+<tr>
+<td>Complexité :</td><td>O(N)</td>
+</tr>
+<tr> 
+<td>Taille du graphe :</td><td>1 à 1 000 000 noeuds</td>
+</tr>
+</table>  
+
+~~ Image : ? ~~  
+
+<cite><sup>1</sup>https://gephi.org/gephi-plugins-front/#/plugin/circular-layout  
+Cette page est disponible uniquement en anglais.</cite>  
+
+## Détection de communauté  
+
+
+
 
 
 Dernière mise à jour le 13 juin 2011  
