@@ -333,13 +333,13 @@ To force stop the execution of a layout algorithm that is being currently execut
 Since there aren't any customization options yet, exporting through the console is really straightforward. Everything is done just by calling the export function with the output file name as argument, for example:
 
 ```python
->>> export("/home/user/output.pdf")
+>>> exportGraph("/home/user/output.pdf")
 ```
 
 Or if you want to export to a png image file:
 
 ```python
->>> export("/home/user/output.png")
+>>> exportGraph("/home/user/output.png")
 ```
 
 ### Using Third-Party Libraries
