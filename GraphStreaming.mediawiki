@@ -2,7 +2,7 @@
 
 The purpose of the Graph Streaming API is to build a unified framework for streaming graph objects. Gephi’s data structure and visualization engine has been built with the idea that a graph is not static and might change continuously. By connecting Gephi with external data-sources, we leverage its power to visualize and monitor complex systems or enterprise data in real-time. Moreover, the idea of streaming graph data goes beyond Gephi, and a unified and standardized API could bring interoperability with other available tools for graph and network analysis, as they could start to interoperate with other tools in a distributed and cooperative fashion.
 
-This plugin is also used to produce real-time analysis and visualization of graphs using Gephi. For more information on how to visualize Twitter data as graph objects using this plugin, see [[Other Examples]].
+This plugin is also used to produce real-time analysis and visualization of graphs using Gephi. For more information on how to visualize Twitter data as graph objects using this plugin, see [[GraphStreaming#Other Examples|Other Examples]].
 
 == Modules ==
 
@@ -10,7 +10,7 @@ Gephi Graph Streaming is divided in different modules: The core modules, that de
 
 === Graph Streaming API ===
 
-The Graph Streaming API is the core of this plugin. High-level modules can use this API in order to connect to external event sources. The API is format-agnostic, and the programmer must use an implemented StreamType for a given format, or implement one for a different format. For current supported formats, see [[Supported formats]].
+The Graph Streaming API is the core of this plugin. High-level modules can use this API in order to connect to external event sources. The API is format-agnostic, and the programmer must use an implemented StreamType for a given format, or implement one for a different format. For current supported formats, see [[GraphStreaming#Supported formats|Supported formats]].
 
 You can use the Graph Streaming API to connect from the Toolkit, without a user interface. In order to connect to a stream data source, a component have to:
 
@@ -103,7 +103,7 @@ Now you can use it as a GraphEventHandler instance (StreamReader implements the 
 
 === Server Module ===
 
-The Server Module is implemented using Servlet standards. The servlets are run by an embedded [/web/20121108100420/http://jetty.codehaus.org/jetty/ Jetty] instance.
+The Server Module is implemented using Servlet standards. The servlets are run by an embedded [http://jetty.codehaus.org/jetty/ Jetty] instance.
 
 You can start a master programmatically using the API:
 
@@ -176,9 +176,9 @@ Event identifiers will be assigned to events using a special &quot;id&quot; attr
 This way, the event identifier will be parsed only if the &quot;id&quot; attribute is present in the event object. Someone that does not want to use identifiers should only ignore the &quot;id&quot; attribute: no overhead is added to the format, it remains compatible with &quot;old style&quot; events, and the format remains concise.
 
 == Source code ==
-The Gephi Graph Streaming is a Gephi Plugin supported by the core team, and the source code is available as a branch of the [/web/20121108100420/https://github.com/gephi/gephi-plugins gephi-plugins repository]. In order to build the latest version, follow these steps:
+The Gephi Graph Streaming is a Gephi Plugin supported by the core team, and the source code is available as a branch of the [https://github.com/gephi/gephi-plugins gephi-plugins repository]. In order to build the latest version, follow these steps:
 
-* Download and install the latest version of [/web/20121108100420/http://netbeans.org/ Netbeans IDE].
+* Download and install the latest version of [http://netbeans.org/ Netbeans IDE].
 * Fork and checkout the latest version of the gephi-plugins repository:
 
 <source lang="bash">
@@ -205,7 +205,7 @@ By default, the HTTP server will listen at port 8080 in plain HTTP, and at port 
 
 By following these steps, an HTTP server is started, and it exposes a REST interface to access the workspace data by submitting events in the graph streaming format.
 
-Now, you can connect to Gephi using any HTTP client. For example, you can use [/web/20121108100420/http://curl.haxx.se/ curl] to see the data flowing. First of all, open a shell prompt and execute the following command to get the complete graph, using the operation getGraph or no operation at all (getGraph is the default operation):
+Now, you can connect to Gephi using any HTTP client. For example, you can use [http://curl.haxx.se/ curl] to see the data flowing. First of all, open a shell prompt and execute the following command to get the complete graph, using the operation getGraph or no operation at all (getGraph is the default operation):
 
 <source lang="bash">
 curl "http://localhost:8080/workspace0?operation=getGraph"
@@ -243,7 +243,7 @@ curl "http://localhost:8080/workspace0?operation=updateGraph" -d $'{"an":{"A":{"
 You are not limited to a single master by host: each Gephi workspace can be available as a master.
 
 === Gephi as Client ===
-To illustrate how to connect to a master, [/web/20121108100420/http://www.youtube.com/watch?v=7SW_FDiY0sg this video] shows Gephi connecting to a master and visualizing the received graph data in real time. The graph in this demo is a part of the Amazon.com library, where the nodes represent books and the edges represent their similarities. For each book, a node is added, the similar books are explored, adding the similar ones as nodes and the similarity as an edge.
+To illustrate how to connect to a master, [http://www.youtube.com/watch?v=7SW_FDiY0sg this video] shows Gephi connecting to a master and visualizing the received graph data in real time. The graph in this demo is a part of the Amazon.com library, where the nodes represent books and the edges represent their similarities. For each book, a node is added, the similar books are explored, adding the similar ones as nodes and the similarity as an edge.
 
 === Using a WebSocket Client ===
 
@@ -251,8 +251,8 @@ To illustrate how to connect to a master, [/web/20121108100420/http://www.youtub
 
 === Other Examples ===
 
-Some other examples are available by using a Python client. Source code and instructions are available in the [/web/20121108100420/https://github.com/panisson/pygephi_graphstreaming pygephi_graphstreaming repository]. This repository also contains the source code of the Python server used to collect data from Twitter and create the video about the [/web/20121108100420/https://gephi.org/2011/the-egyptian-revolution-on-twitter/ Egyptian Revolution on Twitter].
+Some other examples are available by using a Python client. Source code and instructions are available in the [https://github.com/panisson/pygephi_graphstreaming pygephi_graphstreaming repository]. This repository also contains the source code of the Python server used to collect data from Twitter and create the video about the [https://gephi.org/2011/the-egyptian-revolution-on-twitter/ Egyptian Revolution on Twitter].
 
 == Acknowledgements ==
 
-This plugin was implemented by [/web/20121108100420/http://gephi.org/about/people/ Andr&eacute; Panisson].
+This plugin was implemented by [http://gephi.org/about/people/ Andr&eacute; Panisson].
