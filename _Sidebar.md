@@ -42,6 +42,7 @@
 * [[Build a plugin without Gephi source code]]
 * [[Update a plugin]]
 * [[Code Sharing Strategy]]
+* [[Graph Streaming|GraphStreaming]]
 
 ## Toolkit
 * [[Toolkit Releases]]
