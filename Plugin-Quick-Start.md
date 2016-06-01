@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED, PLEASE CHECK THE README AT https://github.com/gephi/gephi-plugins**
+
 This HowTo covers how to get started with Gephi plugin development. Make sure you have [Git and GitHub](https://wiki.gephi.org/index.php/Install_Git_and_Set_Up_GitHub) set up before starting.
 
 ## Checkout the gephi-plugins code
