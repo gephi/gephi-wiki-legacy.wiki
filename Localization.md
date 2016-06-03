@@ -59,7 +59,7 @@ Read the [[Vocabulary]] page.
 
 ### How to get in contact with the team
 
-[Forum](http://forum.gephi.org/viewforum.php?f=20)
+[Forum](http://gephi.forumatic.com/viewforum.php?f=20)
 
 ### How to force UI language in Gephi
 
