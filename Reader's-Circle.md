@@ -62,7 +62,7 @@ Most books are available in our [Amazon Store](http://astore.amazon.com/gephi-20
 
 * Practical API Design: Confessions of a Java Framework Architect, Jaroslav Tulach. [buy](http://astore.amazon.com/gephi-20/detail/1430209739).
 * Effective Java (2nd Edition), Joshua Bloch. [buy](http://astore.amazon.com/gephi-20/detail/0321356683).
-* How to Design a Good API and Why it Matters, Joshua Bloch. [link](http://lcsd05.cs.tamu.edu/slides/keynote.pdf).
+* How to Design a Good API and Why it Matters, Joshua Bloch. [link](http://static.googleusercontent.com/media/research.google.com/es//pubs/archive/32713.pdf).
 * Java Concurrency in Practice, Brian Goetz, Tim Peierls, Joshua Bloch, Joseph Bowbeer, David Holmes, Doug Lea. [buy](http://astore.amazon.com/gephi-20/detail/0321349601).
 * The Definitive Guide to NetBeans™ Platform, Heiko Boeck. [buy](http://astore.amazon.com/gephi-20/detail/1430224177).
 * W. Stevens, G. Myers, L. Constantine, "Structured Design", IBM Systems Journal, 13 (2), 115-139, 1974
