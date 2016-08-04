@@ -37,6 +37,7 @@ Most books are available in our [Amazon Store](http://astore.amazon.com/gephi-20
 ### Data visualization
 
 * Computational Information Design, Ben Fry. [link](http://benfry.com/phd/).
+* Brath, R., & Jonker, D. (2015). [Graph analysis and visualization: Discovering business opportunity in linked data](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118845846.html). Wiley.
 * Readings in Information Visualization: Using Vision to Think, Stuart Card. [buy](http://astore.amazon.com/gephi-20/detail/1558605339).
 * Now You See It: Simple Visualization Techniques for Quantitative Analysis, Stephen Few. [buy](http://astore.amazon.com/gephi-20/detail/0970601980).
 * Beautiful Evidence, Edward R. Tufte. [buy](http://astore.amazon.com/gephi-20/detail/0961392177).
