@@ -2,7 +2,7 @@ The average distance from a given node to all other nodes in the network.
 
 ### Description
 
-http://en.wikipedia.org/wiki/Betweenness#Closeness_centrality
+https://en.wikipedia.org/wiki/Closeness_centrality
 
 ### Source code
 
