@@ -14,7 +14,7 @@ This code was implemented by Patrick McSweeney.
 
 ### Implemented Algorithm
 
-Ulrik Brandes (2001). [A faster algorithm for betweenness centrality](http://www.cs.ucc.ie/~rb4/resources/Brandes.pdf)
+Ulrik Brandes (2001). [A faster algorithm for betweenness centrality](https://kops.uni-konstanz.de/bitstream/handle/123456789/5739/algorithm.pdf)
 
 ### Additional Reading
 
