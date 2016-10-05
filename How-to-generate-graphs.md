@@ -9,6 +9,16 @@ In this demo, two workspaces are created. Manipulate workspaces from **ProjectCo
 
 Gephi 0.8.x: 
 ```java
+import org.gephi.project.api.ProjectController;
+import org.openide.util.Lookup;
+import org.gephi.project.api.Workspace;
+import org.gephi.io.importer.api.Container;
+import org.gephi.io.generator.plugin.RandomGraph;
+import org.gephi.io.importer.api.ImportController;
+import org.gephi.io.processor.plugin.DefaultProcessor;
+import org.gephi.io.processor.plugin.AppendProcessor;
+import org.gephi.io.generator.plugin.DynamicGraph;
+
 //Init a project - and therefore a workspace
 ProjectController pc = Lookup.getDefault().lookup(ProjectController.class);
 pc.newProject();
@@ -47,6 +57,16 @@ importController.process(container3, new DefaultProcessor(), workspace2);
 
 Gephi 0.9.1:
 ```java
+import org.gephi.project.api.ProjectController;
+import org.openide.util.Lookup;
+import org.gephi.project.api.Workspace;
+import org.gephi.io.importer.api.Container;
+import org.gephi.io.generator.plugin.RandomGraph;
+import org.gephi.io.importer.api.ImportController;
+import org.gephi.io.processor.plugin.DefaultProcessor;
+import org.gephi.io.processor.plugin.AppendProcessor;
+import org.gephi.io.generator.plugin.DynamicGraph;
+
 //Init a project - and therefore a workspace
 ProjectController pc = Lookup.getDefault().lookup(ProjectController.class);
 pc.newProject();
