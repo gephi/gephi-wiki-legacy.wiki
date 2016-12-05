@@ -19,7 +19,7 @@
 * Zoom in / Zoom out
 * A lasso type selection
 * Painter Tool, color applies incrementally, good idea ?
-* Ability to move nodes selected with the Rectangle [tool](http://emicalculators.in/personal-loan-emi-calculator/).
+* Ability to move nodes selected with the Rectangle Tool.
 * Pruning: removing all but the top <x> edges per node
 * Ability to add node and edge attributes in editing window
 * Invert selection, add to selection, subtract from selection, intersect with selection
