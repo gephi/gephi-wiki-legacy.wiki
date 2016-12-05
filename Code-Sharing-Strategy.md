@@ -8,7 +8,7 @@ If you use libraries, wrap them into one or several modules. Further information
 
 The module codebase should be **org.gephi.lib.NAME**.
 
-Please send email to DEV mailing-list about that change and include it in the ChangeLog, not to forgot to update the [license page](http://gephi.org/developers/license/) on the website.
+Please send email to DEV mailing-list about that change and include it in the ChangeLog, not to forgot to update the [license page](http://gephi.org/developers/license/) on the website[.](http://emicalculators.in/home-loan-emi-calculator/).
 
 ### Code formatting
 
