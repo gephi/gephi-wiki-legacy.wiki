@@ -7,7 +7,7 @@ See the [gephi post](https://blog.gephi.org/2013/rgexf-an-r-library-to-work-with
 
 ### Exporting R data to GEXF graph files (some examples)
 
-`write.gexf()` is a function that as basic arguments requires two matrices, a nodes matrix and a edges matrix, both character matrix. In addition it currently supports dynamics nodes/edges and attributes for nodes/edges[.](http://emicalculators.in/car-loan-emi-calculator/)
+`write.gexf()` is a function that as basic arguments requires two matrices, a nodes matrix and a edges matrix, both character matrix. In addition it currently supports dynamics nodes/edges and attributes for nodes/edges.
 
 #### Example 1: Static net
 
