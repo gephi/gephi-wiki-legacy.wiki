@@ -136,6 +136,8 @@ Imagine a social network with some of your friends. Each node is a friend and on
 
 ## Use Time Frame Import with several static files
 
+**NOTE: Outdated for Gephi 0.9.1, this documentation needs to be updated. Check https://github.com/gephi/gephi/issues/1546**
+
 This method can create a longitudinal network from a set of static "snaphsots" files. If you have a complete network at different point in time and want to see how both the network and its attributes changes over time this is the right method.
 
 Note that this method implementation is still experimental and may not work in all cases. Be sure to verify the following points:
