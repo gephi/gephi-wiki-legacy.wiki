@@ -115,7 +115,7 @@ The rule is to define an edge attribute with the **weight** keyword for identifi
 
 
 
-## Tranform existing column in Time Interval
+## Transform existing column in Time Interval
 
 The problem is very simple, how to convert a numerical column, for example a year into a dynamic network.
 
