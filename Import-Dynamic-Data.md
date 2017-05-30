@@ -99,7 +99,7 @@ Notice the following important
 - It's not mandatory to set a value everywhere, in case of missing the default value is used
 - For the node 'n2', the value '12' starts in 2008 and no end period is specified. That gives the interval [2008, +infinity] which means the value remains '12' in 2009 and after.
 
-The GEXF specifications, including dynamics attributes are available in the [GEXF Primer](http://gexf.net/format/primer.html).
+The GEXF specifications, including dynamics attributes are available in the [GEXF Primer](https://gephi.org/gexf/format/primer.html).
 
 ### Dynamic weight
 
