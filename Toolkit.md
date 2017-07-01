@@ -1,5 +1,5 @@
 * [[Toolkit Releases]]
-* [Javadoc](https://gephi.org/docs/toolkit/) -- 404 not found --
+* [Javadoc v0.9.1](https://gephi.org/gephi-toolkit/0.9.1/apidocs/)
 * [[How to build the Toolkit]]
 * [[How to use plug-ins with the Toolkit]]
 * [[How to code with the Toolkit]]
