@@ -505,7 +505,7 @@ Note that this code only defines a function called shortest_path. Therefore, aft
 
 ## Feedback
 
-###Reporting Bugs
+### Reporting Bugs
 
 If you find a bug, please report it to our [Issues Tracker](https://github.com/gephi/gephi-plugins/issues?labels=python-scripting-plugin) at GitHub. Just make sure to assign the python-scripting-plugin label to the issue you're reporting.
 
