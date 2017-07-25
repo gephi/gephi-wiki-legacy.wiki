@@ -45,6 +45,12 @@ If you type there a simple arithmetic expression like 2 + 2, you should get the 
 
 The next sections assume that you have a graph opened on the current workspace. You can use any of the [Gephi sample datasets](`http://wiki.gephi.org/index.php/Datasets) or any graph of your own. Note that there is one console session for each workspace. This means that you can only access the current workspace through the console session.
 
+If you want to clear the console you can do so like this:
+```python
+console.text_pane.setText("")
+```
+
+
 ### Accessing the Graph
 
 The main graph object can be accessed through the reserved variable name `g` (or through the alias `graph`). This object has a few methods and attributes. The most important ones are probably the attributes `nodes` and `edges`, which are respectively the set of the graph's nodes and edges.
