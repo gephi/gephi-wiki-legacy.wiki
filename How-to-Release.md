@@ -89,7 +89,7 @@ After the release is done,
 
 ## Release for Windows/Linux
 
-* Right-click on the project and select 'Build ZIP Distribution' or call the fowwloing ant target (with ANT >= 1.8)
+* Right-click on the project and select 'Build ZIP Distribution' or call the following ant target (with ANT >= 1.8)
 
 ``ant build-zip``
 
