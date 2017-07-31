@@ -1,3 +1,5 @@
+**This whole page is outdated, we now use maven and the jobs are done by travis.This should be updated**
+
 ## Introduction
 
 Gephi has currently no build server and use ANT for building. Netbeans Platform can now be built using Maven, but we started with ANT, we have our customized targets.
