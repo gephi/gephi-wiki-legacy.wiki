@@ -46,7 +46,7 @@
 
 ## Toolkit
 * [[Toolkit Releases]]
-* [Javadoc](https://gephi.org/docs/toolkit/)
+* [Javadoc](https://gephi.org/gephi-toolkit/0.9.2/apidocs)
 * [[How to build the Toolkit]]
 * [[How to use plug-ins with the Toolkit]]
 * [[How to code with the Toolkit]]
