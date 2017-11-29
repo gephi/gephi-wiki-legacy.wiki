@@ -1,2 +1,0 @@
-I make a plugin where I add a panel that makes a query to the database and the data it brings me, placed them in a table (jtable de java), what I want to do is to be able to select one or several records in the table and send them to the overview of gephi, if this is possible or someone has done something similar could help me please thanks 
-greetings
