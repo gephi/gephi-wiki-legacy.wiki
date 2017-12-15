@@ -1,6 +1,6 @@
 This page explains how to use Gephi plug-ins with the Toolkit. A Gephi plug-in is one ore several NBM files, which contains the JARs files we need.
 
-The steps below shows how to obtain the JARs files from the NMB files. Once you have the JARs, you have all the plug-in code and you can include them in the classpath of your project, with the Gephi Toolkit JAR.
+The steps below shows how to obtain the JARs files from the NBM files. Once you have the JARs, you have all the plug-in code and you can include them in the classpath of your project, with the Gephi Toolkit JAR.
 
 ## Using UnpackNBM
 
