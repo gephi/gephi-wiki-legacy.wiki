@@ -17,15 +17,15 @@ Gephi software architecture is modular and therefore each feature is split into 
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5606309/e7360250-9429-11e4-9085-d948267a3f7d.png)
 
-##Building Gephi
+## Building Gephi
 
-###Requirements
+### Requirements
 
 * Java JDK 7 or 8 with preferably Oracle Java JDK.
 * Apache Maven version 3.2.2 or later
 * Latest Version of NetBeans
 
-###Checkout and Build the sources
+### Checkout and Build the sources
 
 Navigate to the desired directory you wish to place the project via terminal, then clone the repository:
 
