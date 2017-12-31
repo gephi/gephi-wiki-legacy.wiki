@@ -1,3 +1,5 @@
+**NOTE: this example is not up to date with latest Gephi 0.9.2 It needs to be reviewed. Now, dynamics are part of the core Graph API https://gephi.org/gephi/0.9.2/apidocs**
+
 This [Toolkit Example](How-to-code-with-the-Toolkit) is part of the toolkit-demos project, that can be downloaded from the [website](http://gephi.org/toolkit).
 
 ***
