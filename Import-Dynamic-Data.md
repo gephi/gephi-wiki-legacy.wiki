@@ -1,26 +1,30 @@
-Longitudinal (also named dynamic) networks are simply network that evolve in time. If you imagine the network of your friends, the number of nodes and connections grows in time, as well as attribute values change. If you have a 'Number of Children' attribute for each person, this number can grow as well. We call that dynamic attributes, they have values associated with a particular period in time.
+Longitudinal (also called dynamic) networks are simply networks that evolve chronologically. If you imagine the network of your friends, the number of nodes, connections and attribute values grow and change as time passes. We call these dynamic attributes, because they have values associated with a particular moment.
 
 ![intro-longitudinal](https://cloud.githubusercontent.com/assets/197285/5621316/9be7595a-9534-11e4-920e-a7326d588bcf.png)
 
 *Longitudinal Networks*
 
-To model these features in Gephi, we use the **Interval** concept to define a period. There are basically two ways to model a longitudinal network, either a collection of networks where each network is a particular point in time (a day, a month, ...) or a slice network where each element has an interval of existence. This can be seen as Discrete vs. Continuous time representation. We chose the second representation, based on intervals because it's more flexible.
+There are two ways to model a longitudinal network, either a collection of networks where each network is a particular point in time (a day, a month, ...) or a slice network where each element has an interval of existence. This can also be described as Discrete vs. Continuous representations of time. Gephi uses the latter, also known as **Intervals**, because it's more flexible.
 
 **For example:**
 
-If we have a network at three different year 2007, 2008 and 2009 with three nodes. Below on the left is the three different point in time. On the right is the corresponding representation using intervals. One can see 'n1' has an open interval on it's right bound. It is because the node is present in 2008 but **not** in 2009.
+Imagine a network of three nodes for the years 2007, 2008 and 2009. The years these nodes are present can be represented either as distinct points in time or as time intervals (as pictured on the left and right sides of the arrow below, respectively). 
 
 ![importdynamics-intervals](https://cloud.githubusercontent.com/assets/197285/5621313/9bd7b054-9534-11e4-96e5-709116563f63.png)
 
-In Gephi you can see in the Data Laboratory how intervals are created for each node/edge. When the network is longitudinal, there is a Time Interval column. It give the interval where the element is present in the graph. You can visualize this by enabling the Show time interval graphics option in the Data Laboratory Configuration dialog.
+The second node, 'n2', is present during all three years and is represented by brackets enclosing the first and last years [2007, 2009]. Gephi automatically includes any dates, such as 2008, within this range. The first node, 'n1', however, is closed with a parenthesis rather than a bracket. This means the node was present in 2008 but **NOT** in 2009.
+
+Technically speaking, brackets are used for closed (also known as inclusive) intervals, while parentheses represent open intervals. In other words, dates enclosed within two brackets include both the startpoint and endpoint, whereas dates enclosed within two parentheses begins **after** the startpoint and ends **before** the endpoint. Half-closed intervals that incorporate both, like the [2007, 2009) example above, are also possible.
+
+Check the Data Laboratory to see how intervals are created for each node or edge. When the network is longitudinal, a Time Interval column is present that shows when the interval is present in the graph. You can visualize this by clicking the checkbox next to 'Time intervals as graphics' in the Configuration tab of the Data Laboratory. After enabling the timeline, be sure to adjust the size of the window of the sliding filter of your timeline, otherwise you will receive an error stating that Gephi "cannot animate timeline without an animation interval."
 
 ## Import from GEXF File
 
-The [GEXF](http://gexf.net/format) format includes everything needed to represent longitudinal network with intervals. You define a single network but add 'start' and 'end' attributes to set when a node/edge appears or vanish.
+The [GEXF](http://gexf.net/format) format includes everything needed to represent longitudinal networks with intervals. You define a single network but add 'start' and 'end' attributes to set when a node/edge appears or vanish.
 
 ### Basic example
 
-Below is our precedent example with three nodes from 2007 to 2009. Edges were also added to have a full graph example.
+Below is our earlier example with three nodes from 2007 to 2009, but we've added edges to complete the example graph.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -48,13 +52,13 @@ Below is our precedent example with three nodes from 2007 to 2009. Edges were al
 
 - We set **mode="dynamic"** to the **graph** element, that is needed, as GEXF can represent static graphs as well
 - Use **start** and **end** for closed intervals (ex: [2007, 2009]) and **startopen** and **endopen** for open (ex: (2008, 2009))
-- It is not mandatory to specify a start and end for each elements. Ignoring it will just create a [-infinity, +infinity] interval. If only one bound is defined like for the second edge, it becomes [2009, +inf].
+- Start and end dates for each element are optional. Leaving these empty will create an [-infinity, +infinity] interval. If only one bound is defined like for the second edge, it becomes [2009, +infinity].
 
-The GEXF specifications, including dynamics are available in the [GEXF Primer](http://gexf.net/format/primer.html).
+The GEXF specifications, including dynamics, are available in the [GEXF Primer](http://gexf.net/format/primer.html).
 
 ### Dynamic attributes
 
-The example above described how to represent the network topology over time, nodes and edges are added or remove. Now let's see how to represent values changing over time, for example a 'Price'. Below is the same network with a **price** attribute. The attribute definition in the **<attribute>** element is the same as it would be for a static GEXF, what will change is how values are written.
+The example above described how to represent the network topology over time, where nodes and edges are added or remove. Now let's see how to represent values changing over time, for example 'Price'. Below is the same network with a **price** attribute. The attribute definition in the **<attribute>** element is the same as it would be for a static GEXF, but the way that values are written has changed.
 
 ```xml
 `<gexf xmlns="http://www.gexf.net/1.1draft"
@@ -93,9 +97,9 @@ The example above described how to represent the network topology over time, nod
 </gexf>
 ```
 
-Notice the following important 
+Keep in mind the following 
 
-- To represent several values in time, the idea is to repeat the same **attvalue** for each period, with the same for but with different values and **start/end**
+- To represent several values over time, the idea is to repeat the same **attvalue** for each period, with the same for but with different values and **start/end**
 - It's not mandatory to set a value everywhere, in case of missing the default value is used
 - For the node 'n2', the value '12' starts in 2008 and no end period is specified. That gives the interval [2008, +infinity] which means the value remains '12' in 2009 and after.
 
@@ -103,7 +107,7 @@ The GEXF specifications, including dynamics attributes are available in the [GEX
 
 ### Dynamic weight
 
-Normally an edge's weight is directly defined in the edge element with a particular value. Defining a dynamic **weight** attribute allows to override this value and provide dynamic weight support.
+Normally an edge's weight is directly defined in the edge element with a particular value. Defining a dynamic **weight** attribute overrides this value and provides dynamic weight support.
 
 The rule is to define an edge attribute with the **weight** keyword for identifier. Then, use multiple 'attvalue' like explained above to set different values over time.
 
@@ -117,19 +121,17 @@ The rule is to define an edge attribute with the **weight** keyword for identifi
 
 ## Transform existing column in Time Interval
 
-The problem is very simple, how to convert a numerical column, for example a year into a dynamic network.
-
-Imagine a social network with some of your friends. Each node is a friend and one of the attribute column is the date when you met the person. The question is how can I transform this column into a dynamic interval and explore the network with the timeline.
+Imagine a social network where each node represents a friend of yours and one of the attribute columns is the date you met. In order to transform this column into a dynamic interval take the following steps:
 
 - **Step 1:** Click on **Merge Columns** manipulator in the Data Laboratory.
 
 ![transformlongitudinal-datalab1](https://cloud.githubusercontent.com/assets/197285/5621314/9be122d8-9534-11e4-9205-df450e73bc75.png)
 
-- **Step 2:** In the right pane move the column you want to use to create the time interval. If you have both start and end period, specify two columns. For our example, 'First Met' is just the start column. Then select **Create time interval** in the chooser.
+- **Step 2:** From the available columns on the left, add the column or columns (if you have both a start and end period) you want to use to create the time interval. Then select **Create time interval** from the available merge strategies.
 
 ![transformlongitudinal-datalab2](https://cloud.githubusercontent.com/assets/197285/5621317/9be849d2-9534-11e4-9b5d-e4988f3cf011.png)
 
-- **Step 3:** Select which column is the start and which is the end, leave blank if no end. If the column is numerical (integer, float, double), select **Parse numbers**. If the data are date strings, they can also be parsed and transformed into a time interval. Our 'First Met' column is just the day in the year, just a number.
+- **Step 3:** Select which column is the start and which is the end (or leave this blank if no end exists). If the column is numerical (integer, float, double), select **Parse numbers**. If the data are date strings, they can also be parsed and transformed into a time interval. Our 'First Met' column is just the day in the year, just a number.
 
 ![transformlongitudinal-datalab3](https://cloud.githubusercontent.com/assets/197285/5621319/9bf2350a-9534-11e4-9e2d-f970fb074cd9.png)
 
