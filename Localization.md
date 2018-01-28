@@ -1,8 +1,8 @@
-Gephi has a localization program to provide the software in your language: this page describes how to get in! We use the [Transifex platform](https://www.transifex.com/projects/p/gephi/).
+Gephi has a localization program to provide the software in your language: this page describes how to contribute! We use the [Transifex platform](https://www.transifex.com/projects/p/gephi/).
 
 ## Short and long term team goal
 
-Lots of people are not ease with English. The goal is to distribute Gephi also in French, Spanish and other languages the community will ask for.
+Lots of people are not comfortable with English. Our goal is to distribute Gephi in French, Spanish and other languages the community requests.
 
 ## Translation guide
 
@@ -11,18 +11,18 @@ Lots of people are not ease with English. The goal is to distribute Gephi also i
 1. Create an account on [Transifex](https://www.transifex.com/projects/p/gephi/).
 - Join the [Gephi project](https://www.transifex.com/signup/?join_project=gephi).
 - Ask to be part of a Translation Team.
-- If no team is set for your language, please ask to create one on the forum.
-- When accepted, start translating it!
+- If no team for your language exists, please ask to create one on the forum.
+- When accepted, begin translating!
 
 Note: when you start to translate a resource, Transifex grants you a "write lock" on it for 48h. It means that you will be the only one able to edit this resource in your language during this period, thus avoiding conflicts.
 
-**Important Note: only English texts should be written directly in the .properties files. All the translations should be made on Transifex platform otherwise they will be overridden.**
+**Important Note: only English texts should be written directly in the .properties files. All translations should be made on Transifex platform, otherwise they will be overridden.**
 
 ### Technical Details
 
-Language strings are stored in Bundle.properties files, the common format used in Java world. We want to keep this simple mechanism, as Gephi has more than [240,000 lines of code](https://www.openhub.net/p/gephi) now. Luckily now Transifex supports properties files so we can synchronize them directly.
+Language strings are stored in Bundle.properties files, a format commonly used in Java. We want to keep this simple mechanism, as Gephi has more than [240,000 lines of code](https://www.openhub.net/p/gephi) now. Thankfully Transifex supports properties files so we can synchronize them directly.
 
-Transifex allows to manage the translation process: each language has a user interface, like the French one. Translators simply translate English strings on a web page. Once done, Gephi admins retreive the translated strings and push them to the Gephi trunk.
+Transifex allows us to manage the translation process: each language has a user interface, like the French one. Translators simply translate English strings on a web page. Once done, Gephi admins retrieve the translated strings and push them to the Gephi trunk.
 
 ### Workflow for admins
 
@@ -36,7 +36,7 @@ Initialize Transifex for Gephi (done only once and for all):
 
 #### Update template files
 
-* After modifying a Bundle.properties file or creating a new Gephi module, execute again `python set_transifex.py` to update sources configuration.
+* After modifying a Bundle.properties file or creating a new Gephi module, execute `python set_transifex.py` again to update sources configuration.
 * Execute `tx push -s` to push new and updated sources (Bundle.properties files) to Transifex platform.
 
 #### Synchronize the repository
