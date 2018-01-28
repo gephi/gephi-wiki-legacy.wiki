@@ -2,7 +2,7 @@
 
 ### Organization
 
-Gephi is a flexible desktop application and a visual framework: it never constraints the user to do some tasks in a predefined way. On the contrary, the user is free to arrange the environment, move panels, show/hide windows...The GUI is set by default for three task families grouped as Overview, Data Laboratory and Preview.
+Gephi is a flexible desktop application and a visual framework: it does not constrain the user to do some tasks in a predefined way. On the contrary, the user is free to rearrange the environment, move panels, show/hide windows, etc. The GUI is set by default for three task families grouped as Overview, Data Laboratory and Preview.
 
 Modes are accessible under the main menu:
 - **Overview**: graph manipulation mode.
@@ -74,7 +74,7 @@ Run metrics and save reports in HTML. Node and edge computed results are availab
 
 ### Filters
 
-A library of filters is available to combine. The user drag the filter (i.e. Degree Range) to build the query, and then set the parameters visually. He finally choose to apply the query output to select elements or to filter them. When the filtering is activated, changes appear in real time.
+A library of filters is available to combine. Drag the filter (e.g., Degree Range) to build the query, and then set the parameters visually. Finally apply the query output to select elements or to filter them. When filtering is activated, changes appear in real time.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5592924/02dc483e-91eb-11e4-840f-50b8d081b90d.png)
 
@@ -94,13 +94,13 @@ Display the number of nodes and edges, the type of the graph and the percentage 
 
 ### Edit
 
-See and edit attributes of a selected node. This window appear by using the related tool.
+View and edit the attributes of a selected node.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5592929/292a6f5c-91eb-11e4-9c89-dd63b31d0fe4.png)
 
 ## Data Laboratory
 
-Show nodes and edge attributes in table, and allow dynamic regexp filtering.
+Show node and edge attributes in a table, which also allows for dynamic regexp filtering.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5592930/3eac363a-91eb-11e4-8e89-5d1ad36764b7.png)
 
@@ -108,7 +108,7 @@ Show nodes and edge attributes in table, and allow dynamic regexp filtering.
 
 ### Settings
 
-Customizable visuals for vectorial export, which could be saved in presets.
+Customizable visuals for vectorial export, which may be saved as presets.
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5592932/514e57e6-91eb-11e4-8e94-562145c49fcd.png)
 
