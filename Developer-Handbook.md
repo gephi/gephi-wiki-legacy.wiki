@@ -1,4 +1,4 @@
-This page is about contributing to Gephi as a software developer.
+This page explains how to contribute to Gephi's development.
 
 ## How to download the development version of Gephi
 
@@ -10,7 +10,7 @@ This page is about contributing to Gephi as a software developer.
 
 ### Getting the source code
 
-- Read full instructions: [[Checkout Code]]
+- Read the full instructions: [[Checkout Code]]
 
 Now you should have a Gephi fork and a master branch.
 
@@ -40,7 +40,7 @@ git remote add upstream git://github.com/gephi/gephi.git
 git fetch upstream master
 ```
 
-This is simply keeping your fork up to date. Each time you run ``git fetch upstream master`` it downloads the latest change done on the main repository (not your fork). Note that this is NOT changing any of your files. You'll need a merge to actually apply the latest changes to your fork.
+This keeps your fork up to date. Each time you run ``git fetch upstream master`` it downloads the latest changes from the main repository (not your fork). Note that this does NOT change any of your files. You'll need a merge to actually apply the latest changes to your fork.
 
 ### Push commits
 
@@ -72,7 +72,7 @@ To fetch and merge in one line, simply run
 ``git pull upstream master``
 
 When you merge, you may run into conflicts. This is normal if you worked on the same files.
-Note that ``git fetch upstream`` or ``git pull upstream`` will download all branches data, which is something you probably don't need. That's why we add 'master' to specify which branch to fetch to.
+Note that ``git fetch upstream`` or ``git pull upstream`` will download the data from all branches, which you probably don't need. That's why we add 'master' to specify which branch to fetch to.
 
 ### Send pull requests
 
