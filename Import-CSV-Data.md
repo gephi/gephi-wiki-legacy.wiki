@@ -47,7 +47,5 @@ In case of importing to edges table, the behaviour is a bit different:
 
 - 'Source' and 'Target' node Ids are mandatory for all rows
 - Edge type is optional and its default is 'Directed'
-- Edges data can't be updated, but the weight of duplicated edges will be summed
-- An edge will be ignored if it already exists (even with a different id)
 
 ![import-csv-step2-edges](https://cloud.githubusercontent.com/assets/197285/5621096/5661d20e-9532-11e4-8c8d-e3dcfb779c70.png)
