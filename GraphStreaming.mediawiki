@@ -93,7 +93,7 @@ You can also write the events in a given format using the StreamWriter:
         StreamWriterFactory factory = Lookup.getDefault().lookup(StreamWriterFactory.class);
         StreamWriter streamWriter = factory.createStreamWriter("JSON", out);
 </source>
-Now you can use it as a GraphEventHandler instance (StreamReader implements the GraphEventHandler interface), and you can write the events to the output using the given format:
+Now you can use it as a GraphEventHandler instance (StreamWriter implements the GraphEventHandler interface), and you can write the events to the output using the given format:
 
 <source lang="java">
         StreamReaderFactory factory = Lookup.getDefault().lookup(StreamReaderFactory.class);
