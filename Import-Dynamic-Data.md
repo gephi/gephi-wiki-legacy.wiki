@@ -61,32 +61,32 @@ The GEXF specifications, including dynamics, are available in the [GEXF Primer](
 The example above described how to represent the network topology over time, where nodes and edges are added or remove. Now let's see how to represent values changing over time, for example 'Price'. Below is the same network with a **price** attribute. The attribute definition in the **<attribute>** element is the same as it would be for a static GEXF, but the way that values are written has changed.
 
 ```xml
-`<gexf xmlns="http://www.gexf.net/1.1draft"
-       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-       xsi:schemaLocation="http://www.gexf.net/1.1draft
-                             http://www.gexf.net/1.1draft/gexf.xsd"
-      version="1.1">
+<gexf xmlns="http://www.gexf.net/1.1draft"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.gexf.net/1.1draft
+                          http://www.gexf.net/1.1draft/gexf.xsd"
+                          version="1.1">
   <graph mode="dynamic" defaultedgetype="directed">
-  	<attributes class="node" mode="dynamic">
-	  <attribute id="price" title="Price" type="float"/>
-	</attributes>
+    <attributes class="node" mode="dynamic">
+      <attribute id="price" title="Price" type="float"/>
+    </attributes>
     <nodes>
       <node id="n1" label="Node 1" start="2007" endopen="2009" >
-	  <attvalues>
-	    <attvalue for="price" value="25.5" start="2007"/>
-	    <attvalue for="price" value="42.5" start="2008"/>
-	  </attvalues>
-	  </node>
+        <attvalues>
+          <attvalue for="price" value="25.5" start="2007"/>
+          <attvalue for="price" value="42.5" start="2008"/>
+        </attvalues>
+      </node>
       <node id="n2" label="Node 2" start="2007" end="2009" >
-	  <attvalues>
-	    <attvalue for="price" value="12" start="2008"/>
-	  </attvalues>
-	  </node>
+        <attvalues>
+          <attvalue for="price" value="12" start="2008"/>
+        </attvalues>
+      </node>
       <node id="n3" label="Node 3" start="2008" end="2009" >
-	  <attvalues>
-	    <attvalue for="price" value="40.5" start="2008" end="2009" />
-	  </attvalues>
-	  </node>
+        <attvalues>
+          <attvalue for="price" value="40.5" start="2008" end="2009" />
+        </attvalues>
+      </node>
     </nodes>
     <edges>
       <edge source="n1" target="n2" />
