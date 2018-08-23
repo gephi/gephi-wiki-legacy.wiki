@@ -19,7 +19,7 @@ This code was implemented by Patrick McSweeney.
 
 ### Implemented Algorithm
 
-Vincent D. Blondel, Jean-Loup Guillaume, Renaud Lambiotte, Etienne Lefebvre - Fast unfolding of communities in large networks (2008) [PDF](http://lanl.arxiv.org/abs/0803.0476)
+Vincent D. Blondel, Jean-Loup Guillaume, Renaud Lambiotte, Etienne Lefebvre - Fast unfolding of communities in large networks (2008) [PDF](https://arxiv.org/abs/0803.0476)
 
 ### Reference
 
