@@ -2,7 +2,7 @@ A measure of node importance in a network based on a node's connections.
 
 ### Explanation
 
-http://en.wikipedia.org/wiki/Betweenness#Eigenvector_centrality
+https://en.wikipedia.org/wiki/Eigenvector_centrality
 
 ### Source code
 
