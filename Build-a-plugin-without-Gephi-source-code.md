@@ -2,17 +2,17 @@ It is possible to build a plugin using only binary installation of Gephi. The pr
 
 ## Prerequisites
 
-First, you need a Gephi binary installation, such as the one that can be downloaded at http://gephi.org
+First, you need a Gephi binary installation, such as the one that can be downloaded at https://gephi.org
 
 ## Registering Gephi as a NetBeans Platform
 
 Open the "Tools|NetBeans Platforms" dialog, click on "Add Platform...", and choose the directory containing the Gephi binary installation. Note that when the NetBeans IDE detects a NetBeans Platform in a directory, the "Platform Name" label is filled with the identifier of this platform.
 
-By example, in the next picture, a Gephi installation was found in the /opt/gephi-0.8-beta directory.
+By example, in the next picture, a Gephi installation was found in the `/opt/gephi-0.8-beta` directory.
 
 ![addnetbeansplatform](https://cloud.githubusercontent.com/assets/197285/5655242/ff7f1a8c-96cb-11e4-9e83-6d2b110d31f9.png)
 
-Click on the Next button, and change the platform name if required. In that example, it was required to change the platform name to "Gephi 0.8 beta", since the Gephi 0.8 alpha and beta have the same identifier, namely "Gephi 0.8 alpha".
+Click on the `Next` button, and change the platform name if required. In that example, it was required to change the platform name to "Gephi 0.8 beta", since the Gephi 0.8 alpha and beta have the same identifier, namely "Gephi 0.8 alpha".
 
 As you can see, two Gephi platforms have been registered.
 
@@ -29,14 +29,14 @@ To build a plugin, it requires to:
 ### Creation of a Module Suite
 
 1. Click on "New|New Project";
-    1. In Categories, choose "NetBeans Modules, and "Module Suite" in projects, then click on the Next button;
+    1. In Categories, choose "NetBeans Modules, and "Module Suite" in projects, then click on the `Next` button;
     2. Configure the name, locations at your will.
     3. Choose the NetBeans Plaform you want to use. Here, you have to choose one of the Gephi platforms you have previously registered.
 
 ### Creation of a Module
 
 1. Click on "New|New Project";
-    1. In Categories, choose "NetBeans Modules, and "Module" in projects, then click on the Next button;
+    1. In Categories, choose "NetBeans Modules, and "Module" in projects, then click on the `Next` button;
     2. Configure the name, locations at your will. Add the new module to the module suite created in the previous step.
 
 ![gephimoduleend](https://cloud.githubusercontent.com/assets/197285/5655243/ff849110-96cb-11e4-9311-323c9d31adbd.png)
@@ -65,7 +65,7 @@ If the interfaces and classes are not seen by the editor and the compiler, pleas
 
 ### Module Version not compatible
 
-If an error message similar to "Cannot compile against a module: org-gephi-data-attributes-api.jar because of dependency: org.gephi.data.attributes.api > 0.8", it means the configuration of your module is requiring a Gephi module more recent than those provided by the Gephi platform used. A solution is to open the "Module Dependendies" dialog by doing:
+If an error message similar to "Cannot compile against a module: org-gephi-data-attributes-api.jar because of dependency: org.gephi.data.attributes.api > 0.8", it means the configuration of your module is requiring a Gephi module more recent than those provided by the Gephi platform used. A solution is to open the "Module Dependencies" dialog by doing:
 
 1. Right click on the module, choose the "Properties" item;
 2. In Categories, click on "Libraries";
