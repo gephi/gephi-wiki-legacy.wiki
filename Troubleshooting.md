@@ -2,7 +2,7 @@
 
 Memory available to Gephi is determined by Java. Less or more memory can be allocated by configuring Gephi's startup settings. If too little memory is allocated, Gephi will stop running when it reached the limit and you will loose your current work. If too much memory is set, Java will not be able to start and return **JVM Creation failed** message. By default, maximum memory is set to 256mo or 512mo.
 
-To modify memory settings, you need to edit Gephi settings file. Modify the value after the `-Xmx` option to change the maximum heap space. For example, to use a heap size between 256 and 1024 MB, change the options to `-Xms64m` and `-Xmx1024m`. If you have Gephi open, you must close and reopen Gephi before new options take effect. On computers with 2GB of memory, you can set `-Xmx1400` to get maximum performance.
+To modify memory settings, you need to edit Gephi settings file. Modify the value after the `-Xmx` option to change the maximum heap space. For example, to use a heap size between 256 and 1024 MB, change the options to `-Xms256m` and `-Xmx1024m`. If you have Gephi open, you must close and reopen Gephi before new options take effect. On computers with 2GB of memory, you can set `-Xmx1400` to get maximum performance.
 
 ### How to edit gephi.conf:
 
