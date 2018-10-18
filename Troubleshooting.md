@@ -32,7 +32,7 @@ On Windows Vista/Seven, user directory is located in
 
 On Mac OS X, user directory is located in
 
-`/Users/username/Library/Application/Support/gephi`
+`/Users/username/Library/Application\ Support/gephi`
 
 On Linux, user directory is located in
 
