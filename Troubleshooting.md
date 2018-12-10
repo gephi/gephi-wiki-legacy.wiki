@@ -28,7 +28,8 @@ On Windows 2K/XP, user directory is located in
 
 On Windows Vista/Seven, user directory is located in
 
-`C:\Users\username\AppData\Roaming\.gephi`
+`C:\Users\username\AppData\Roaming\.gephi`  
+(the logs files are under  `C:\Users\username\AppData\Roaming\.gephi\{gephiVersion}\dev\var\log\messages.log`
 
 On Mac OS X, user directory is located in
 
@@ -37,6 +38,8 @@ On Mac OS X, user directory is located in
 On Linux, user directory is located in
 
 `/home/username/.gephi`
+
+
 
 ## Linux issues
 
