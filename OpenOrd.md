@@ -14,6 +14,6 @@ S. Martin, W. M. Brown, R. Klavans, and K. Boyack (to appear, 2011), "OpenOrd: A
 
 ### Source code
 
-Available on the Marketplace: https://marketplace.gephi.org/plugin/openord-layout/
+Available on the Marketplace: https://gephi.org/plugins/#/plugin/openord-layout
 https://github.com/gephi/gephi-plugins/tree/openord-layout
 Author: Mathieu Bastian.
