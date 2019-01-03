@@ -8,7 +8,9 @@ On undirected graphs: detect only weakly connected components.
 
 ### Source code
 
-See org.gephi.statistics.plugin.ConnectedComponents.java.
+See [org.gephi.statistics.plugin.ConnectedComponents.java][source].
+
+[source]: https://github.com/gephi/gephi/tree/master/modules/StatisticsPlugin/src/main/java/org/gephi/statistics/plugin/ConnectedComponents.java
 
 ### Acknowledgments
 
