@@ -55,6 +55,7 @@
 * Create adjacency matrix from Graph
 * Our nodes of graph should support multi shapes. For example circle or Cafe24 screenshots triangle.
 * I want to draw the nodes of graph in the pie-chart shap to explain the overlpping partition of the network . The fractions of a pie-chart shows the probility of a node belonging to different communities. If anyone knows how to achieve the gole please contact me: hblxidian@gmail.com
+* support for cognitive fuzzy mapping, for example: https://github.com/megadix/jfcm
 
 ## Usability
 
