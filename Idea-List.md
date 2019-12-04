@@ -117,6 +117,7 @@
 
 ## Install
 
+* Please consider distribution to the Linux ecosystem via Flatpak, Snapcraft, or AppImage
 * When uninstall, option to keep preferences (see InnoSetup options)
 
 ## Project Management
