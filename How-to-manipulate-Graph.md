@@ -15,16 +15,16 @@ GraphModel graphModel = Lookup.getDefault().lookup(GraphController.class).getMod
  
 //Create three nodes
 Node n0 = graphModel.factory().newNode("n0");
-n0.getNodeData().setLabel("Node 0");
+n0.setLabel("Node 0");
 Node n1 = graphModel.factory().newNode("n1");
-n1.getNodeData().setLabel("Node 1");
+n1.setLabel("Node 1");
 Node n2 = graphModel.factory().newNode("n2");
-n2.getNodeData().setLabel("Node 2");
+n2.setLabel("Node 2");
  
 //Create three edges
-Edge e1 = graphModel.factory().newEdge(n1, n2, 1f, true);
-Edge e2 = graphModel.factory().newEdge(n0, n2, 2f, true);
-Edge e3 = graphModel.factory().newEdge(n2, n0, 2f, true);   //This is e2's mutual edge
+Edge e1 = graphModel.factory().newEdge(n1, n2, 1, true);
+Edge e2 = graphModel.factory().newEdge(n0, n2, 2, true);
+Edge e3 = graphModel.factory().newEdge(n2, n0, 2, true);   //This is e2's mutual edge
  
 //Append as a Directed Graph
 DirectedGraph directedGraph = graphModel.getDirectedGraph();
@@ -45,12 +45,12 @@ System.out.println("Edges: "+undirectedGraph.getEdgeCount());   //The mutual edg
 //Iterate over nodes
 for(Node n : directedGraph.getNodes()) {
     Node[] neighbors = directedGraph.getNeighbors(n).toArray();
-    System.out.println(n.getNodeData().getLabel()+" has "+neighbors.length+" neighbors");
+    System.out.println(n.getLabel()+" has "+neighbors.length+" neighbors");
 }
  
 //Iterate over edges
 for(Edge e : directedGraph.getEdges()) {
-    System.out.println(e.getSource().getNodeData().getId()+" -> "+e.getTarget().getNodeData().getId());
+    System.out.println(e.getSource().getId()+" -> "+e.getTarget().getId());
 }
  
 //Find node by id
