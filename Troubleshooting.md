@@ -54,6 +54,16 @@ sudo update-alternatives --config javac
 
 In both cases select the option that has a path with java-6-sun in it.
 
+### Improve text rendering
+
+Add the following JVM parameter in the Gephi configuration file:
+
+``-J-Dawt.useSystemAAFontSettings=on``
+
+Or add it to your environment variables:
+
+``export _JAVA_OPTIONS="-Dawt.useSystemAAFontSettings=on"``
+
 ## Mac OS X issues
 
 ### Improve text rendering
