@@ -16,6 +16,7 @@
 
 ## Tools
 
+* Node shapes (circle, rectangle, triangle, pie, etc.) and its partition
 * Zoom in / Zoom out
 * A lasso type selection
 * Painter Tool, color applies incrementally, good idea ?
@@ -94,6 +95,7 @@
 ## Partition
 
 * merging 2 partitions and assigning all the nodes the color that nodes of the chosen partition have.
+* to complement node color and size partitions, add node shape and frame border partitions.
 * Supports list attributes
 
 ## Data Table
