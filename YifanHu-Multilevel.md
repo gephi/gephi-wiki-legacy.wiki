@@ -3,7 +3,7 @@ See this video: http://www.youtube.com/watch?v=b42D0jDq7oc
 
 ### Reference
 
-http://www2.research.att.com/~yifanhu/PUB/graph_draw_small.pdf
+http://yifanhu.net/PUB/graph_draw_small.pdf
 
 ### Source code
 
