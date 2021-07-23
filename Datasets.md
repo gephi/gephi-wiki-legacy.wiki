@@ -25,6 +25,7 @@ Gephi can open zipped files directly.
 - [GDF file](https://gephi.org/datasets/comic-hero-network.gdf.zip). **Comic and Hero Network** Same data as above, but this includes the comics the heroes appear in.
 - [DOT file](http://rankinfo.pkqs.net/twittercrawl.dot.gz). **Twitter mentions and retweets** of some part of the Twitter network. The file is updated from time to time.
 - [GEXF file](http://www.sociopatterns.org/datasets/primary-school-cumulative-networks/). **Contact networks** in a primary school, SocioPatterns team, 2011.
+- [GEXF file](https://github.com/mbingenheimer/ChineseBuddhism_SNA). **Historical Social Network of Chinese Buddhism 漢傳佛教歷史社會網絡** 17,000+ persons, 25,000+ connections.
 
 ## Biological networks
 
