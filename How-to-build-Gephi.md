@@ -119,4 +119,4 @@ Next, we'll configure two things here. Enter `nbm:cluster-app nbm:run-platform` 
 
 Finally, you can run Gephi by selecting **Run > Run 'Gephi'** from the top-level menu.
 
-![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-set-config.png)
+![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-run.png)
