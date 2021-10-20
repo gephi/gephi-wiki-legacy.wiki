@@ -78,3 +78,45 @@ Next, in the **Projects** tab of the file navigator, select **Gephi > Modules > 
 Finally, select **Run** from this module.
 
 ![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/run.png)
+
+### Troubleshooting
+
+#### Code changes not taken in account
+
+When you make code changes in a module, make sure to **Clean and Build** this module before Running Gephi again as otherwise your changes won't be taken in account.
+
+## Building Gephi in IntelliJ IDEA
+
+As Gephi is a Maven project it is well supported by IntelliJ but requires some tweaks to work properly.
+
+Open IntelliJ and open the Gephi folder. You'll be asked whether you want to Trust this Maven repository. Select **Trust Project**.
+
+![Trust Maven](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-trust-maven.png)
+
+IntelliJ then takes some time to scan the project and resolve dependencies. Once completed, you should see Gephi properly listed as a project in the Project pane.
+
+![Project loaded](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-project.png)
+
+Then, navigate to IntelliJ's preferences panel **Build, Execution, Deployment > Build Tools > Maven > Runner** and select the option **Delegate IDE build/run actions to Maven**. This is a critical step.
+
+![Maven delegate config](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-maven-delegate.png)
+
+Next in the top-level menu select **Build > Build Project**.
+
+![Build](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-build.png)
+
+Once completed, create a run configuration by following **Run > Edit Configurations...** in the top-level menu.
+
+![Build](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-config.png)
+
+Here, select **Add new configuration** and search for **Maven**.
+
+![Add Maven Config](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-config-add.png)
+
+Next, we'll configure two things here. Enter `nbm:cluster-app nbm:run-platform` into the **Command line** field and select the `modules/application` sub-directory into the **Working directory** chooser. Give Gephi as name for the configuration.
+
+![Set Maven Config](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-set-config.png)
+
+Finally, you can run Gephi by selecting **Run > Run 'Gephi'** from the top-level menu.
+
+![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-set-config.png)
