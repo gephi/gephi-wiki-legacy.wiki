@@ -64,9 +64,9 @@ Once built, Gephi can be run from the `modules/application` folder using a speci
 
 [Apache Netbeans](https://netbeans.apache.org/) is the default IDE to develop Gephi as it natively integrates with the Netbeans Platform. Loading the project is straightforward.
 
-From here, click **File > Open Project** in the Netbeans menu and navigate to the Gephi file folder. Click it, then click **Open Project**. Ensure the checkbox "Open Required Projects" is not selected. Once this is done, you will be able to work with/edit Gephi files in Netbeans.  
+Open Netbeans and go to **File > Open Project** to look for the Gephi folder. Then, **Open Project**. Ensure the checkbox "Open Required Projects" is not selected.
  
-![Opening Gephi](https://cloud.githubusercontent.com/assets/9119746/13826907/3ab65812-eb90-11e5-911d-34d18b7ab7a4.png)
+
 
 To run Gephi with changes, select **Run > Clean and Build** from the Netbeans menu. Next, in the **Projects** tab of the file navigator, select **Gephi > Modules > gephi-app nbm-application** and select **Run > Project** from the Netbeans menu. 
 
