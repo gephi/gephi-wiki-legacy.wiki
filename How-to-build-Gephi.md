@@ -1,4 +1,4 @@
-Because Gephi is built on top of the Netbeans Platform, all development needs to take place in Netbeans IDE, which fully integrates all tools for Netbeans Platform developers.
+Follow this guide to start developing the Gephi source code and test your changes.
 
 ## Introduction
 
@@ -17,7 +17,7 @@ Gephi software architecture is modular and therefore each feature is split into 
 
 ![image](https://cloud.githubusercontent.com/assets/177962/5606309/e7360250-9429-11e4-9085-d948267a3f7d.png)
 
-## Building Gephi
+## Build Gephi
 
 ### Requirements
 
@@ -59,30 +59,22 @@ Once built, Gephi can be run from the `modules/application` folder using a speci
 >> mvn nbm:cluster-app nbm:run-platform
 ``` 
 
-
 ## Building Gephi in NetBeans
 
 [Apache Netbeans](https://netbeans.apache.org/) is the default IDE to develop Gephi as it natively integrates with the Netbeans Platform. Loading the project is straightforward.
 
 Open Netbeans and go to **File > Open Project** to look for the Gephi folder. Then, **Open Project**. Ensure the checkbox "Open Required Projects" is not selected.
- 
 
+![Opening Gephi](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/open.png)
 
-To run Gephi with changes, select **Run > Clean and Build** from the Netbeans menu. Next, in the **Projects** tab of the file navigator, select **Gephi > Modules > gephi-app nbm-application** and select **Run > Project** from the Netbeans menu. 
+Right-click on the project and select **Clean and Build**. 
 
-![Build/Run Gephi](https://cloud.githubusercontent.com/assets/9119746/13826906/3ab50a3e-eb90-11e5-8c95-b49399ea15da.png)
+![Build](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/clean_and_build.png)
 
-## Troubleshooting
+Next, in the **Projects** tab of the file navigator, select **Gephi > Modules > gephi-app** and open the application module.
 
-### Build error: Cannot compile against a module
+![Open gephi-app](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/open_app.png)
 
-> C:\Program Files (x86)\NetBeans 6.8\harness\build.xml:165: Cannot compile against a module: C:\Program Files (x86)\NetBeans 6.8\platform11\lib\org-openide-util.jar because of dependency: org.openide.util > 7.31.2.1
-BUILD FAILED (total time: 23 seconds)
+Finally, select **Run** from this module.
 
-Netbeans has not been correctly updated because updates were not run with **Administrator Privileges**. Reinstall Netbeans and perform updates again to fix this issue.
-
-### No dependent module org.netbeans.libs.junit4
-
-The JUnit plugin need to be installed in Netbeans. Go to Tools > Plugins and install **JUnit plugin**.
-
-Since Netbeans 7.0, the JUnit module is not installed by default, but available as a Plugin. Netbeans will propose to install the JUnit either during installation or when opening the Gephi project.
+![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/run.png)
