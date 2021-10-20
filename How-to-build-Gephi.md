@@ -29,8 +29,8 @@ Gephi software architecture is modular and therefore each feature is split into 
 Navigate to the desired directory you wish to place the project via terminal, then clone the repository:
 
 ```
->> git clone https://github.com/gephi/gephi
->> cd gephi 
+git clone https://github.com/gephi/gephi
+cd gephi 
 ```
 
 Gephi uses Maven for building. Each module has its `POM.xml` file and there is a `gephi-parent` POM file that lists all the modules required to build. 
@@ -38,7 +38,7 @@ Gephi uses Maven for building. Each module has its `POM.xml` file and there is a
 Run this command to build all modules. Note that this process could take some time.
 
 ```
->> mvn clean install
+mvn clean install
 ```
 
 ### Run it
