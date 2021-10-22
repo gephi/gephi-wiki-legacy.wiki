@@ -120,3 +120,15 @@ Next, we'll configure two things here. Enter `nbm:cluster-app nbm:run-platform` 
 Finally, you can run Gephi by selecting **Run > Run 'Gephi'** from the top-level menu.
 
 ![Run](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-run.png)
+
+### Troubleshooting
+
+#### Debugging
+
+At this point (IntelliJ 2021.1) debugging doesn't work out of the box. To enable debugging in IntelliJ follow these steps:
+
+1. Alter your Run configuration and add ` -Dnetbeans.run.params.debug=-J-agentlib:jdwp=transport=dt_socket,suspend=n,server=n,address=8000` to the command line, after `nbm:cluster-app nbm:run-platform`.
+
+2. Create a new **Remote JVM Debug** Run configuration and select **Listen to Remote JVM**. Make sure to configure 8000 as the port as well. You can name this configuration **Gephi Debug**. 
+
+Now, start the **Gephi Debug** by selecting the Debug button. The debugger starts and waits for Gephi to start as well. Then, start Gephi in Debug mode. The debugger should now log `Connected to the target VM, address: 'localhost:8000', transport: 'socket'` and properly stop at your breakpoints.
