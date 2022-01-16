@@ -103,6 +103,8 @@ Then, navigate to IntelliJ's preferences panel **Build, Execution, Deployment > 
 
 Next in the top-level menu select **Build > Build Project**.
 
+If it fails with and error like `javac flag not found --release`, you would need to fo back to  **Build, Execution, Deployment > Build Tools > Maven > Runner** and add an **Environment Variables** with `JAVA_HOME=<path of the selected JDK>`
+
 ![Build](https://github.com/gephi/gephi/raw/gh-pages/wiki/build/intellij-build.png)
 
 Once completed, create a run configuration by following **Run > Edit Configurations...** in the top-level menu.
