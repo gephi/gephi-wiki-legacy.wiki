@@ -1,4 +1,4 @@
-The average distance from a given node to all other nodes in the network.
+The inverse of the average distance from a given node to all other nodes in the network.
 
 ### Description
 
