@@ -9,7 +9,6 @@
 * [[Developer Handbook]]
 * [[Build|How to Build Gephi]]
 * [[Code Style]]
-* [[Release|How to Release]]
 * [[Localization]]
 * [[Datasets]]
 * [[Import CSV Data]]
