@@ -1,6 +1,6 @@
 ## Software
 * [[Releases]]
-* [Install](https://linkify.me/b5FGbQd)
+* [Install](https://gephi.org/users/install/)
 * [User Manual](https://gephi.github.io/users/)
 * [[Troubleshooting]]
 * [[GUI]]
