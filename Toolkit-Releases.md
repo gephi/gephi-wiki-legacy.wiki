@@ -1,5 +1,11 @@
 [Download](http://gephi.org/toolkit/)
 
+## Gephi Toolkit-0.9.3 (Apr 5 2012)
+
+Gephi Toolkit based on Gephi version 0.9.3
+
+See release notes details at https://github.com/gephi/gephi/releases/tag/v0.9.3
+
 ## Gephi Toolkit-0.9.2 (Sep 24 2017)
 
 Gephi Toolkit based on Gephi version 0.9.2
