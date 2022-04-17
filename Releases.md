@@ -1,4 +1,24 @@
+## Gephi 0.9.4 (Apr 16 2022)
+
+[Download Gephi 0.9.4](https://github.com/gephi/gephi/releases/tag/v0.9.4)
+
+### Bugfixes
+
+- No file listed in the Open... dialog box, Mac OS Big Sur [#2467](https://github.com/gephi/gephi/issues/2467)
+- NullPointerException from TimelineControllerImpl.setInterval [#2471](https://github.com/gephi/gephi/issues/2471)
+- NullPointerException in ImportContainerImpl.isEdgeDirected [#2472](https://github.com/gephi/gephi/issues/2472)
+- NullPointerException in IndexImpl.values [#2473](https://github.com/gephi/gephi/issues/2473)
+- Appearance IllegalArgumentException: The view doesn't exist [#2487](https://github.com/gephi/gephi/issues/2487)
+- Visualization IllegalArgumentException: The view doesn't exist [#2488](https://github.com/gephi/gephi/issues/2488)
+- IllegalArgumentException: The column does not belong to the right column store [#2489](https://github.com/gephi/gephi/issues/2489)
+- Combining gexf files hangs in 093 [#2476](https://github.com/gephi/gephi/issues/2476)
+
+### Miscellaneous
+- Icon for MacOS Big Sur/Monterey [#2480](https://github.com/gephi/gephi/issues/2480)
+
 ## Gephi 0.9.3 (Apr 5 2022)
+
+[Download Gephi 0.9.3](https://github.com/gephi/gephi/releases/tag/v0.9.3)
 
 ### New features
 - Added _Statistical Inference_ community detection algorithm, a more advanced alternative to Modularity [#2431](https://github.com/gephi/gephi/pull/2431)
