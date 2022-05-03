@@ -1,4 +1,4 @@
-## Gephi 0.9.5 (May 16 2022)
+## Gephi 0.9.5 (May 3 2022)
 
 [Download Gephi 0.9.5](https://github.com/gephi/gephi/releases/tag/v0.9.5)
 
