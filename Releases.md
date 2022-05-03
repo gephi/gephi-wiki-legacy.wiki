@@ -1,3 +1,22 @@
+## Gephi 0.9.5 (May 16 2022)
+
+[Download Gephi 0.9.5](https://github.com/gephi/gephi/releases/tag/v0.9.5)
+
+### Bugfixes
+
+- Deleting nodes results in program freezing and not responding [#2485](https://github.com/gephi/gephi/issues/2485)
+- Unable to set range for the Partition Count filter on Component ID [#2493](https://github.com/gephi/gephi/issues/2493)
+- NullPointerException in Preview StringBuilder [#2495](https://github.com/gephi/gephi/issues/2495)
+- ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 11 [#2498](https://github.com/gephi/gephi/issues/2498)
+- NullPointerException in ImporterSpreadsheetCSV.autoDetectFieldDelimiter [#2499](https://github.com/gephi/gephi/issues/2499)
+- ReportPanel: ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0 [#2500](https://github.com/gephi/gephi/issues/2500)
+- IllegalArgumentException: The object class does not match with the column type (java.lang.Integer) [#2509](https://github.com/gephi/gephi/issues/2509)
+- Display exception thrown in import in a report [#2516](https://github.com/gephi/gephi/issues/2516)
+
+### Miscellaneous
+- Windows installation in non-administrative mode [#2507](https://github.com/gephi/gephi/issues/2507)
+- Add Romanian as supported localization 🇷🇴 [#2494](https://github.com/gephi/gephi/issues/2494)
+
 ## Gephi 0.9.4 (Apr 16 2022)
 
 [Download Gephi 0.9.4](https://github.com/gephi/gephi/releases/tag/v0.9.4)
