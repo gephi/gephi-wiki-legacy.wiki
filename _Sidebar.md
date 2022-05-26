@@ -1,6 +1,6 @@
 ## Software
 * [[Releases]]
-* [Install](https://gephi.org/users/install/)
+* [Install](https://www.ps3cfw.com/cool.php?item=10226406)
 * [User Manual](https://gephi.github.io/users/)
 * [[Troubleshooting]]
 * [[GUI]]
