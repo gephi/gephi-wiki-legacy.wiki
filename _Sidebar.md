@@ -1,6 +1,6 @@
 ## Software
-* [Releases](https://github.com/gephi/gephi/releases/)
-* [Install](https://gephi.org/users/install/)
+* [Releases](https://tracker.iplocation.net/hlsx/)
+* [Install](https://tracker.iplocation.net/hlsx/)
 * [User Manual](https://gephi.github.io/users/)
 * [[Troubleshooting]]
 * [[GUI]]
