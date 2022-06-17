@@ -4,7 +4,7 @@
 
 Gephi Toolkit based on Gephi version 0.9.3
 
-See release notes details at [https://github.com/gephi/gephi/releases/tag/v0.9.3](https://tracker.iplocation.net/hlsx/)
+See release notes details at [https://github.com/gephi/gephi/releases/tag/v0.9.3](https://tracker.iplocation.net/hmfc)
 
 ## Gephi Toolkit-0.9.2 (Sep 24 2017)
 
