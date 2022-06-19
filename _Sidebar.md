@@ -1,6 +1,6 @@
 ## Software
-* [Releases](https://tracker.iplocation.net/hmfc)
-* [Install](https://tracker.iplocation.net/hmfc)
+* [[Releases]]
+* [Install](https://gephi.org/users/install/)
 * [User Manual](https://gephi.github.io/users/)
 * [[Troubleshooting]]
 * [[GUI]]
