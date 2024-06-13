@@ -16,4 +16,5 @@ In a ingoing process of documenting Gephi's history, this page is intended to ga
 
 - [Origines de Gephi : Qu’est-ce que la cartographie du web ?, Franck Ghitalla, 2021](https://books.openedition.org/oep/person/15378)](https://books.openedition.org/oep/15358?lang=fr)
 - [Thèse de Mathieu Jacomy](https://reticular.hypotheses.org/1879)
+- [Survey on Gephi users 2016](https://gephi.wordpress.com/tag/survey/)
 - [Bridging Research and Open Source: the genesis of Gephi Lite, Paul Girard, Alexis Jacomy, Benoit Simard, FOSDEM 2023](https://fosdem.org/2024/schedule/event/fosdem-2024-3253-bridging-research-and-open-source-the-genesis-of-gephi-lite/)
